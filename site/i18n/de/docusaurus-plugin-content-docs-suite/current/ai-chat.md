@@ -58,6 +58,27 @@ Sie ein anderes wählen, falls die Hochschule mehrere anbietet.
   [Helpdesk](/suite/helpdesk-create-ticket), wenn Sie unsicher sind,
   was erlaubt ist
 
+## Schutzfilter
+
+Ein Schutzfilter liest jede Nachricht, bevor das Modell sie erhält.
+
+**Blockierte Anfragen.** Anfragen, die der Filter als schädlich, als
+Versuch einstuft, das Modell zu manipulieren, oder als Versuch,
+personenbezogene Daten wiedergegeben zu bekommen, werden nicht
+beantwortet. Stattdessen zeigt der Chat einen Hinweis:
+
+![KI-Chat: eine Anfrage, Kontaktdaten wiederzugeben, blockiert vom Schutzfilter](./assets/ai-chat-blocked.png)
+
+> Die Anfrage wurde vom Schutzfilter blockiert (Unsafe PII).
+
+Der Hinweis ist auf Deutsch, in welcher Sprache Sie auch chatten; der
+Text in Klammern nennt die Kategorie — zum Beispiel *Controversial
+Jailbreak*, wenn jemand versucht, das Modell aus seiner Rolle zu
+drängen. Wird eine harmlose Frage blockiert, war der Filter möglicherweise
+nicht erreichbar oder hat sich geirrt: Warten Sie einige Minuten und fragen
+Sie erneut, oder formulieren Sie um. Melden Sie es dem
+[Helpdesk](/suite/helpdesk-create-ticket), wenn es wiederholt passiert.
+
 ## Barrierefreiheit
 
 | Aktion | Taste |
@@ -71,6 +92,8 @@ Sie ein anderes wählen, falls die Hochschule mehrere anbietet.
   Eingabefeld, `Enter` sendet die fokussierte Nachricht.
 - Verlieren Sie die Orientierung, drücken Sie `Strg+Pos1`, um zum
   Seitenanfang zurückzukehren.
+- Der Hinweis des Filters ist gewöhnlicher Text im Gesprächsverlauf —
+  es gibt nichts zusätzlich zu bedienen.
 
 - **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom
   Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“

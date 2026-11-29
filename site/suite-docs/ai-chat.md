@@ -56,6 +56,25 @@ there if your university offers several.
   openly; ask at the [helpdesk](/suite/helpdesk-create-ticket) if you
   are unsure what is allowed
 
+## Protection Filter
+
+A protection filter reads every message before the model does.
+
+**Blocked requests.** Requests that the filter classifies as harmful, as an
+attempt to manipulate the model, or as an attempt to have personal data
+reproduced are not answered. Instead, the chat shows a notice:
+
+![AI chat: a request to reproduce contact details, blocked by the protection filter](./assets/ai-chat-blocked.png)
+
+> Die Anfrage wurde vom Schutzfilter blockiert (Unsafe PII).
+
+The notice is in German whatever language you chat in; the text in
+parentheses names the category — *Controversial Jailbreak*, for example,
+when someone tries to talk the model out of its rules. If a harmless
+question is blocked, the filter may have been unavailable or mistaken:
+wait a few minutes and ask again, or rephrase. Tell the
+[helpdesk](/suite/helpdesk-create-ticket) if it keeps happening.
+
 ## Accessibility
 
 | Action | Key |
@@ -69,6 +88,8 @@ there if your university offers several.
   field, `Enter` sends the focused message.
 - If you lose your orientation, press `Ctrl+Home` (German keyboards:
   `Strg+Pos1`) to return to the top of the page.
+- The filter's notice is ordinary text in the conversation — there is
+  nothing extra to operate.
 
 - **High contrast and dark mode:** contrast and dark themes come from the
   operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*,
