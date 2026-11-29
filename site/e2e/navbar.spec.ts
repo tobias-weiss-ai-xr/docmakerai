@@ -35,10 +35,22 @@ for (const v of VERSIONS) {
       expect(height, 'Logo height should not be 400px').not.toBe(400);
     });
 
-    test('logo alt text refers to SOGo', async ({ page }) => {
+    test('logo alt text names the brand (docmakerai)', async ({ page }) => {
       await page.goto(`sogo${v}/`);
       const logo = page.locator('.navbar__logo img').first();
-      await expect(logo).toHaveAttribute('alt', /SOGo/);
+      // The navbar brand is the project name (74b61ed5); the product name
+      // "SOGo User Guide" lives on in document titles and in the docs.
+      await expect(logo).toHaveAttribute('alt', /docmakerai/);
+      await expect(page.locator('.navbar__title')).toHaveText('docmakerai');
+    });
+
+    test('navbar brand text is the same on German pages', async ({
+      page,
+    }) => {
+      await page.goto(`de/sogo${v}/`);
+      // Brand names are not translated: the DE i18n navbar.json carries
+      // "docmakerai" verbatim (was "SOGo 5 Benutzerhandbuch").
+      await expect(page.locator('.navbar__title')).toHaveText('docmakerai');
     });
 
     test('navbar brand follows the version being read', async ({ page }) => {
