@@ -147,9 +147,11 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
       navbar: {
-        title: 'SOGo User Guide',
+        // Brand in the top-left: the project name (landing page). The product
+        // name "SOGo User Guide" stays in the document titles and in the docs.
+        title: 'docmakerai',
         logo: {
-          alt: 'SOGo User Guide Logo',
+          alt: 'docmakerai Logo',
           src: 'img/logo.svg',
           // Default brand target; src/theme/Navbar/Logo overrides this
           // per version (brand follows the version being read).
