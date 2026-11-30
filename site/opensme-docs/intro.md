@@ -35,19 +35,26 @@ files in the source repository determine what is enabled for a given deployment.
 ## Where to go next
 
 - **Install the stack on your own server:**
-  [README → Quick Start](https://github.com/tobias-weiss-ai-xr/opensme-compose#quick-start)
-- **Try it in two minutes:**
-  [README → Evaluate in 2 minutes](https://github.com/tobias-weiss-ai-xr/opensme-compose#evaluate-in-2-minutes)
+  [Getting Started](./getting-started.md)
 - **Understand how the pieces fit:**
-  [ARC42.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/ARC42.md)
-- **Size a host / memory budget:**
-  [PERFORMANCE.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/PERFORMANCE.md)
-- **Update an existing deployment:**
-  [UPGRADE.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/UPGRADE.md)
+  [Architecture](./architecture.md)
+- **What the stack ships:**
+  [Services](./services.md)
+- **How login and accounts work:**
+  [Single Sign-On](./sso.md)
 - **Back up, restore, encrypt, ship off-site:**
-  [backup-restore.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/backup-restore.md)
-- **Full documentation index:**
-  [docs/README.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/README.md)
+  [Backup and Restore](./backup-restore.md)
+- **Update an existing deployment:**
+  [Upgrades](./upgrades.md)
+- **Harden the deployment:**
+  [Hardening](./hardening.md)
+- **Solve common problems:**
+  [Troubleshooting](./troubleshooting.md)
+
+The authoritative, version-controlled documentation lives in the
+[openSME-compose repository](https://github.com/tobias-weiss-ai-xr/opensme-compose)
+and is kept there as the source of truth — where prose and executable artifacts
+disagree, the compose files, contracts and tests win.
 
 ## Scope note
 

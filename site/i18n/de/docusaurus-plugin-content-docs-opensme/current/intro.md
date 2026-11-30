@@ -37,19 +37,26 @@ Installation aktiviert ist.
 ## Wohin als Nächstes
 
 - **Stack auf dem eigenen Server installieren:**
-  [README → Quick Start](https://github.com/tobias-weiss-ai-xr/opensme-compose#quick-start)
-- **In zwei Minuten ausprobieren:**
-  [README → Evaluate in 2 minutes](https://github.com/tobias-weiss-ai-xr/opensme-compose#evaluate-in-2-minutes)
+  [Erste Schritte](./getting-started.md)
 - **Zusammenhänge verstehen:**
-  [ARC42.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/ARC42.md)
-- **Host dimensionieren / Speicherbudget:**
-  [PERFORMANCE.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/PERFORMANCE.md)
-- **Bestehende Installation aktualisieren:**
-  [UPGRADE.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/UPGRADE.md)
+  [Architektur](./architecture.md)
+- **Was der Stack ausliefert:**
+  [Dienste](./services.md)
+- **Wie Anmeldung und Konten funktionieren:**
+  [Single Sign-On](./sso.md)
 - **Sichern, wiederherstellen, verschlüsseln, extern versenden:**
-  [backup-restore.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/backup-restore.md)
-- **Vollständiges Dokumentationsverzeichnis:**
-  [docs/README.md](https://github.com/tobias-weiss-ai-xr/opensme-compose/blob/main/docs/README.md)
+  [Sichern und wiederherstellen](./backup-restore.md)
+- **Bestehende Installation aktualisieren:**
+  [Aktualisierungen](./upgrades.md)
+- **Installation härten:**
+  [Härtung](./hardening.md)
+- **Häufige Probleme lösen:**
+  [Fehlerbehebung](./troubleshooting.md)
+
+Die maßgebliche, versionskontrollierte Dokumentation lebt im
+[openSME-compose-Repository](https://github.com/tobias-weiss-ai-xr/opensme-compose)
+und bleibt dort die Quelle der Wahrheit — wo Prosa und ausführbare Artefakte
+sich widersprechen, gewinnen die Compose-Dateien, Verträge und Tests.
 
 ## Geltungsbereich
 

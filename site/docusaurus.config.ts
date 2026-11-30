@@ -170,7 +170,7 @@ const config: Config = {
         },
         items: [
           { to: '/suite', label: 'openEduSuite', position: 'left' },
-          { to: '/opensme', label: 'openSME', position: 'left' },
+          { to: '/opensme', label: 'openSME-compose', position: 'left' },
           {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
@@ -214,7 +214,7 @@ const config: Config = {
                 to: '/suite/',
               },
               {
-                label: 'openSME',
+                label: 'openSME-compose',
                 to: '/opensme/',
               },
               {
