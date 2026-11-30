@@ -631,10 +631,10 @@ async def record_mail_filters(context: BrowserContext) -> Path | None:
     await navigate_to_module(page, "mail")
     await navigate_to_settings(page, "Email", "Filters")
 
-    await wait_outcome(page, "Add filter", "Filters list with 'Add filter' button")
+    await wait_outcome(page, "filter", "Filters list with 'Add filter' button")
     await page.wait_for_timeout(400)
 
-    filters_form = page.locator("form").filter(has_text="Add filter").first
+    filters_form = page.locator("form").filter(has_text="filter").first
     await require(filters_form, "Filters form")
     return await rec.capture(page, "Mail Filters settings", scope=filters_form)
 
@@ -646,7 +646,7 @@ async def record_calendar_subscribe(context: BrowserContext) -> Path | None:
     await navigate_to_module(page, "calendar")
     await dismiss_hints(page)
 
-    btn = page.locator('button:has-text("Subscribe")').first
+    btn = page.locator('button:has-text("Subscribe"), button[title*="Subscribe"]').first
     await click_required(page, btn, "Subscribe to Calendar button")
 
     modal = page.locator("[role='dialog'], [role='alertdialog']").filter(has_text="Subscribe").first
@@ -993,6 +993,8 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
             record_video_size={"width": 1280, "height": 800},
         )
     ctx = await browser.new_context(**kwargs)
+    if ENV_INTERCEPT:
+        await ctx.route("**/env", _env_intercept)
     # Inject a visible cursor overlay so headless recordings show the
     # mouse pointer (Playwright's headless Chromium draws none by default).
     await ctx.add_init_script(
@@ -1025,7 +1027,7 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
             try {{
                 // SOGo-only: other origins (portal, RT, OpenCloud) must not
                 // see this key — it breaks their SPA hydration.
-                if (location.hostname.endsWith('.sogo.nu')) {{
+                if (location.hostname.endsWith('.sogo.nu') || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {{
                     sessionStorage.setItem('sogo_auth', {escaped});
                 }}
             }} catch(e) {{}}
