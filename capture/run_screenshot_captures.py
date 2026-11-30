@@ -360,7 +360,7 @@ class ScreenshotRecorder:
         print(f"   [RESULT] {text}")
 
     async def capture(
-        self, page, label: str, scope=None, margin: int = 24, locale: str = "en"
+        self, page, label: str, scope=None, margin: int = 48, locale: str = "en"
     ) -> Path | None:
         """Screenshot at the result moment, annotated with the given label.
 
@@ -993,6 +993,25 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
             record_video_size={"width": 1280, "height": 800},
         )
     ctx = await browser.new_context(**kwargs)
+    # Inject a visible cursor overlay so headless recordings show the
+    # mouse pointer (Playwright's headless Chromium draws none by default).
+    await ctx.add_init_script(
+        """
+        (() => {
+          if (window.__docmakerCursor) return;
+          window.__docmakerCursor = true;
+          const c = document.createElement('div');
+          c.id = '__docmaker_cursor';
+          c.style.cssText = 'position:fixed;left:0;top:0;width:20px;height:20px;pointer-events:none;z-index:2147483647;';
+          c.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M2 2 L2 16 L6 12 L8 18 L10 17 L8 11 L14 11 Z" fill="#000" stroke="#fff" stroke-width="1.5"/></svg>';
+          (document.documentElement || document.body).appendChild(c);
+          window.addEventListener('mousemove', (e) => {
+            c.style.left = (e.clientX) + 'px';
+            c.style.top = (e.clientY) + 'px';
+          }, true);
+        })();
+        """
+    )
     VIDEO_T0 = time.monotonic()
     # Log in on an initial page to establish session cookies in the context
     login_page = await ctx.new_page()

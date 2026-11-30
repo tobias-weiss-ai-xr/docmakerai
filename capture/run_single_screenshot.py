@@ -23,9 +23,9 @@ def make_clip(video_path: Path, mp4_path: Path, t0, start, end) -> Path | None:
     """Trim webm to [start-t0-0.3s, end-t0+0.8s] and encode h264 mp4."""
     if not video_path.exists() or t0 is None or start is None or end is None:
         return None
-    ss = max(0.0, start - t0 - 0.3)
-    to = end - t0 + 0.8
-    if to - ss < 1.0:
+    ss = max(0.0, start - t0 - 1.0)
+    to = end - t0 + 2.0
+    if to - ss < 2.0:
         return None
     subprocess.run(
         [
