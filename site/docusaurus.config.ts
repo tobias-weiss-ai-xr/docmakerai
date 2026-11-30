@@ -127,14 +127,25 @@ const config: Config = {
       },
     ],
     [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'opensme',
+        path: 'opensme-docs',
+        routeBasePath: 'opensme',
+        sidebarPath: './opensme-sidebars.ts',
+        editUrl: undefined,
+        breadcrumbs: true,
+      },
+    ],
+    [
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
         hashed: true,
         language: ['en', 'de'],
         indexDocs: true,
         indexPages: true,
-        docsRouteBasePath: ['/', 'suite'],
-        docsDir: ['docs', 'suite-docs', 'versioned_docs'],
+        docsRouteBasePath: ['/', 'suite', 'opensme'],
+        docsDir: ['docs', 'suite-docs', 'opensme-docs', 'versioned_docs'],
         searchBarPosition: 'right',
         highlightSearchTermsOnTargetPage: true,
       },
@@ -159,6 +170,7 @@ const config: Config = {
         },
         items: [
           { to: '/suite', label: 'openEduSuite', position: 'left' },
+          { to: '/opensme', label: 'openSME', position: 'left' },
           {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
@@ -200,6 +212,10 @@ const config: Config = {
               {
                 label: 'openEduSuite',
                 to: '/suite/',
+              },
+              {
+                label: 'openSME',
+                to: '/opensme/',
               },
               {
                 label: 'GitHub',

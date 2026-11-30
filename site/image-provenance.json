@@ -727,6 +727,18 @@
       "origin": "live-pipeline (id.openedusuite.org, openedusuite realm)",
       "note": "Staff wiki main page signed in via SSO (OIDC jars repaired 2026-11-19)",
       "captured": "2026-11-19"
+    },
+    "suite-docs/assets/ai-chat-blocked.png": {
+      "kind": "suite-live",
+      "origin": "live-pipeline (ai./operaton./n8n.openedusuite.org via openedusuite realm)",
+      "note": "AI chat protection filter notice (commit 776204bf)",
+      "captured": "2026-11-17"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-suite/current/assets/ai-chat-blocked.png": {
+      "kind": "suite-live",
+      "origin": "live-pipeline (ai./operaton./n8n.openedusuite.org via openedusuite realm)",
+      "note": "AI chat protection filter notice (commit 776204bf)",
+      "captured": "2026-11-17"
     }
   }
 }

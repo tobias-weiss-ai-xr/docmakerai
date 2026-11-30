@@ -27,6 +27,8 @@ DOC_DIRS = [
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs" / "version-6",
     SITE / "suite-docs",
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-suite" / "current",
+    SITE / "opensme-docs",
+    SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-opensme" / "current",
 ]
 DE_DIRS = [d for d in DOC_DIRS if "i18n" in str(d)]
 
