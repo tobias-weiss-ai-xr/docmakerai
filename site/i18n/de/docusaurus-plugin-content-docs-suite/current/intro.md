@@ -53,7 +53,7 @@ vollständige Kachelliste steht in [Das Portal](/suite/usage/portal).
 | Terminbuchung | **calrs** | Öffentliche Slot-Buchung, ganz ohne Konto |
 | Digitalisierung | **Kitodo** | Digitalisierungs-Workflows für Sammlungen |
 | Helpdesk | **Request Tracker (RT)** | Support-Tickets |
-| KI-Dienste | **Open WebUI**, **Dify**, **F13**, **OpenScience** | Sprachmodelle, Assistenten, Text- und Forschungswerkbänke |
+| KI & Entwicklung | **Open WebUI**, **Dify**, **F13**, **OpenScience**, **Forgejo** | Sprachmodelle, Assistenten, Text- und Forschungswerkbänke, Code-Repositories |
 | Automatisierung | **n8n**, **Operaton**, **EWOKS** | Workflow-Automatisierung, Prozesse, wissenschaftliche Workflows |
 
 Über diese Instanz hinaus sind im openEduSuite-Projekt weitere
@@ -112,6 +112,16 @@ die für Sie verfügbaren Anwendungen.
   Assistenten um die Modelle der Hochschule bauen
 - **Forschung**: [OpenScience](/suite/usage/openscience) — Agents,
   Tools und Daten-Workflows im Browser
+- **KI & Entwicklung**: [KI & Entwicklung](/suite/ai/overview) — wie Chat,
+  Assistenten, Text-Assistenz, Forschung, Coding-Agents, Modelle und Guardrails zusammenwirken
+- **Code & Repositories**: [Code & Repositories (Forgejo)](/suite/ai/forgejo) —
+  die Git-Forge hinter den Entwicklungsfunktionen
+- **Agentische Entwicklung**: [Agentische Entwicklung](/suite/ai/agentic-development) —
+  repo-bezogene Agent-Läufe in Open WebUI für berechtigte Nutzende
+- **Modelle**: [Modelle und das KI-Gateway](/suite/ai/models) — Aliase,
+  Schlüssel pro App und Budgets
+- **Guardrails**: [KI-Schutz und Guardrails](/suite/ai/guardrails) —
+  Schutzfilter, PII-Behandlung und Fail-Closed-Verhalten
 - **Workflows**: [Workflows (EWOKS)](/suite/usage/ewoks) — wissenschaftliche
   Workflows im Browser bauen und verfolgen
 - **Prozesse**: [Prozesse und Aufgaben (Operaton)](/suite/usage/operaton-tasks)

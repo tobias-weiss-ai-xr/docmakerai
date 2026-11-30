@@ -53,7 +53,7 @@ The apps below are the ones the reference portal at
 | Bookings | **calrs** | Public slot booking, no account needed |
 | Digitization | **Kitodo** | Digitization workflows for collections |
 | Helpdesk | **Request Tracker (RT)** | Support tickets |
-| AI services | **Open WebUI**, **Dify**, **F13**, **OpenScience** | Language models, assistants, text and research workbenches |
+| AI & Development | **Open WebUI**, **Dify**, **F13**, **OpenScience**, **Forgejo** | Language models, assistants, text and research workbenches, code repositories |
 | Automation | **n8n**, **Operaton**, **EWOKS** | Workflow automation, processes, scientific workflows |
 
 Beyond this instance, further openEduSuite components are staged in the
@@ -109,6 +109,16 @@ runs every app — your university's portal shows the apps available to you.
   assemble assistants around the university's models
 - **Research**: [OpenScience](/suite/usage/openscience) — agents,
   tools and data workflows in the browser
+- **AI & Development**: [AI & Development](/suite/ai/overview) — how chat,
+  assistants, text assistance, research, coding agents, models and guardrails fit together
+- **Code & Repositories**: [Code & Repositories (Forgejo)](/suite/ai/forgejo) —
+  the Git forge behind the development features
+- **Agentic Development**: [Agentic Development](/suite/ai/agentic-development) —
+  repo-aware agent runs inside Open WebUI for authorized users
+- **Models**: [Models and the AI Gateway](/suite/ai/models) — aliases,
+  per-app keys and budgets
+- **Guardrails**: [AI Protection and Guardrails](/suite/ai/guardrails) —
+  protection filter, PII handling and fail-closed behavior
 - **Workflows**: [Workflows (EWOKS)](/suite/usage/ewoks) — scientific workflows
   built and followed in the browser
 - **Processes**: [Processes and Tasks (Operaton)](/suite/usage/operaton-tasks) —

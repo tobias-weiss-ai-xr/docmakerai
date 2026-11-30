@@ -90,6 +90,7 @@ spellings. Where we have a guide, it is linked.
 | LaTeX (Overleaf) | LaTeX (Overleaf) | [LaTeX (Overleaf)](/suite/usage/overleaf) |
 | Lernplattform (ILIAS) | Learning platform (ILIAS) | [Learning platform (ILIAS)](/suite/usage/lms) |
 | Open WebUI | Open WebUI | [AI Chat (Open WebUI)](/suite/usage/ai-chat) |
+| Forgejo (Git Forge) | Forgejo (Git Forge) | [Code & Repositories (Forgejo)](/suite/ai/forgejo) |
 | OpenScience | OpenScience | [OpenScience](/suite/usage/openscience) |
 | F13 | F13 | [Text Assistance (F13)](/suite/usage/f13) |
 

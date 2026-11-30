@@ -92,6 +92,7 @@ verlinkt.
 | LaTeX (Overleaf) | LaTeX (Overleaf) | [LaTeX (Overleaf)](/suite/usage/overleaf) |
 | Lernplattform (ILIAS) | Learning platform (ILIAS) | [Lernplattform (ILIAS)](/suite/usage/lms) |
 | Open WebUI | Open WebUI | [KI-Chat (Open WebUI)](/suite/usage/ai-chat) |
+| Forgejo (Git Forge) | Forgejo (Git Forge) | [Code & Repositories (Forgejo)](/suite/ai/forgejo) |
 | OpenScience | OpenScience | [OpenScience](/suite/usage/openscience) |
 | F13 | F13 | [Text-Assistenz (F13)](/suite/usage/f13) |
 
