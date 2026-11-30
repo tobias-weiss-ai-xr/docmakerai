@@ -19,38 +19,85 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from capture.run_screenshot_captures import SCREENSHOT_DIR
 
 
+def _escape_ffmpeg_text(text: str) -> str:
+    return (
+        str(text)
+        .replace("\\", "\\\\")
+        .replace(":", "\\:")
+        .replace("'", "\\'")
+        .replace("%", "\\%")
+    )
+
+
 def make_clip(video_path: Path, mp4_path: Path, t0, start, end) -> Path | None:
-    """Trim webm to [start-t0-0.3s, end-t0+0.8s] and encode h264 mp4."""
+    """Trim webm to the action window and encode an annotated h264 mp4.
+
+    When a ``<stem>_metadata.json`` sidecar exists next to the output, its
+    ``box`` (viewport coordinates) is burned into every frame as a red
+    rectangle and its ``label`` as a short red caption — so the relevant
+    step stays visible even in a short clip.
+    """
     if not video_path.exists() or t0 is None or start is None or end is None:
         return None
     ss = max(0.0, start - t0 - 1.0)
     to = end - t0 + 2.0
     if to - ss < 2.0:
         return None
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-ss",
-            f"{ss:.2f}",
-            "-to",
-            f"{to:.2f}",
-            "-i",
-            str(video_path),
-            "-c:v",
-            "libx264",
-            "-crf",
-            "30",
-            "-pix_fmt",
-            "yuv420p",
-            "-movflags",
-            "+faststart",
-            "-an",
-            str(mp4_path),
-        ],
-        check=True,
-        capture_output=True,
-    )
+
+    # Optional red-box / label overlay from the capture metadata sidecar.
+    vf_parts: list[str] = []
+    meta_path = mp4_path.parent / f"{mp4_path.stem}_metadata.json"
+    try:
+        import json
+
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except Exception:
+        meta = {}
+    box = meta.get("box")
+    label = meta.get("label")
+    if isinstance(box, dict) and all(k in box for k in ("x", "y", "width", "height")):
+        x = int(box["x"])
+        y = int(box["y"])
+        w = int(box["width"])
+        h = int(box["height"])
+        if w > 0 and h > 0:
+            vf_parts.append(f"drawbox=x={x}:y={y}:w={w}:h={h}:color=red:t=4")
+            if label:
+                ty = max(0, y - 22)
+                vf_parts.append(
+                    "drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:"
+                    "text='"
+                    + _escape_ffmpeg_text(label)
+                    + f"':x={x}:y={ty}:fontcolor=red:fontsize=18:"
+                    "box=1:boxcolor=white@0.75:boxborderw=4"
+                )
+    vf = ",".join(vf_parts) if vf_parts else None
+
+    cmd = [
+        "ffmpeg",
+        "-y",
+        "-ss",
+        f"{ss:.2f}",
+        "-to",
+        f"{to:.2f}",
+        "-i",
+        str(video_path),
+    ]
+    if vf:
+        cmd += ["-vf", vf]
+    cmd += [
+        "-c:v",
+        "libx264",
+        "-crf",
+        "30",
+        "-pix_fmt",
+        "yuv420p",
+        "-movflags",
+        "+faststart",
+        "-an",
+        str(mp4_path),
+    ]
+    subprocess.run(cmd, check=True, capture_output=True)
     return mp4_path if mp4_path.exists() and mp4_path.stat().st_size > 1000 else None
 
 

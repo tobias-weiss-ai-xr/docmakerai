@@ -19,6 +19,10 @@ HEADER_TEXT = (255, 255, 255)
 HIGHLIGHT_CIRCLE = (220, 40, 40)
 HIGHLIGHT_FILL = (220, 40, 40, 40)
 ARROW_COLOR = (220, 40, 40)
+BOX_COLOR = (220, 40, 40)
+BOX_FILL = (220, 40, 40, 30)
+LABEL_BG = (220, 40, 40)
+LABEL_TEXT = (255, 255, 255)
 
 CIRCLED_NUMBERS = [
     "\u2460",
@@ -88,6 +92,69 @@ def _draw_arrow_highlight(img: Image.Image, highlight: dict) -> Image.Image:
     return Image.alpha_composite(img, overlay)
 
 
+def _draw_box_highlight(img: Image.Image, highlight: dict) -> Image.Image:
+    x = highlight.get("x", 0)
+    y = highlight.get("y", 0)
+    w = highlight.get("width", 0)
+    h = highlight.get("height", 0)
+
+    pad = max(2, w // 16, h // 16)
+    bbox = (x - pad, y - pad, x + w + pad, y + h + pad)
+
+    overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    overlay_draw = ImageDraw.Draw(overlay)
+    overlay_draw.rectangle(bbox, fill=BOX_FILL, outline=BOX_COLOR, width=4)
+    return Image.alpha_composite(img, overlay)
+
+
+def _draw_label_highlight(
+    img: Image.Image, highlight: dict, label: str = ""
+) -> Image.Image:
+    x = highlight.get("x", 0)
+    y = highlight.get("y", 0)
+    w = highlight.get("width", 0)
+    h = highlight.get("height", 0)
+    text = highlight.get("text", highlight.get("label", highlight.get("caption", label)))
+    if not text:
+        text = highlight.get("value", "")
+
+    # Anchor the label above the target box (or at x,y if no box).
+    if w and h:
+        anchor_x = x
+        anchor_y = max(0, y - 28)
+    else:
+        anchor_x = x
+        anchor_y = y
+
+    font = _load_font(16)
+    overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    overlay_draw = ImageDraw.Draw(overlay)
+
+    try:
+        tb = overlay_draw.textbbox((0, 0), str(text), font=font)
+        tw = tb[2] - tb[0]
+        th = tb[3] - tb[1]
+    except Exception:
+        tw, th = (len(str(text)) * 9, 16)
+
+    pad_x, pad_y = 6, 4
+    bg = (
+        anchor_x,
+        anchor_y,
+        anchor_x + tw + 2 * pad_x,
+        anchor_y + th + 2 * pad_y,
+    )
+    overlay_draw.rectangle(bg, fill=LABEL_BG)
+    overlay_draw.text((anchor_x + pad_x, anchor_y + pad_y), str(text), fill=LABEL_TEXT, font=font)
+    return Image.alpha_composite(img, overlay)
+
+
+# Aliases for compatibility with various naming conventions
+_draw_box = _draw_rectangle = _draw_rectangle_highlight = _draw_rect = _draw_box_highlight
+_draw_label = _draw_text = _draw_text_highlight = _draw_callout = _draw_label_highlight
+_draw_arrow = _draw_arrow_highlight
+
+
 def annotate_frame(
     frame_path: str | Path,
     step_label: str,
@@ -122,6 +189,10 @@ def annotate_frame(
             img = _draw_circle_highlight(img, hl)
         elif hl_type == "arrow":
             img = _draw_arrow_highlight(img, hl)
+        elif hl_type in ("box", "rectangle", "rect", "bounding_box", "outline", "red-box", "red_box"):
+            img = _draw_box_highlight(img, hl)
+        elif hl_type in ("label", "text", "caption", "callout", "annotation", "note"):
+            img = _draw_label_highlight(img, hl)
 
     if output_path:
         output_path = Path(output_path)

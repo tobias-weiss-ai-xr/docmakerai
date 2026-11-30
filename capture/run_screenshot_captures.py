@@ -425,6 +425,7 @@ class ScreenshotRecorder:
                     "label": label,
                     "png_file": annotated_path.name,
                     "png_size_kb": annotated_path.stat().st_size // 1024,
+                    "box": box,
                 },
                 f,
                 indent=2,
