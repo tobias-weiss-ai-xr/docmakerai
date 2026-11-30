@@ -18,36 +18,36 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/architecture/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/architecture/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/administration/backup-restore/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/administration/backup-restore/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/backup-restore/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/backup-restore/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/administration/upgrades/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/administration/upgrades/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/getting-started/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/getting-started/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/architecture/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/architecture/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/hardening/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/hardening/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/getting-started/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/getting-started/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/services/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/services/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/hardening/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/hardening/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/sso/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/sso/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/troubleshooting/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/operation/troubleshooting/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/troubleshooting/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/troubleshooting/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/usage/services/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/usage/services/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/upgrades/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/upgrades/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/usage/sso/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/opensme/usage/sso/"/>
   </url>
   <url>
     <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/sogo5/</loc>
@@ -818,351 +818,375 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/ai-chat/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/ai-chat/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ai-chat/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ai-chat/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/administration/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/administration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/administration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/administration/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ai-chat/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/ai-chat/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ai-chat/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ai-chat/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/administration/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/administration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/administration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/administration/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/bbb/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/bbb/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/bbb/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/bbb/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/operation/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/operation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operation/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/bbb/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/bbb/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/bbb/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/bbb/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operation/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/operation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operation/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/calrs/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/calrs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/calrs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/calrs/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/ai-chat/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/ai-chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ai-chat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ai-chat/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/calrs/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/calrs/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/calrs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/calrs/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ai-chat/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/ai-chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ai-chat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ai-chat/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/chat/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/chat/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/chat/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/chat/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/bbb/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/bbb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/bbb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/bbb/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/chat/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/chat/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/chat/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/chat/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/bbb/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/bbb/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/bbb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/bbb/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/dify/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/dify/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/dify/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/dify/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/calrs/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/calrs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/calrs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/calrs/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/dify/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/dify/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/dify/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/dify/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/calrs/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/calrs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/calrs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/calrs/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/discourse/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/discourse/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/discourse/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/discourse/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/chat/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/chat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/chat/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/discourse/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/discourse/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/discourse/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/discourse/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/chat/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/chat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/chat/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/drawio/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/drawio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/drawio/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/drawio/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/dify/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/dify/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/dify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/dify/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/drawio/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/drawio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/drawio/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/drawio/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/dify/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/dify/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/dify/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/dify/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/ewoks/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/ewoks/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ewoks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ewoks/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/discourse/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/discourse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/discourse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/discourse/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ewoks/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/ewoks/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ewoks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/ewoks/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/discourse/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/discourse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/discourse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/discourse/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/excalidraw/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/excalidraw/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/excalidraw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/excalidraw/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/drawio/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/drawio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/drawio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/drawio/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/excalidraw/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/excalidraw/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/excalidraw/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/excalidraw/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/drawio/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/drawio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/drawio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/drawio/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/f13/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/f13/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/f13/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/f13/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/ewoks/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/ewoks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ewoks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ewoks/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/f13/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/f13/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/f13/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/f13/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ewoks/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/ewoks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ewoks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/ewoks/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/files/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/files/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/files/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/files/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/excalidraw/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/excalidraw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/excalidraw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/excalidraw/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/files/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/files/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/files/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/files/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/excalidraw/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/excalidraw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/excalidraw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/excalidraw/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/grist/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/grist/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/grist/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/grist/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/f13/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/f13/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/f13/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/f13/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/grist/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/grist/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/grist/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/grist/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/f13/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/f13/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/f13/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/f13/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/hedgedoc/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/hedgedoc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/hedgedoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/hedgedoc/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/files/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/files/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/files/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/hedgedoc/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/hedgedoc/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/hedgedoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/hedgedoc/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/files/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/files/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/files/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/helpdesk-create-ticket/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/helpdesk-create-ticket/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/helpdesk-create-ticket/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/helpdesk-create-ticket/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/grist/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/grist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/grist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/grist/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/helpdesk-create-ticket/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/helpdesk-create-ticket/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/helpdesk-create-ticket/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/helpdesk-create-ticket/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/grist/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/grist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/grist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/grist/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/indico/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/indico/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/indico/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/indico/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/hedgedoc/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/hedgedoc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/hedgedoc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/hedgedoc/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/indico/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/indico/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/indico/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/indico/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/hedgedoc/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/hedgedoc/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/hedgedoc/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/hedgedoc/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/kitodo/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/kitodo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/kitodo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/kitodo/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/helpdesk-create-ticket/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/helpdesk-create-ticket/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/helpdesk-create-ticket/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/helpdesk-create-ticket/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/kitodo/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/kitodo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/kitodo/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/kitodo/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/helpdesk-create-ticket/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/helpdesk-create-ticket/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/helpdesk-create-ticket/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/helpdesk-create-ticket/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/lms/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/lms/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/lms/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/lms/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/indico/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/indico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/indico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/indico/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/lms/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/lms/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/lms/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/lms/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/indico/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/indico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/indico/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/indico/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/n8n/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/n8n/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/n8n/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/n8n/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/kitodo/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/kitodo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/kitodo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/kitodo/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/n8n/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/n8n/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/n8n/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/n8n/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/kitodo/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/kitodo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/kitodo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/kitodo/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/nextcloud/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/nextcloud/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/nextcloud/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/nextcloud/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/lms/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/lms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/lms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/lms/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/nextcloud/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/nextcloud/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/nextcloud/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/nextcloud/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/lms/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/lms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/lms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/lms/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/openproject/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/openproject/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openproject/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openproject/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/n8n/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/n8n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/n8n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/n8n/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openproject/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/openproject/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openproject/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openproject/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/n8n/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/n8n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/n8n/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/n8n/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/openscience/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/openscience/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openscience/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openscience/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/nextcloud/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/nextcloud/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/nextcloud/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/nextcloud/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openscience/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/openscience/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openscience/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/openscience/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/nextcloud/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/nextcloud/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/nextcloud/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/nextcloud/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/operaton-tasks/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/operaton-tasks/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operaton-tasks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operaton-tasks/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/openproject/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/openproject/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openproject/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openproject/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operaton-tasks/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/operaton-tasks/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operaton-tasks/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/operaton-tasks/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openproject/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/openproject/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openproject/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openproject/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/overleaf/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/overleaf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/overleaf/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/overleaf/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/openscience/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/openscience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openscience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openscience/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/overleaf/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/overleaf/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/overleaf/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/overleaf/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openscience/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/openscience/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openscience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/openscience/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/portal/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/portal/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/portal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/portal/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/operaton-tasks/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/operaton-tasks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/operaton-tasks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/operaton-tasks/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/portal/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/portal/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/portal/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/portal/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/operaton-tasks/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/operaton-tasks/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/operaton-tasks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/operaton-tasks/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sogo-classic/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sogo-classic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sogo-classic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sogo-classic/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/overleaf/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/overleaf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/overleaf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/overleaf/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sogo-classic/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sogo-classic/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sogo-classic/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sogo-classic/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/overleaf/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/overleaf/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/overleaf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/overleaf/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sso-account/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sso-account/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-account/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-account/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/portal/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/portal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/portal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/portal/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-account/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sso-account/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-account/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-account/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/portal/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/portal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/portal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/portal/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sso-login/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sso-login/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-login/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-login/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sogo-classic/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sogo-classic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sogo-classic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sogo-classic/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-login/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/sso-login/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-login/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/sso-login/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sogo-classic/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sogo-classic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sogo-classic/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sogo-classic/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/typst/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/typst/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/typst/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/typst/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sso-account/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sso-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-account/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/typst/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/typst/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/typst/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/typst/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-account/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sso-account/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-account/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/xwiki/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/xwiki/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/xwiki/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/xwiki/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sso-login/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sso-login/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-login/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-login/"/>
   </url>
   <url>
-    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/xwiki/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/xwiki/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/xwiki/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/xwiki/"/>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-login/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/sso-login/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-login/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/sso-login/"/>
+  </url>
+  <url>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/typst/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/typst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/typst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/typst/"/>
+  </url>
+  <url>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/typst/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/typst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/typst/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/typst/"/>
+  </url>
+  <url>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/xwiki/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/xwiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/xwiki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/xwiki/"/>
+  </url>
+  <url>
+    <loc>https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/xwiki/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tobias-weiss-ai-xr.github.io/docmakerai/de/suite/usage/xwiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/xwiki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tobias-weiss-ai-xr.github.io/docmakerai/suite/usage/xwiki/"/>
   </url>
 </urlset>
