@@ -34,7 +34,7 @@ Passworts erfolgt an einer zentralen Stelle.
 
 Die Anwendungen unten sind die, die das Referenz-Portal unter
 [home.openedusuite.org](https://home.openedusuite.org) zeigt — die
-vollständige Kachelliste steht in [Das Portal](/suite/portal).
+vollständige Kachelliste steht in [Das Portal](/suite/usage/portal).
 
 | Bereich | Anwendung | Wofür |
 |---------|-----------|-------|
@@ -64,64 +64,68 @@ die für Sie verfügbaren Anwendungen.
 
 ## Die Dokumentation im Überblick
 
-- **Portal**: [Das Portal](/suite/portal) — Ihr digitaler Arbeitsplatz
+- **Portal**: [Das Portal](/suite/usage/portal) — Ihr digitaler Arbeitsplatz
   mit allen App-Kacheln an einem Ort
-- **Anmeldung und Ihr Konto**: [Anmelden: Ein Login für alle Anwendungen](/suite/sso-login)
-  und [Ihr Konto](/suite/sso-account) — ein Login für alle Anwendungen,
+- **Anmeldung und Ihr Konto**: [Anmelden: Ein Login für alle Anwendungen](/suite/usage/sso-login)
+  und [Ihr Konto](/suite/usage/sso-account) — ein Login für alle Anwendungen,
   Passwortwechsel, Zwei-Faktor-Authentifizierung
-- **Dateien**: [Dateien mit OpenCloud](/suite/files) — Dateien speichern,
+- **Dateien**: [Dateien mit OpenCloud](/suite/usage/files) — Dateien speichern,
   teilen und gemeinsam bearbeiten
-- **Dateien (klassische Cloud)**: [Dateien (Nextcloud)](/suite/nextcloud) —
+- **Dateien (klassische Cloud)**: [Dateien (Nextcloud)](/suite/usage/nextcloud) —
   die klassische Cloud neben OpenCloud
-- **Klassische Post**: [Mail klassisch: SOGo (Personal & Studierende)](/suite/sogo-classic)
+- **Klassische Post**: [Mail klassisch: SOGo (Personal & Studierende)](/suite/usage/sogo-classic)
   — die beiden klassischen Webmail-Instanzen
-- **Chat**: [Chat (Element)](/suite/chat) — Nachrichten im offenen
+- **Chat**: [Chat (Element)](/suite/usage/chat) — Nachrichten im offenen
   Matrix-Netzwerk, mit der Erstanmelde-Verifizierung erklärt
-- **Forum**: [Forum (Discourse)](/suite/discourse) — Fragen, Ankündigungen
+- **Forum**: [Forum (Discourse)](/suite/usage/discourse) — Fragen, Ankündigungen
   und Threads, ohne Konto lesbar
-- **Wiki**: [Wiki (XWiki)](/suite/xwiki) — die gemeinsame Wissensbasis und
+- **Wiki**: [Wiki (XWiki)](/suite/usage/xwiki) — die gemeinsame Wissensbasis und
   das Beschäftigten-Wiki
-- **Projekte**: [Projekte und Aufgaben (OpenProject)](/suite/openproject)
+- **Projekte**: [Projekte und Aufgaben (OpenProject)](/suite/usage/openproject)
   — Pläne, Status, Arbeitspakete und Zeitpläne
-- **Konferenzen**: [Videokonferenzen (BigBlueButton)](/suite/bbb) — Ihre
+- **Konferenzen**: [Videokonferenzen (BigBlueButton)](/suite/usage/bbb) — Ihre
   Konferenzräume für Lehrveranstaltungen, Seminare, Besprechungen
-- **Paper**: [Papier schreiben (Typst)](/suite/typst) — Textsatz im
+- **Paper**: [Papier schreiben (Typst)](/suite/usage/typst) — Textsatz im
   Browser, mit Live-Vorschau
-- **Diagramme**: [Diagramme (draw.io)](/suite/drawio) — Flussdiagramme
+- **Diagramme**: [Diagramme (draw.io)](/suite/usage/drawio) — Flussdiagramme
   und Netzwerkpläne im Browser
-- **Whiteboard**: [Whiteboard (Excalidraw)](/suite/excalidraw) — Ideen auf
+- **Whiteboard**: [Whiteboard (Excalidraw)](/suite/usage/excalidraw) — Ideen auf
   einem gemeinsamen Board skizzieren
-- **LaTeX**: [LaTeX (Overleaf)](/suite/overleaf) — Paper, live kompiliert
-- **Notizen**: [Notizen (HedgeDoc)](/suite/hedgedoc) — gemeinsame
+- **LaTeX**: [LaTeX (Overleaf)](/suite/usage/overleaf) — Paper, live kompiliert
+- **Notizen**: [Notizen (HedgeDoc)](/suite/usage/hedgedoc) — gemeinsame
   Markdown-Notizen
-- **Kurse**: [Lernplattform (ILIAS)](/suite/lms) — Kurse und Materialien
+- **Kurse**: [Lernplattform (ILIAS)](/suite/usage/lms) — Kurse und Materialien
   der eigenen Suite
-- **Veranstaltungen**: [Veranstaltungen (Indico)](/suite/indico) — der
+- **Veranstaltungen**: [Veranstaltungen (Indico)](/suite/usage/indico) — der
   Campus-Veranstaltungskalender, von der Ankündigung bis ins Archiv
-- **Formulare**: [Formulare und Tabellen (Grist)](/suite/grist) —
+- **Formulare**: [Formulare und Tabellen (Grist)](/suite/usage/grist) —
   souveräne Datenerfassung, vom Formular zur Tabelle
-- **Terminbuchung**: [Terminbuchung (calrs)](/suite/calrs) — öffentliche
+- **Terminbuchung**: [Terminbuchung (calrs)](/suite/usage/calrs) — öffentliche
   Slot-Buchung für jedes Mitglied, ganz ohne Konto
-- **Bibliothek**: [Bibliothek (Kitodo)](/suite/kitodo) — digitalisierte
+- **Bibliothek**: [Bibliothek (Kitodo)](/suite/usage/kitodo) — digitalisierte
   Sammlungen
-- **Text-KI**: [Text-Assistenz (F13)](/suite/f13) — KI für Behördentexte,
+- **Text-KI**: [Text-Assistenz (F13)](/suite/usage/f13) — KI für Behördentexte,
   mit Quellenprüfung
-- **KI-Chat**: [KI-Chat (Open WebUI)](/suite/ai-chat) — Fragen stellen und
+- **KI-Chat**: [KI-Chat (Open WebUI)](/suite/usage/ai-chat) — Fragen stellen und
   mit Texten arbeiten
-- **KI-Assistenten**: [Eigene KI-Assistenten bauen (Dify)](/suite/dify) —
+- **KI-Assistenten**: [Eigene KI-Assistenten bauen (Dify)](/suite/usage/dify) —
   Assistenten um die Modelle der Hochschule bauen
-- **Forschung**: [OpenScience](/suite/openscience) — Agents,
+- **Forschung**: [OpenScience](/suite/usage/openscience) — Agents,
   Tools und Daten-Workflows im Browser
-- **Workflows**: [Workflows (EWOKS)](/suite/ewoks) — wissenschaftliche
+- **Workflows**: [Workflows (EWOKS)](/suite/usage/ewoks) — wissenschaftliche
   Workflows im Browser bauen und verfolgen
-- **Prozesse**: [Prozesse und Aufgaben (Operaton)](/suite/operaton-tasks)
+- **Prozesse**: [Prozesse und Aufgaben (Operaton)](/suite/usage/operaton-tasks)
   — Ihre Aufgaben und Prozesse starten
-- **Automatisierung**: [Automatisierung mit n8n](/suite/n8n) — kleine
+- **Automatisierung**: [Automatisierung mit n8n](/suite/usage/n8n) — kleine
   Automatisierungen bauen, die Anwendungen verbinden
-- **Helpdesk**: [Helpdesk: Ein Ticket erstellen](/suite/helpdesk-create-ticket)
+- **Helpdesk**: [Helpdesk: Ein Ticket erstellen](/suite/usage/helpdesk-create-ticket)
   — das Support-Ticketsystem (Request Tracker)
 - **SOGo** (E-Mail, Kalender, Kontakte, Aufgaben) ist hier vollständig
   dokumentiert: beginnen Sie mit [SOGo 6](/sogo6/) oder [SOGo 5](/sogo5/)
+- **Verwaltung**: [Verwaltung der Suite](/suite/administration) —
+  Benutzerverwaltung, Rollen und App-Konfiguration
+- **Betrieb**: [Betrieb der Suite](/suite/operation) — Bereitstellung,
+  Updates, Überwachung und Fehlerbehebung
 
 ## Wo Sie beginnen
 

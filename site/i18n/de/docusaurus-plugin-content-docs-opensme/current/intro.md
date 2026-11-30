@@ -37,21 +37,21 @@ Installation aktiviert ist.
 ## Wohin als Nächstes
 
 - **Stack auf dem eigenen Server installieren:**
-  [Erste Schritte](./getting-started.md)
+  [Erste Schritte](./operation/getting-started.md)
 - **Zusammenhänge verstehen:**
-  [Architektur](./architecture.md)
+  [Architektur](./operation/architecture.md)
 - **Was der Stack ausliefert:**
-  [Dienste](./services.md)
+  [Dienste](./usage/services.md)
 - **Wie Anmeldung und Konten funktionieren:**
-  [Single Sign-On](./sso.md)
+  [Single Sign-On](./usage/sso.md)
 - **Sichern, wiederherstellen, verschlüsseln, extern versenden:**
-  [Sichern und wiederherstellen](./backup-restore.md)
+  [Sichern und wiederherstellen](./administration/backup-restore.md)
 - **Bestehende Installation aktualisieren:**
-  [Aktualisierungen](./upgrades.md)
+  [Aktualisierungen](./administration/upgrades.md)
 - **Installation härten:**
-  [Härtung](./hardening.md)
+  [Härtung](./operation/hardening.md)
 - **Häufige Probleme lösen:**
-  [Fehlerbehebung](./troubleshooting.md)
+  [Fehlerbehebung](./operation/troubleshooting.md)
 
 Die maßgebliche, versionskontrollierte Dokumentation lebt im
 [openSME-compose-Repository](https://github.com/tobias-weiss-ai-xr/opensme-compose)

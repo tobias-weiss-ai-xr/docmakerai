@@ -125,11 +125,17 @@ def test_no_shifted_table_content(md_files):
 
 
 def test_no_broken_asset_links(md_files):
-    """Every `](./assets/...)` reference must resolve to a real file."""
+    """Every `](./assets/...)` or `](../assets/...)` reference must resolve to a real file."""
     bad = []
     for name, path in md_files.items():
         for i, line in enumerate(_read(path), 1):
-            for ref in re.findall(r"\./assets/([^)\s]+)", line):
+            # ../assets/ — resolve relative to parent's parent (files in subdirs)
+            for ref in re.findall(r"\.\./assets/([^)\s]+)", line):
+                target = path.parent.parent / "assets" / ref.rstrip(")")
+                if not target.exists():
+                    bad.append(f"{name}:{i} -> assets/{ref}")
+            # ./assets/ — resolve relative to parent (not preceded by another dot)
+            for ref in re.findall(r"(?<!\.)\./assets/([^)\s]+)", line):
                 target = path.parent / "assets" / ref.rstrip(")")
                 if not target.exists():
                     bad.append(f"{name}:{i} -> assets/{ref}")
@@ -1154,7 +1160,7 @@ _GHOST_TILES = [
 ]
 
 _H2 = re.compile(r"^##[^#]", re.M)
-_PORTAL_LINK = re.compile(r"\]\(/suite/portal\)")
+_PORTAL_LINK = re.compile(r"\]\(/suite/(?:usage/)?portal\)")
 _ACCESSIBILITY = re.compile(r"(?i)^##.*(accessibility|barrierefrei)", re.M)
 # pages that legitimately carry no portal link / accessibility section
 _NAV_EXEMPT = {"intro.md", "portal.md", "sso-login.md", "sso-account.md"}
@@ -1201,14 +1207,15 @@ def test_suite_pages_have_accessibility_sections(md_files):
 def test_en_de_h2_structure_mirrors():
     """EN and DE suite pages must have the same H2 section count."""
     bad = []
-    for en in sorted(_SUITE_EN.glob("*.md")):
-        de = _SUITE_DE / en.name
+    for en in sorted(_SUITE_EN.rglob("*.md")):
+        rel = en.relative_to(_SUITE_EN)
+        de = _SUITE_DE / rel
         if not de.exists():
             continue
         n_en = len(_H2.findall(en.read_text(encoding="utf-8")))
         n_de = len(_H2.findall(de.read_text(encoding="utf-8")))
         if n_en != n_de:
-            bad.append(f"{en.name}: EN={n_en} DE={n_de}")
+            bad.append(f"{rel}: EN={n_en} DE={n_de}")
     assert not bad, "EN/DE H2 drift:\n" + "\n".join(bad)
 
 
@@ -1233,8 +1240,9 @@ def _section_metrics(text):
 def test_en_de_section_depth_mirrors():
     """DE sections must carry EN's substance (bullets, table rows, words)."""
     bad = []
-    for en in sorted(_SUITE_EN.glob("*.md")):
-        de = _SUITE_DE / en.name
+    for en in sorted(_SUITE_EN.rglob("*.md")):
+        rel = en.relative_to(_SUITE_EN)
+        de = _SUITE_DE / rel
         if not de.exists():
             continue
         se = _section_metrics(en.read_text(encoding="utf-8"))
@@ -1245,10 +1253,10 @@ def test_en_de_section_depth_mirrors():
             for metric in ("bullets", "rows"):
                 if abs(ve[metric] - vd[metric]) >= 3:
                     bad.append(
-                        f"{en.name} [{ve['name'][:30]}] {metric}: EN={ve[metric]} DE={vd[metric]}"
+                        f"{rel} [{ve['name'][:30]}] {metric}: EN={ve[metric]} DE={vd[metric]}"
                     )
             if vd["words"] < ve["words"] * 0.55 and ve["words"] > 60:
                 bad.append(
-                    f"{en.name} [{ve['name'][:30]}] words: EN={ve['words']} DE={vd['words']}"
+                    f"{rel} [{ve['name'][:30]}] words: EN={ve['words']} DE={vd['words']}"
                 )
     assert not bad, "EN/DE section-depth gaps:\n" + "\n".join(bad)

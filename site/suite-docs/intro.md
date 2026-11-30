@@ -34,7 +34,7 @@ happens in one central place.
 
 The apps below are the ones the reference portal at
 [home.openedusuite.org](https://home.openedusuite.org) shows — see
-[The Portal](/suite/portal) for the full tile list.
+[The Portal](/suite/usage/portal) for the full tile list.
 
 | Area | App | What it's for |
 |------|-----|---------------|
@@ -63,62 +63,66 @@ runs every app — your university's portal shows the apps available to you.
 
 ## The Documentation at a Glance
 
-- **Portal**: [The Portal](/suite/portal) — your digital workplace with
+- **Portal**: [The Portal](/suite/usage/portal) — your digital workplace with
   all app tiles in one place
-- **Signing in and your account**: [Signing In: One Login for All Apps](/suite/sso-login)
-  and [Your Account](/suite/sso-account) — one login for all apps,
+- **Signing in and your account**: [Signing In: One Login for All Apps](/suite/usage/sso-login)
+  and [Your Account](/suite/usage/sso-account) — one login for all apps,
   password changes, two-factor authentication
-- **Files**: [Files with OpenCloud](/suite/files) — store, share and work
+- **Files**: [Files with OpenCloud](/suite/usage/files) — store, share and work
   on files together
-- **Files (classic cloud)**: [Files (Nextcloud)](/suite/nextcloud) — the
+- **Files (classic cloud)**: [Files (Nextcloud)](/suite/usage/nextcloud) — the
   classic cloud next to OpenCloud
-- **Mail classic**: [Mail classic: SOGo (Staff & Students)](/suite/sogo-classic)
+- **Mail classic**: [Mail classic: SOGo (Staff & Students)](/suite/usage/sogo-classic)
   — the two classic webmail instances
-- **Chat**: [Chat (Element)](/suite/chat) — messaging on the open Matrix
+- **Chat**: [Chat (Element)](/suite/usage/chat) — messaging on the open Matrix
   network, with first-login verification explained
-- **Forum**: [Forum (Discourse)](/suite/discourse) — questions,
+- **Forum**: [Forum (Discourse)](/suite/usage/discourse) — questions,
   announcements and threads, readable without an account
-- **Wiki**: [Wiki (XWiki)](/suite/xwiki) — the shared knowledge base and
+- **Wiki**: [Wiki (XWiki)](/suite/usage/xwiki) — the shared knowledge base and
   the staff wiki
-- **Projects**: [Projects and Tasks (OpenProject)](/suite/openproject) —
+- **Projects**: [Projects and Tasks (OpenProject)](/suite/usage/openproject) —
   plans, statuses, work packages, and timelines
-- **Conferences**: [Video Conferences (BigBlueButton)](/suite/bbb) — your
+- **Conferences**: [Video Conferences (BigBlueButton)](/suite/usage/bbb) — your
   conference rooms for lectures, seminars, and meetings
-- **Papers**: [Writing Papers (Typst)](/suite/typst) — typesetting in the
+- **Papers**: [Writing Papers (Typst)](/suite/usage/typst) — typesetting in the
   browser, with live preview
-- **Diagrams**: [Diagrams (draw.io)](/suite/drawio) — flowcharts and
+- **Diagrams**: [Diagrams (draw.io)](/suite/usage/drawio) — flowcharts and
   network plans in the browser
-- **Whiteboard**: [Whiteboard (Excalidraw)](/suite/excalidraw) — sketch
+- **Whiteboard**: [Whiteboard (Excalidraw)](/suite/usage/excalidraw) — sketch
   ideas on a shared board
-- **LaTeX**: [LaTeX (Overleaf)](/suite/overleaf) — papers compiled live
-- **Notes**: [Notes (HedgeDoc)](/suite/hedgedoc) — shared Markdown notes
-- **Courses**: [Learning platform (ILIAS)](/suite/lms) — the suite's own
+- **LaTeX**: [LaTeX (Overleaf)](/suite/usage/overleaf) — papers compiled live
+- **Notes**: [Notes (HedgeDoc)](/suite/usage/hedgedoc) — shared Markdown notes
+- **Courses**: [Learning platform (ILIAS)](/suite/usage/lms) — the suite's own
   courses and materials
-- **Events**: [Events (Indico)](/suite/indico) — the campus event
+- **Events**: [Events (Indico)](/suite/usage/indico) — the campus event
   calendar, from announcement to archive
-- **Forms**: [Forms and Tables (Grist)](/suite/grist) — sovereign data
+- **Forms**: [Forms and Tables (Grist)](/suite/usage/grist) — sovereign data
   capture, from form to table
-- **Bookings**: [Bookings (calrs)](/suite/calrs) — public slot booking for
+- **Bookings**: [Bookings (calrs)](/suite/usage/calrs) — public slot booking for
   every member, no account needed
-- **Library**: [Library (Kitodo)](/suite/kitodo) — digitized collections
-- **Text AI**: [Text Assistance (F13)](/suite/f13) — AI for administrative
+- **Library**: [Library (Kitodo)](/suite/usage/kitodo) — digitized collections
+- **Text AI**: [Text Assistance (F13)](/suite/usage/f13) — AI for administrative
   texts, with source checks
-- **AI Chat**: [AI Chat (Open WebUI)](/suite/ai-chat) — ask questions and
+- **AI Chat**: [AI Chat (Open WebUI)](/suite/usage/ai-chat) — ask questions and
   work with texts
-- **AI Assistants**: [Build Your Own AI Assistants (Dify)](/suite/dify) —
+- **AI Assistants**: [Build Your Own AI Assistants (Dify)](/suite/usage/dify) —
   assemble assistants around the university's models
-- **Research**: [OpenScience](/suite/openscience) — agents,
+- **Research**: [OpenScience](/suite/usage/openscience) — agents,
   tools and data workflows in the browser
-- **Workflows**: [Workflows (EWOKS)](/suite/ewoks) — scientific workflows
+- **Workflows**: [Workflows (EWOKS)](/suite/usage/ewoks) — scientific workflows
   built and followed in the browser
-- **Processes**: [Processes and Tasks (Operaton)](/suite/operaton-tasks) —
+- **Processes**: [Processes and Tasks (Operaton)](/suite/usage/operaton-tasks) —
   your tasks and starting processes
-- **Automation**: [Automation with n8n](/suite/n8n) — build small
+- **Automation**: [Automation with n8n](/suite/usage/n8n) — build small
   automations that connect your apps
-- **Helpdesk**: [Helpdesk: Create a Ticket](/suite/helpdesk-create-ticket)
+- **Helpdesk**: [Helpdesk: Create a Ticket](/suite/usage/helpdesk-create-ticket)
   — the support ticket system (Request Tracker)
 - **SOGo** (mail, calendar, contacts, tasks) is fully documented here:
   start with [SOGo 6](/sogo6/) or [SOGo 5](/sogo5/)
+- **Administration**: [Suite Administration](/suite/administration) —
+  user management, roles, and app configuration
+- **Operation**: [Operating the Suite](/suite/operation) — deployment,
+  updates, monitoring, and troubleshooting
 
 ## Where to Start
 

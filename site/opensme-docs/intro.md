@@ -35,21 +35,21 @@ files in the source repository determine what is enabled for a given deployment.
 ## Where to go next
 
 - **Install the stack on your own server:**
-  [Getting Started](./getting-started.md)
+  [Getting Started](./operation/getting-started.md)
 - **Understand how the pieces fit:**
-  [Architecture](./architecture.md)
+  [Architecture](./operation/architecture.md)
 - **What the stack ships:**
-  [Services](./services.md)
+  [Services](./usage/services.md)
 - **How login and accounts work:**
-  [Single Sign-On](./sso.md)
+  [Single Sign-On](./usage/sso.md)
 - **Back up, restore, encrypt, ship off-site:**
-  [Backup and Restore](./backup-restore.md)
+  [Backup and Restore](./administration/backup-restore.md)
 - **Update an existing deployment:**
-  [Upgrades](./upgrades.md)
+  [Upgrades](./administration/upgrades.md)
 - **Harden the deployment:**
-  [Hardening](./hardening.md)
+  [Hardening](./operation/hardening.md)
 - **Solve common problems:**
-  [Troubleshooting](./troubleshooting.md)
+  [Troubleshooting](./operation/troubleshooting.md)
 
 The authoritative, version-controlled documentation lives in the
 [openSME-compose repository](https://github.com/tobias-weiss-ai-xr/opensme-compose)
