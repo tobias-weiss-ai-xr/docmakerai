@@ -16,34 +16,39 @@ import PageSEO from '@site/src/components/PageSEO';
 
 # Dateien und Ordner
 
-Die **Files**-App ist Ihr persönlicher Cloud-Speicher. Sie öffnet bei **All
-files** und zeigt Ordner und Dateien in einer Tabelle mit den Spalten **Name**,
-**Size** und **Modified**.
+Die **Dateien**-App ist Ihr persönlicher Cloud-Speicher. Sie öffnet bei **Alle
+Dateien** und zeigt Ordner und Dateien in einer Tabelle mit den Spalten **Name**,
+**Größe** und **Geändert**.
 
 ## Ansichten
 
 Die linke Sidebar hat diese Ansichten:
 
-- **All files** — alles in Ihrem persönlichen Speicher
-- **Personal files** — nur Ihre eigenen Dateien
-- **Recent** — zuletzt geänderte Dateien
-- **Favorites** — Ordner und Dateien, die Sie als Favoriten markiert haben
-- **Shares** — mit den Unterseiten **Deleted shares**, **File requests**,
-  **Pending shares**, **Shared by link**, **Shared with others** und
-  **Shared with you**
-- **Folder tree** — die Ordnerhierarchie
-- **Deleted files** — der Papierkorb
+- **Alle Dateien** — alles in Ihrem persönlichen Speicher
+- **Persönliche Dateien** — nur Ihre eigenen Dateien
+- **Neueste** — zuletzt geänderte Dateien
+- **Favoriten** — Ordner und Dateien, die Sie als Favoriten markiert haben
+- **Freigaben** — mit den Unterseiten **Ausstehende Freigaben**,
+  **Dateianfragen**, **Gelöschte Freigaben**, **Mit Ihnen geteilt**,
+  **Über einen Link geteilt** und **Von Ihnen geteilt**
+- **Ordnerbaum** — die Ordnerhierarchie
+- **Gelöschte Dateien** — der Papierkorb
 
-Die Sidebar zeigt außerdem das Speicherkontingent und **Files settings**.
+Die Sidebar zeigt außerdem das Speicherkontingent und **Dateien-Einstellungen**.
 
 ## Anlegen und hochladen
 
-Wählen Sie **New** in der Hauptansicht. Das Menü bietet:
+Wählen Sie **Neu** in der Hauptansicht. Das Menü bietet:
 
-- **Upload from device** — **Upload files** oder **Upload folders**
-- **Create new** — **New folder**, **Create file request**, **New document**,
-  **New presentation**, **New spreadsheet**, **New text file**, **New PDF form**,
-  **Create templates folder** und **Add folder description**
+- **Dateien hochladen** oder **Ordner hochladen**
+- **Neuer Ordner**
+- **Dateianfrage erstellen**
+- **Neues Dokument**, **Neue Präsentation**, **Neue Tabelle**,
+  **Neue Textdatei** und **Neues PDF-Formular**
+- **Vorlagenordner erstellen**
+- **Ordnerbeschreibung hinzufügen**
+
+![Neu-Menü: Dateien oder Ordner hochladen und neue Elemente anlegen](../assets/hessenbox-files-new-de.jpg)
 
 Beim Hochladen öffnet sich die Dateiauswahl Ihres Computers; die gewählten Dateien
 landen im aktuellen Ordner. Beim Anlegen eines Ordners geben Sie einen Namen ein;
@@ -52,33 +57,33 @@ beim Anlegen eines Dokuments öffnet sich der passende Editor.
 ## Mit Dateien und Ordnern arbeiten
 
 Öffnen Sie eine Zeile über den Ordnernamen, um in einen Ordner zu wechseln. Das
-**Actions**-Menü eines Ordners bietet:
+**Aktionen**-Menü eines Ordners bietet:
 
-- **Add to favorites**
+- **Zu Favoriten hinzufügen**
 - **Details**
-- **Rename**
-- **Move or copy**
-- **Set reminder**
-- **Open locally**
-- **Download**
-- **Delete folder**
+- **Umbenennen**
+- **Verschieben oder kopieren**
+- **Erinnerung setzen**
+- **Lokal öffnen**
+- **Herunterladen**
+- **Ordner löschen**
 
-Dateien haben ein ähnliches Actions-Menü mit Download und Löschen. Die
-Details-Sidebar hat die Tabs **Sharing** und **Activity**.
+Dateien haben ein ähnliches Aktionen-Menü mit Herunterladen und Löschen. Die
+Details-Sidebar hat die Tabs **Teilen** und **Aktivität**.
 
-Mit **Filters** grenzen Sie die Liste ein, mit **Switch to grid view** ändern Sie
-das Layout, und das Suchfeld **Search here …** findet Dateien. Die Ansicht ist
-nach **Name**, **Size** und **Modified** sortierbar.
+Mit **Filter** grenzen Sie die Liste ein, mit **Zur Kachelansicht wechseln** ändern
+Sie das Layout, und das Suchfeld **Hier suchen …** findet Dateien. Die Ansicht ist
+nach **Name**, **Größe** und **Geändert** sortierbar.
 
 ## Favoriten und Papierkorb
 
-Markieren Sie einen Ordner oder eine Datei als Favorit, um sie in **Favorites** zu
-halten. Löschen verschiebt eine Datei in **Deleted files**; dort stellen Sie sie
+Markieren Sie einen Ordner oder eine Datei als Favorit, um sie in **Favoriten** zu
+halten. Löschen verschiebt eine Datei in **Gelöschte Dateien**; dort stellen Sie sie
 wieder her oder entfernen sie endgültig.
 
 ## WebDAV und Desktop-Sync
 
-Das Dialogfenster **Files settings** zeigt eine **WebDAV URL**, zum Beispiel:
+Das Dialogfenster **Dateien-Einstellungen** zeigt eine **WebDAV-URL**, zum Beispiel:
 
 ```text
 https://next.hessenbox.de/remote.php/dav/files/<account>/
@@ -86,20 +91,21 @@ https://next.hessenbox.de/remote.php/dav/files/<account>/
 
 Nutzen Sie diese URL mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client, um
 Ihre Dateien auf einen lokalen Computer zu synchronisieren. Das Dialogfenster hat
-außerdem **Copy to clipboard** und einen Link **How to access files using WebDAV**.
+außerdem **In die Zwischenablage kopieren** und einen Link **So greifen Sie mit
+WebDAV auf Dateien zu**.
 
-## Files settings
+## Dateien-Einstellungen
 
-Das Dialogfenster **Files settings** gruppiert Optionen unter:
+Das Dialogfenster **Dateien-Einstellungen** gruppiert Optionen unter:
 
-- **General** — Favoriten zuerst, Ordner vor Dateien, Ordnerbaum-Ansicht, Standardansicht
-- **Appearance** — versteckte Dateien, Dateityp-Spalte, Dateiendungen, Bildvorschauen zuschneiden
-- **Additional settings** — Empfehlungen, Ordnerbeschreibung
-- **Warnings** — Warnung vor Änderung der Dateiendung, Warnung vor dem Löschen
+- **Allgemein** — Favoriten zuerst, Ordner vor Dateien, Ordnerbaum-Ansicht, Standardansicht
+- **Aussehen** — versteckte Dateien, Dateityp-Spalte, Dateiendungen, Bildvorschauen zuschneiden
+- **Zusätzliche Einstellungen** — Empfehlungen, Ordnerbeschreibung
+- **Warnungen** — Warnung vor Änderung der Dateiendung, Warnung vor dem Löschen
 - **WebDAV**
-- **Keyboard shortcuts**
+- **Tastaturkürzel**
 
-## Tastaturkürzel in Files
+## Tastaturkürzel in Dateien
 
 Das Dialogfenster listet:
 
@@ -123,9 +129,10 @@ Das Dialogfenster listet:
 ## Barrierefreiheit
 
 - Tabellen werden mit ihren Spaltenüberschriften angesagt; die Sortierbuttons
-  **Name**, **Size** und **Modified** ändern die Reihenfolge.
-- Buttons sind benannt, zum Beispiel **Open folder …**, **Sharing options** und
-  **Actions**. `Tab` (ggf. mehrfach), bis Sie den gewünschten Button hören.
+  **Name**, **Größe** und **Geändert** ändern die Reihenfolge.
+- Buttons sind benannt, zum Beispiel **Ordner … öffnen**, **Freigabeoptionen** und
+  **Aktionen**. `Tab` (ggf. mehrfach), bis Sie den gewünschten Button hören.
 - `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
-
-Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine Browser-Erweiterung wie Dark Reader.
+- Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
+  Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
+  Browser-Erweiterung wie Dark Reader.

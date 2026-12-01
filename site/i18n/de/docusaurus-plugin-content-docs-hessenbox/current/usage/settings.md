@@ -18,15 +18,16 @@ import PageSEO from '@site/src/components/PageSEO';
 
 ## Persönliche Informationen
 
-**Settings** → **Personal info** zeigt:
+**Einstellungen** → **Persönliche Informationen** zeigt:
 
 - Ihre Gruppen
-- Ihr Speicherkontingent, zum Beispiel **78 GB of 1 TB (8%)**
-- **Profile picture** — PNG oder JPG hochladen, aus Files wählen oder entfernen
-- **Full name**, **Pronouns**, **Email**, zusätzliche E-Mail-Adressen
-- **Phone number**, **Location**, **Date of birth**
-- **Language**, **Locale**, **First day of week**, **Timezone**
-- **Website**, **X (formerly Twitter)**, **Bluesky**, **Fediverse (e.g.
+- Ihr Speicherkontingent, zum Beispiel **78 GB von 1 TB (8%)**
+- **Profilbild** — PNG oder JPG hochladen, aus Dateien wählen oder entfernen
+- **Vollständiger Name**, **Pronomen**, **E-Mail-Adresse**, zusätzliche
+  E-Mail-Adressen
+- **Telefonnummer**, **Ort**, **Geburtsdatum**
+- **Sprache**, **Gebietsschema**, **Erster Tag der Woche**, **Zeitzone**
+- **Webseite**, **X (früher Twitter)**, **Bluesky**, **Fediverse (wie z. B.
   Mastodon)**
 
 Profilfelder haben Sichtbarkeitsstufen; der Scope-Button neben einem Feld zeigt,
@@ -35,56 +36,60 @@ Sie, wer ihn sehen kann.
 
 ## Weitere Einstellungsseiten
 
-Die Settings-Navigation hat:
+Die Einstellungsnavigation hat:
 
-- **Personal info**
-- **Security**
-- **Notifications**
-- **Sharing**
-- **Appearance and accessibility**
-- **Availability**
-- **Flow**
-- **Privacy**
+- **Persönliche Informationen**
+- **Sicherheit**
+- **Benachrichtigungen**
+- **Teilen**
+- **Aussehen und Barrierefreiheit**
+- **Verfügbarkeit**
+- **Ablauf**
+- **Datenschutz**
 
-**Appearance and accessibility** steuert Theme, Kontrast und Schrift.
-**Security** verwaltet Sitzungen und Geräte. **Notifications** steuert, welche
-Ereignisse Benachrichtigungen auslösen. **Sharing** steuert das Standardverhalten
-beim Teilen. **Availability** und **Flow** betreffen Präsenz und automatisierte
-Abläufe.
+**Aussehen und Barrierefreiheit** steuert Design, Kontrast und Schrift.
+**Sicherheit** verwaltet Sitzungen und Geräte. **Benachrichtigungen** steuert,
+welche Ereignisse Benachrichtigungen auslösen. **Teilen** steuert das
+Standardverhalten beim Teilen. **Verfügbarkeit** und **Ablauf** betreffen Präsenz
+und automatisierte Abläufe.
 
-## Settings-Menü
+![Aussehen und Barrierefreiheit: System-, helles, dunkles und kontrastreiches Design](../assets/hessenbox-settings-appearance-de.jpg)
 
-Das **Settings-Menü** oben rechts neben Ihrem Namen bietet:
+## Einstellungen-Menü
 
-- **Show QR code for mobile app login**
-- **Appearance and accessibility**
-- **Settings**
-- **Accounts**
-- **Help & privacy**
-- **Log out**
+Das **Einstellungen-Menü** oben rechts neben Ihrem Namen bietet:
 
-**Accounts** zeigt Account- und Gerinformationen.
+- **QR-Code für die Anmeldung in der Mobile-App anzeigen**
+- **Aussehen und Barrierefreiheit**
+- **Einstellungen**
+- **Konten**
+- **Hilfe & Datenschutz**
+- **Abmelden**
+
+**Konten** zeigt Account- und Geräteinformationen.
 
 ## Kontingent und Speicher
 
-Die Files-Sidebar zeigt das Kontingent, zum Beispiel **78 GB of 1 TB used** mit
-einem Fortschrittsbalken. Das genaue Kontingent hängt vom Account ab. Löschen
-verschiebt Dateien in **Deleted files**; endgültiges Entfernen gibt Platz frei.
+Die Dateien-Sidebar zeigt das Kontingent, zum Beispiel **78 GB von 1 TB
+verwendet** mit einem Fortschrittsbalken. Das genaue Kontingent hängt vom Account
+ab. Löschen verschiebt Dateien in **Gelöschte Dateien**; endgültiges Entfernen
+gibt Platz frei.
 
 ## WebDAV und Sync
 
-Das Dialogfenster **Files settings** zeigt eine **WebDAV URL**:
+Das Dialogfenster **Dateien-Einstellungen** zeigt eine **WebDAV-URL**:
 
 ```text
 https://next.hessenbox.de/remote.php/dav/files/<account>/
 ```
 
 Nutzen Sie sie mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client. Das
-Dialogfenster hat **Copy to clipboard** und **How to access files using WebDAV**.
+Dialogfenster hat **In die Zwischenablage kopieren** und **So greifen Sie mit
+WebDAV auf Dateien zu**.
 
 ## Tastaturkürzel
 
-Die Files-Kürzel stehen in [Dateien und Ordner](./files#tastaturkürzel-in-files). Häufige:
+Die Dateien-Kürzel stehen in [Dateien und Ordner](./files#tastaturkürzel-in-dateien). Häufige:
 
 - `A` öffnet Dateiaktionen
 - `S` schaltet Favorit um
@@ -104,8 +109,8 @@ Die Files-Kürzel stehen in [Dateien und Ordner](./files#tastaturkürzel-in-file
 - **Screenreader (NVDA):** Der Lesemodus erlaubt das Bewegen durch die Seite; der
   Fokusmodus ist nötig, um in Felder zu tippen. `h` springt zwischen Überschriften.
 - `Escape` verlässt den Fokusmodus des Screenreaders und löscht in der Regel keine
-  Formularwerte; schließen Sie ein Dialogfenster mit dem sichtbaren **Close**- oder
-  **Cancel**-Button.
+  Formularwerte; schließen Sie ein Dialogfenster mit dem sichtbaren **Schließen**-
+  oder **Abbrechen**-Button.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
   Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
   Browser-Erweiterung wie Dark Reader.

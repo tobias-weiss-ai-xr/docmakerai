@@ -29,22 +29,22 @@ dass Sie bereits angemeldet sind, und beschreiben, was Sie in der Oberfläche se
 
 Das App-Menü oben links enthält:
 
-- **Files** — Dateien und Ordner, Freigaben, Dateianfragen und gelöschte Dateien
-- **Photos** — alle Medien, Alben, Ordner, Favoriten und Orte
-- **Activity** — Änderungen an Dateien, Freigaben, Kalender, Kontakten und Boards
-- **Contacts** — Adressbücher, Kontaktgruppen und Teams
-- **Calendar** — Termine, geteilte Kalender und Terminpläne
+- **Dateien** — Dateien und Ordner, Freigaben, Dateianfragen und gelöschte Dateien
+- **Fotos** — alle Medien, Alben, Ordner, Favoriten und Orte
+- **Aktivität** — Änderungen an Dateien, Freigaben, Kalender, Kontakten und Boards
+- **Kontakte** — Adressbücher, Kontaktgruppen und Teams
+- **Kalender** — Termine, geteilte Kalender und Terminpläne
 - **Deck** — Boards und Karten für kleine Projekte
-- **Tasks** — Aufgabenlisten, verbunden mit dem persönlichen Kalender und Deck-Boards
+- **Aufgaben** — Aufgabenlisten, verbunden mit dem persönlichen Kalender und Deck-Boards
 
-Das **Settings-Menü** neben Ihrem Namen bietet Ihr Profil, **Appearance and
-accessibility**, **Settings**, **Accounts**, **Help & privacy** und **Log out**.
+Das **Einstellungen-Menü** neben Ihrem Namen bietet Ihr Profil, **Aussehen und
+Barrierefreiheit**, **Einstellungen**, **Konten**, **Hilfe & Datenschutz** und **Abmelden**.
 
 ## Speicherplatz
 
-Ihr persönlicher Speicher hat ein Kontingent. Die Files-Sidebar zeigt die Nutzung,
-zum Beispiel **78 GB of 1 TB used** — die Zahlen unterscheiden sich je Account.
-Gelöschte Dateien bleiben in **Deleted files**, bis sie endgültig entfernt werden.
+Ihr persönlicher Speicher hat ein Kontingent. Die Dateien-Sidebar zeigt die Nutzung,
+zum Beispiel **78 GB von 1 TB verwendet** — die Zahlen unterscheiden sich je Account.
+Gelöschte Dateien bleiben in **Gelöschte Dateien**, bis sie endgültig entfernt werden.
 
 ## Einstieg
 

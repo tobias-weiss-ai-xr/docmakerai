@@ -41,6 +41,8 @@ The simple editor asks for:
 - **Attendees** — search for people
 - **Save**
 
+![Simple event editor: title, start and end date/time, time zone, location and description](../assets/hessenbox-calendar-event-en.jpg)
+
 Choose **More details** for the detailed editor. It adds:
 
 - **Add reminder**

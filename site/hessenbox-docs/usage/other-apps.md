@@ -34,6 +34,8 @@ view groups cards by due date: **Overdue**, **Today**, **Tomorrow**, **Next 7
 days**, **Later** and **No due**. **Add card** creates a card; cards can be
 dragged between lists.
 
+![Deck: upcoming cards grouped by due date](../assets/hessenbox-deck-en.jpg)
+
 ## Tasks
 
 **Tasks** collects task lists. The sidebar has **All**, **Current**, **Personal**,

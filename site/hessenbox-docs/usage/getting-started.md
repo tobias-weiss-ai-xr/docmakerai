@@ -36,6 +36,8 @@ The top-left menu lists the apps:
 - **Deck**
 - **Tasks**
 
+![App menu: Files, Photos, Activity, Contacts, Calendar, Deck and Tasks](../assets/hessenbox-app-menu-en.jpg)
+
 Use the menu to switch apps. The currently open app is marked as active.
 
 ## The settings menu

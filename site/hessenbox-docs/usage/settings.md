@@ -51,6 +51,8 @@ The settings navigation has:
 events send notifications. **Sharing** controls default sharing behaviour.
 **Availability** and **Flow** relate to presence and automated workflows.
 
+![Appearance and accessibility: system, light, dark and high-contrast designs](../assets/hessenbox-settings-appearance-en.jpg)
+
 ## Settings menu
 
 The top-right **Settings menu** next to your name offers:

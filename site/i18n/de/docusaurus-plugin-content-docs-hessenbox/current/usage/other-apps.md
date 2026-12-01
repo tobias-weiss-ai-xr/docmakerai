@@ -1,55 +1,60 @@
 ---
-title: "Photos, Deck, Tasks und Activity"
+title: "Fotos, Deck, Aufgaben und Aktivität"
 sidebar_label: "Weitere Apps"
 sidebar_position: 6
-description: "Photos, Deck, Tasks und Activity in next.hessenbox nutzen"
+description: "Fotos, Deck, Aufgaben und Aktivität in next.hessenbox nutzen"
 ---
 import PageSEO from '@site/src/components/PageSEO';
 
 <PageSEO
-  title="Photos, Deck, Tasks und Activity"
-  description="Photos, Deck, Tasks und Activity in next.hessenbox nutzen"
-  keywords={["next.hessenbox", "Photos", "Deck", "Tasks", "Activity"]}
+  title="Fotos, Deck, Aufgaben und Aktivität"
+  description="Fotos, Deck, Aufgaben und Aktivität in next.hessenbox nutzen"
+  keywords={["next.hessenbox", "Fotos", "Deck", "Aufgaben", "Aktivität"]}
   suffix="next.hessenbox"
   defaultKeywords={["Hessenbox", "Hochschule"]}
 />
 
-# Photos, Deck, Tasks und Activity
+# Fotos, Deck, Aufgaben und Aktivität
 
-## Photos
+## Fotos
 
-Die **Photos**-App zeigt **All media** und hat Filter für **Photos**, **Videos**,
-**Albums**, **Collaborative albums**, **Folders**, **Favorites**, **On this day**,
-**Shared with you** und **Places**.
+Die **Fotos**-App zeigt **Alle Medien** und hat Filter für **Fotos**, **Videos**,
+**Alben**, **Gemeinsame Alben**, **Ordner**, **Favoriten**, **An diesem Tag**,
+**Mit Ihnen geteilt** und **Orte**.
 
-**Create new album from filters** baut ein Album aus einem Filterset.
-**Photos settings** öffnet die App-Einstellungen. Ohne Medien sagt die Seite
-**No photos or videos in here**.
+**Neues Album aus Filtern erstellen** baut ein Album aus einem Filterset.
+**Fotoeinstellungen** öffnet die App-Einstellungen. Ohne Medien sagt die Seite
+**Keine Fotos oder Videos vorhanden**.
 
 ## Deck
 
-**Deck** organisiert Arbeit als Boards und Karten. Die Sidebar hat **Upcoming
-cards**, **All boards**, **Add board**, **Import board** und **Deck settings**. Die
-Hauptansicht gruppiert Karten nach Fälligkeit: **Overdue**, **Today**, **Tomorrow**,
-**Next 7 days**, **Later** und **No due**. **Add card** erstellt eine Karte; Karten
-lassen sich zwischen Listen ziehen.
+**Deck** organisiert Arbeit als Boards und Karten. Die Sidebar hat **Anstehende
+Karten**, **Alle Boards**, **Board hinzufügen**, **Board importieren** und
+**Deck-Einstellungen**. Die Hauptansicht gruppiert Karten nach Fälligkeit:
+**Überfällig**, **Heute**, **Morgen**, **Nächste 7 Tage**, **Später** und
+**Kein Fälligkeitsdatum**. **Karte hinzufügen** erstellt eine Karte; Karten lassen
+sich zwischen Listen ziehen.
 
-## Tasks
+![Deck: anstehende Karten nach Fälligkeit](../assets/hessenbox-deck-de.jpg)
 
-**Tasks** sammelt Aufgabenlisten. Die Sidebar hat **All**, **Current**, **Personal**,
-Aufgabenlisten aus Deck-Boards, **Add List…**, **Trash bin** und **Tasks settings**.
+## Aufgaben
 
-Tippen Sie eine Aufgabe in **Add a current task to "Personal"…**, um sie
+**Aufgaben** sammelt Aufgabenlisten. Die Sidebar hat **Alle**, **Aktuell**,
+**Persönlich**, Aufgabenlisten aus Deck-Boards, **Liste hinzufügen…**,
+**Papierkorb** und **Aufgabeneinstellungen**.
+
+Tippen Sie eine Aufgabe in **Aktuelle Aufgabe zu „Persönlich“ hinzufügen…**, um sie
 hinzuzufügen. Aufgaben haben Checkboxen, Notizen und Stern-Schalter; aus Deck
 übernommene Aufgaben können schreibgeschützt sein. Listen lassen sich umbenennen
-und mit **Hide subtasks** ein- oder ausblenden.
+und mit **Unteraufgaben ausblenden** ein- oder ausblenden.
 
-## Activity
+## Aktivität
 
-**Activity** zeigt Änderungen im Dienst. Die Sidebar filtert nach **All
-activities**, **By you**, **By others**, **Teams**, **Favorites**, **File
-changes**, **Security**, **File shares**, **Calendar**, **Tasks**, **Comments**,
-**Contacts** und **Deck**. **Activity settings** öffnet die App-Einstellungen.
+**Aktivität** zeigt Änderungen im Dienst. Die Sidebar filtert nach **Alle
+Aktivitäten**, **Von Ihnen**, **Von anderen**, **Teams**, **Favoriten**,
+**Dateiänderungen**, **Sicherheit**, **Dateifreigaben**, **Kalender**, **Aufgaben**,
+**Kommentare**, **Kontakte** und **Deck**. **Aktivitätseinstellungen** öffnet die
+App-Einstellungen.
 
 Einträge sind nach Tag gruppiert und zeigen, wer was geändert hat, zum Beispiel
 eine Dateiänderung oder eine Gruppenmitgliedschaft.
@@ -57,12 +62,14 @@ eine Dateiänderung oder eine Gruppenmitgliedschaft.
 ## Benachrichtigungen
 
 Der Glocken-Button in der oberen Leiste öffnet Benachrichtigungen. Die Seite
-**Notifications** unter Settings steuert, welche Benachrichtigungen Sie erhalten.
+**Benachrichtigungen** unter Einstellungen steuert, welche Benachrichtigungen Sie
+erhalten.
 
 ## Barrierefreiheit
 
 - App-Namen und Filter-Namen sind Links oder Überschriften; `Tab` plus die
   sichtbaren Namen reichen zur Orientierung.
 - `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
-
-Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine Browser-Erweiterung wie Dark Reader.
+- Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
+  Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
+  Browser-Erweiterung wie Dark Reader.

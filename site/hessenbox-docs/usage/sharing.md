@@ -41,6 +41,8 @@ On this instance the public link dialog requires:
 - **Enable link expiration (enforced)** — enter an expiration date
 - **Create share** / **Cancel**
 
+![Public link dialog: password protection and enforced expiration](../assets/hessenbox-sharing-link-en.jpg)
+
 Once created, the link appears under **Link shares** with its address and can be
 copied to recipients. Public links allow people without an account to open the
 shared item, subject to the password and expiry.

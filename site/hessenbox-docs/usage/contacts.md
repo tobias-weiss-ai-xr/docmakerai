@@ -38,6 +38,8 @@ Under **Teams** you can create your own teams for sharing. Choose **Create a new
 team**; the description says you can add Nextcloud users, contacts, or anyone via
 email. Teams appear in the sidebar and are used in sharing and activity views.
 
+![Create a new team: own teams for sharing](../assets/hessenbox-contacts-team-en.jpg)
+
 ## Contacts settings
 
 The **Contacts settings** button opens the app settings. Use it to manage address

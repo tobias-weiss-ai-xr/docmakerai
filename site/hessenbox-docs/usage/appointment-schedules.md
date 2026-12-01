@@ -102,18 +102,6 @@ In the sidebar, the **Actions** menu of a schedule offers:
 - **Edit** — reopen the same form; **Update** saves the changes
 - **Delete** — remove the schedule
 
-## Why this is worth promoting
-
-- Office hours become a **single public link** instead of an email thread.
-- Guests book **without an account**, which lowers the barrier for students,
-  external partners and the wider Hessian higher education consortium.
-- **Conflict checking** and **buffers** prevent double bookings and back-to-back
-  appointments.
-- Limits such as **max slots per day** and **how far ahead** bookings are
-  allowed keep the offer manageable.
-- The same feature serves advising, consultation hours and service desks across
-  the consortium's institutions.
-
 ## Accessibility
 
 - Start from the top with `Ctrl+Home` (German keyboards: `Strg+Pos1`) and then

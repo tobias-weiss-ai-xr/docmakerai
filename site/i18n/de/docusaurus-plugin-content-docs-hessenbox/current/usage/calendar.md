@@ -16,47 +16,51 @@ import PageSEO from '@site/src/components/PageSEO';
 
 # Kalender
 
-Die **Calendar**-App öffnet in einer Monatsansicht. Die linke Sidebar hat einen
-Datumsauswähler, **Previous month**, **Next month**, **Create new event**,
-**Today**, ein Suchfeld **Filter events …** und die Kalenderliste.
+Die **Kalender**-App öffnet in einer Monatsansicht. Die linke Sidebar hat einen
+Datumsauswähler, **Vorheriger Monat**, **Nächster Monat**, **Neuen Termin
+erstellen**, **Heute**, ein Suchfeld **Termine filtern …** und die Kalenderliste.
 
-Kalender erscheinen unter **My calendars** (zum Beispiel **Geburtstage von
-Kontakten**, **Personal** und aus Deck geteilte Kalender), unter **Meeting
-proposals** und unter **Appointment schedules**. Jeder Kalender hat **Edit
-calendar** oder **Edit and share calendar** und einen **Create new**-Button.
+Kalender erscheinen unter **Meine Kalender** (zum Beispiel **Geburtstage von
+Kontakten**, **Persönlich** und aus Deck geteilte Kalender), unter
+**Besprechungsvorschläge** und unter **Terminpläne**. Jeder Kalender hat
+**Kalender bearbeiten** oder **Kalender bearbeiten und teilen** und einen
+**Neu erstellen**-Button.
 
 ## Termin anlegen
 
-Wählen Sie **Create new event** oder klicken Sie auf einen Zeitbereich im Grid.
+Wählen Sie **Neuen Termin erstellen** oder klicken Sie auf einen Zeitbereich im
+Grid.
 
 Der einfache Editor fragt nach:
 
-- **Title**
-- **Start date** und **Start time**
-- **End date** und **End time**
-- **Change time zone** (die aktuelle Zeitzone wird angezeigt)
-- **All day**
-- **Location**
-- **Description**
-- **Attendees** — Personen suchen
-- **Save**
+- **Titel**
+- **Startdatum** und **Startzeit**
+- **Enddatum** und **Endzeit**
+- **Zeitzone ändern** (die aktuelle Zeitzone wird angezeigt)
+- **Ganztägig**
+- **Ort**
+- **Beschreibung**
+- **Teilnehmer** — Personen suchen
+- **Speichern**
 
-Über **More details** öffnet sich der ausführliche Editor. Er ergänzt:
+![Einfacher Termineditor: Titel, Start- und Enddatum/-zeit, Zeitzone, Ort und Beschreibung](../assets/hessenbox-calendar-event-de.jpg)
 
-- **Add reminder**
-- **Does not repeat** / Wiederholung
+Über **Weitere Details** öffnet sich der ausführliche Editor. Er ergänzt:
+
+- **Erinnerung hinzufügen**
+- **Wiederholung**
 - **Status**
-- **When shared show** (vollständiger oder eingeschränkter Termin)
-- **Show as** (zum Beispiel busy)
-- **Categories**
-- **Color**
-- **Attachments**
+- **Bei Freigabe anzeigen** (vollständiger oder eingeschränkter Termin)
+- **Anzeigen als** (zum Beispiel „beschäftigt“)
+- **Kategorien**
+- **Farbe**
+- **Anhänge**
 
 ## Kalender verwalten
 
-Mit **Edit calendar** / **Edit and share calendar** benennen Sie einen Kalender um,
-ändern Farbe, teilen oder löschen ihn. **Calendar settings** öffnet die
-App-Einstellungen. **Trash bin** enthält gelöschte Termine.
+Mit **Kalender bearbeiten** / **Kalender bearbeiten und teilen** benennen Sie einen
+Kalender um, ändern Farbe, teilen oder löschen ihn. **Kalender-Einstellungen**
+öffnet die App-Einstellungen. **Papierkorb** enthält gelöschte Termine.
 
 ## Terminpläne
 
@@ -66,11 +70,12 @@ Siehe [Terminpläne](./appointment-schedules) für Anlegen und Teilen.
 ## Barrierefreiheit
 
 - Das Kalender-Grid ist eine Tabelle mit Wochentags- und Tageszellen. Der
-  Datumsauswähler, **Previous month**, **Next month** und **Today** sind benannte
-  Buttons.
-- Im Termin-Editor sind die Felder **Title**, **Start date**, **Start time**,
-  **End date**, **End time**, **Location**, **Description** und **Attendees**.
+  Datumsauswähler, **Vorheriger Monat**, **Nächster Monat** und **Heute** sind
+  benannte Buttons.
+- Im Termin-Editor sind die Felder **Titel**, **Startdatum**, **Startzeit**,
+  **Enddatum**, **Endzeit**, **Ort**, **Beschreibung** und **Teilnehmer**.
   `Tab` (ggf. mehrfach), bis Sie das Feld hören.
 - `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
-
-Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine Browser-Erweiterung wie Dark Reader.
+- Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
+  Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
+  Browser-Erweiterung wie Dark Reader.

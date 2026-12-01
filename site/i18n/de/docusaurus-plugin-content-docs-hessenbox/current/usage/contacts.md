@@ -16,40 +16,45 @@ import PageSEO from '@site/src/components/PageSEO';
 
 # Kontakte
 
-Die **Contacts**-App verwaltet Adressbücher, Kontaktgruppen und Teams.
+Die **Kontakte**-App verwaltet Adressbücher, Kontaktgruppen und Teams.
 
 ## Adressbücher
 
-Die Sidebar bietet **Import contacts**, **New contact**, **All contacts**, einen
-**Add address book**-Button und Ihre Adressbücher. Ist ein Adressbuch leer, zeigt
-die Seite **There are no contacts yet** mit einem **Create contact**-Button.
+Die Sidebar bietet **Kontakte importieren**, **Neuer Kontakt**, **Alle Kontakte**,
+einen **Adressbuch hinzufügen**-Button und Ihre Adressbücher. Ist ein Adressbuch
+leer, zeigt die Seite **Es gibt noch keine Kontakte** mit einem **Kontakt
+erstellen**-Button.
 
-**Import contacts** nimmt eine Kontaktdatei (zum Beispiel vCard oder CSV) und
+**Kontakte importieren** nimmt eine Kontaktdatei (zum Beispiel vCard oder CSV) und
 fügt die Einträge einem Adressbuch hinzu.
 
 ## Kontaktgruppen
 
-**Add contact group** legt eine Gruppe innerhalb eines Adressbuchs an. Nutzen Sie
-Gruppen, um Kontakte nach Rolle oder Team zu organisieren.
+**Kontaktgruppe hinzufügen** legt eine Gruppe innerhalb eines Adressbuchs an.
+Nutzen Sie Gruppen, um Kontakte nach Rolle oder Team zu organisieren.
 
 ## Teams
 
 Unter **Teams** können Sie eigene Teams für Freigaben anlegen. Wählen Sie
-**Create a new team**; die Beschreibung sagt, dass Sie Nextcloud-Nutzer, Kontakte
-oder Personen per E-Mail hinzufügen können. Teams erscheinen in der Sidebar und
-werden in Freigaben und Activity-Ansichten genutzt.
+**Ein neues Team erstellen**; die Beschreibung sagt, dass Sie Nextcloud-Nutzer,
+Kontakte oder Personen per E-Mail hinzufügen können. Teams erscheinen in der
+Sidebar und werden in Freigaben und Aktivitätsansichten genutzt.
 
-## Contacts settings
+![Neues Team erstellen: eigener Teamname für Freigaben](../assets/hessenbox-contacts-team-de.jpg)
 
-Der Button **Contacts settings** öffnet die App-Einstellungen. Damit verwalten Sie
-Adressbücher und Kontaktgruppen.
+## Kontakte-Einstellungen
+
+Der Button **Einstellungen der Kontakte-App öffnen** öffnet die App-Einstellungen.
+Damit verwalten Sie Adressbücher und Kontaktgruppen.
 
 ## Barrierefreiheit
 
-- Die Sidebar listet Buttons **Import contacts**, **New contact**, **Add address
-  book**, **Add contact group** und **Create a new team**.
-- Der Hauptbereich wird als **Contacts** angesagt; leere Adressbücher zeigen einen
-  klaren **There are no contacts yet**-Hinweis.
+- Die Sidebar listet Buttons **Kontakte importieren**, **Neuer Kontakt**,
+  **Adressbuch hinzufügen**, **Kontaktgruppe hinzufügen** und **Ein neues Team
+  erstellen**.
+- Der Hauptbereich wird als **Kontakte** angesagt; leere Adressbücher zeigen einen
+  klaren **Es gibt noch keine Kontakte**-Hinweis.
 - `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
-
-Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine Browser-Erweiterung wie Dark Reader.
+- Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
+  Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
+  Browser-Erweiterung wie Dark Reader.

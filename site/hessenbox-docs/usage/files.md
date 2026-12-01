@@ -45,6 +45,8 @@ Choose **New** in the main view. The menu offers:
   **New presentation**, **New spreadsheet**, **New text file**, **New PDF form**,
   **Create templates folder** and **Add folder description**
 
+![New menu: upload files or folders and create new items](../assets/hessenbox-files-new-en.jpg)
+
 Uploading opens your computer's file picker; the selected files land in the
 current folder. Creating a folder asks for a name; creating a document opens the
 appropriate editor.
