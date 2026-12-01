@@ -30,9 +30,9 @@ import PageSEO from '@site/src/components/PageSEO';
 - **Webseite**, **X (früher Twitter)**, **Bluesky**, **Fediverse (wie z. B.
   Mastodon)**
 
-Profilfelder haben Sichtbarkeitsstufen; der Scope-Button neben einem Feld zeigt,
-ob der Wert lokal, föderiert oder öffentlich ist. Über den Scope-Button ändern
-Sie, wer ihn sehen kann.
+Profilfelder haben Sichtbarkeitsstufen; der Button **Ändern des Geltungsbereich von …** neben einem Feld zeigt, ob der Wert lokal, federated oder öffentlich ist. Über diesen Button ändern Sie, wer ihn sehen kann.
+
+![Persönliche Informationen: Profilbild, Details, Sprache, Gebietsschema, erster Wochentag und Zeitzone](../assets/hessenbox-settings-profile-de.jpg)
 
 ## Weitere Einstellungsseiten
 
@@ -86,6 +86,8 @@ https://next.hessenbox.de/remote.php/dav/files/<account>/
 Nutzen Sie sie mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client. Das
 Dialogfenster hat **In die Zwischenablage kopieren** und **So greifen Sie mit
 WebDAV auf Dateien zu**.
+
+![WebDAV-Bereich: WebDAV-URL und Kopierbutton](../assets/hessenbox-webdav-de.jpg)
 
 ## Tastaturkürzel
 

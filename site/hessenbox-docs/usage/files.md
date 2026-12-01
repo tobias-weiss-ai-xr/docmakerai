@@ -65,6 +65,8 @@ folder offers:
 - **Download**
 - **Delete folder**
 
+![Folder Actions menu: add to favorites, details, rename, move or copy, set reminder, open locally, download and delete](../assets/hessenbox-file-actions-en.jpg)
+
 Files have a similar actions menu with download and delete. The details sidebar
 has tabs for **Sharing** and **Activity**.
 

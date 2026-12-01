@@ -33,6 +33,8 @@ Profile fields have visibility scopes; the scope button next to a field shows
 whether the value is local, federated or public. Use the scope button to change
 who can see it.
 
+![Personal info: profile picture, details, language, locale, week start and time zone](../assets/hessenbox-settings-profile-en.jpg)
+
 ## Other settings pages
 
 The settings navigation has:
@@ -82,6 +84,8 @@ https://next.hessenbox.de/remote.php/dav/files/<account>/
 
 Use it with a WebDAV client or the Nextcloud desktop client. The dialog has
 **Copy to clipboard** and **How to access files using WebDAV**.
+
+![WebDAV section: WebDAV URL and copy button](../assets/hessenbox-webdav-en.jpg)
 
 ## Keyboard shortcuts
 

@@ -30,7 +30,7 @@ fügt die Einträge einem Adressbuch hinzu.
 
 ## Kontaktgruppen
 
-**Kontaktgruppe hinzufügen** legt eine Gruppe innerhalb eines Adressbuchs an.
+**Add contact group** legt eine Gruppe innerhalb eines Adressbuchs an. In der deutschen Oberfläche bleibt dieser Button teilweise englisch.
 Nutzen Sie Gruppen, um Kontakte nach Rolle oder Team zu organisieren.
 
 ## Teams
@@ -44,13 +44,13 @@ Sidebar und werden in Freigaben und Aktivitätsansichten genutzt.
 
 ## Kontakte-Einstellungen
 
-Der Button **Einstellungen der Kontakte-App öffnen** öffnet die App-Einstellungen.
+Der Button **Kontakte-Einstellungen** (Screenreader-Name: **Einstellungen der Kontakte-App öffnen**) öffnet die App-Einstellungen.
 Damit verwalten Sie Adressbücher und Kontaktgruppen.
 
 ## Barrierefreiheit
 
 - Die Sidebar listet Buttons **Kontakte importieren**, **Neuer Kontakt**,
-  **Adressbuch hinzufügen**, **Kontaktgruppe hinzufügen** und **Ein neues Team
+  **Adressbuch hinzufügen**, **Add contact group** und **Ein neues Team
   erstellen**.
 - Der Hauptbereich wird als **Kontakte** angesagt; leere Adressbücher zeigen einen
   klaren **Es gibt noch keine Kontakte**-Hinweis.

@@ -36,7 +36,7 @@ Der einfache Editor fragt nach:
 - **Titel**
 - **Startdatum** und **Startzeit**
 - **Enddatum** und **Endzeit**
-- **Zeitzone ändern** (die aktuelle Zeitzone wird angezeigt)
+- **Change time zone (current: Europe/Berlin)** — die aktuelle Zeitzone wird angezeigt
 - **Ganztägig**
 - **Ort**
 - **Beschreibung**
@@ -45,16 +45,18 @@ Der einfache Editor fragt nach:
 
 ![Einfacher Termineditor: Titel, Start- und Enddatum/-zeit, Zeitzone, Ort und Beschreibung](../assets/hessenbox-calendar-event-de.jpg)
 
-Über **Weitere Details** öffnet sich der ausführliche Editor. Er ergänzt:
+Über **Weitere Einzelheiten** öffnet sich der ausführliche Editor. Er ergänzt:
 
 - **Erinnerung hinzufügen**
-- **Wiederholung**
+- **Wiederholt sich nicht** / Wiederholung
 - **Status**
-- **Bei Freigabe anzeigen** (vollständiger oder eingeschränkter Termin)
-- **Anzeigen als** (zum Beispiel „beschäftigt“)
+- **Anzeigen, wenn geteilt** (vollständiger oder eingeschränkter Termin)
+- **Anzeigen als** (zum Beispiel „Beschäftigt“)
 - **Kategorien**
-- **Farbe**
-- **Anhänge**
+- **Farbauswahl**
+- **Anhänge** (z. B. „Keine Anhänge“)
+
+![Detaillierter Termineditor: Erinnerung, Status, Anzeige, Kategorien, Farbe und Anhänge](../assets/hessenbox-calendar-details-de.jpg)
 
 ## Kalender verwalten
 

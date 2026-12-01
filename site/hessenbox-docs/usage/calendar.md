@@ -54,6 +54,8 @@ Choose **More details** for the detailed editor. It adds:
 - **Color**
 - **Attachments**
 
+![Detailed event editor: reminder, status, sharing visibility, categories, color and attachments](../assets/hessenbox-calendar-details-en.jpg)
+
 ## Manage calendars
 
 Use **Edit calendar** / **Edit and share calendar** to rename, change colour,

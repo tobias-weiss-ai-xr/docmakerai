@@ -102,6 +102,19 @@ In the sidebar, the **Actions** menu of a schedule offers:
 - **Edit** — reopen the same form; **Update** saves the changes
 - **Delete** — remove the schedule
 
+![Appointment schedule Actions menu: Preview, Copy link, Duplicate, Edit and Delete](../assets/hessenbox-appointment-actions-en.jpg)
+
+## Troubleshooting
+
+- **Save is disabled** — enter an **Appointment name** first.
+- **No slots appear** — set a start and end time for that weekday under **Booking availability**. Days without a window show **No times set**.
+- **A slot disappears** — a checked conflict calendar already has an event there, or another guest has booked it.
+- **No bookings beyond the horizon** — the default limit is **2 months**. Change **Limit how far in the future appointments can be booked** if you need later dates.
+- **Too few slots per day** — check **Max slots per day**, the buffers and **Minimum time before next slot**.
+- **Bookings are in the wrong calendar** — verify **Booking calendar**; bookings are written there.
+- **Guests cannot see the page** — share the exact public link. The schedule owner needs an account, but guests do not.
+- **The link is not protected** — an appointment schedule link is public; anyone with the link can book. There is no automatic password or expiry like a file public link.
+
 ## Accessibility
 
 - Start from the top with `Ctrl+Home` (German keyboards: `Strg+Pos1`) and then

@@ -68,6 +68,8 @@ beim Anlegen eines Dokuments öffnet sich der passende Editor.
 - **Herunterladen**
 - **Ordner löschen**
 
+![Aktionen-Menü eines Ordners: Favorit, Details, Umbenennen, Verschieben, Erinnerung, lokal öffnen, Herunterladen und Löschen](../assets/hessenbox-file-actions-de-main.jpg)
+
 Dateien haben ein ähnliches Aktionen-Menü mit Herunterladen und Löschen. Die
 Details-Sidebar hat die Tabs **Teilen** und **Aktivität**.
 

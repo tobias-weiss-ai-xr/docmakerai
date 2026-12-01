@@ -26,6 +26,8 @@ Die **Fotos**-App zeigt **Alle Medien** und hat Filter für **Fotos**, **Videos*
 **Fotoeinstellungen** öffnet die App-Einstellungen. Ohne Medien sagt die Seite
 **Keine Fotos oder Videos vorhanden**.
 
+![Fotos: alle Medien mit Filtern für Fotos, Videos, Alben, Ordner und Orte](../assets/hessenbox-photos-de.jpg)
+
 ## Deck
 
 **Deck** organisiert Arbeit als Boards und Karten. Die Sidebar hat **Anstehende
@@ -41,12 +43,14 @@ sich zwischen Listen ziehen.
 
 **Aufgaben** sammelt Aufgabenlisten. Die Sidebar hat **Alle**, **Aktuell**,
 **Persönlich**, Aufgabenlisten aus Deck-Boards, **Liste hinzufügen…**,
-**Papierkorb** und **Aufgabeneinstellungen**.
+**Papierkorb** und **Aufgaben-Einstellungen**.
 
-Tippen Sie eine Aufgabe in **Aktuelle Aufgabe zu „Persönlich“ hinzufügen…**, um sie
+Tippen Sie eine Aufgabe in **Eine aktuelle Aufgabe zu „Persönlich“ hinzufügen…**, um sie
 hinzuzufügen. Aufgaben haben Checkboxen, Notizen und Stern-Schalter; aus Deck
 übernommene Aufgaben können schreibgeschützt sein. Listen lassen sich umbenennen
-und mit **Unteraufgaben ausblenden** ein- oder ausblenden.
+und mit **Teilaufgaben ausblenden** ein- oder ausblenden.
+
+![Aufgaben: aktuelle Aufgabenliste mit aus Deck übernommenen Aufgaben](../assets/hessenbox-tasks-de.jpg)
 
 ## Aktivität
 
@@ -58,6 +62,8 @@ App-Einstellungen.
 
 Einträge sind nach Tag gruppiert und zeigen, wer was geändert hat, zum Beispiel
 eine Dateiänderung oder eine Gruppenmitgliedschaft.
+
+![Aktivität: Änderungen nach Tag gruppiert](../assets/hessenbox-activity-de.jpg)
 
 ## Benachrichtigungen
 

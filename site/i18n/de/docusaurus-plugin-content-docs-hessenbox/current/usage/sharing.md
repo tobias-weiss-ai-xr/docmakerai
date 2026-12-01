@@ -24,10 +24,12 @@ Freigaben werden in der Details-Sidebar einer Datei oder eines Ordners verwaltet
 
 Unter **Teilen** → **Interne Freigaben**:
 
-- **Suche nach internen Empfängern** findet Personen und Teams im Dienst.
-- **Personen mit Zugriff** listet alle, die bereits Zugriff haben.
+- **Nach internen Empfängern suchen** findet Personen und Teams im Dienst.
+- **Andere mit Zugriff** listet alle, die bereits Zugriff haben.
 - **Internen Link kopieren** kopiert einen Link für Personen, die bereits
   angemeldet sind.
+
+![Interne Freigaben: Nach internen Empfängern suchen, Zugriffsliste und internen Link kopieren](../assets/hessenbox-sharing-internal-de.jpg)
 
 Wählen Sie einen Empfänger und bestätigen Sie die Freigabe. Der Empfänger sieht
 das Element in **Mit Ihnen geteilt**.
@@ -71,7 +73,7 @@ Nutzen Sie das zum Einsammeln von Dokumenten.
 
 - Die Freigaben-Sidebar hat die Tabs **Teilen** und **Aktivität**; die Tab-Namen
   werden angesagt.
-- Felder sind benannt: **Suche nach internen Empfängern**, **Externe Empfänger
+- Felder sind benannt: **Nach internen Empfängern suchen**, **Externe Empfänger
   eingeben**, **Passwortschutz** und **Ablaufdatum des Links aktivieren
   (erzwungen)**.
 - `Tab` (ggf. mehrfach), bis Sie das benötigte Feld oder den Button hören.

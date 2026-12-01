@@ -26,6 +26,8 @@ The **Photos** app shows **All media** and has filters for **Photos**, **Videos*
 settings** opens the app settings. If there is no media, the page says **No
 photos or videos in here**.
 
+![Photos: all media with filters for photos, videos, albums, folders and places](../assets/hessenbox-photos-en.jpg)
+
 ## Deck
 
 **Deck** organises work as boards and cards. The sidebar has **Upcoming cards**,
@@ -45,6 +47,8 @@ Type a task into **Add a current task to "Personal"…** to add it. Tasks have
 checkboxes, notes and star toggles; Deck-derived tasks can be read-only. Lists
 can be renamed and hidden or shown with **Hide subtasks**.
 
+![Tasks: current task list with Deck-derived tasks](../assets/hessenbox-tasks-en.jpg)
+
 ## Activity
 
 **Activity** shows changes in the service. The sidebar filters by **All
@@ -54,6 +58,8 @@ changes**, **Security**, **File shares**, **Calendar**, **Tasks**, **Comments**,
 
 Entries are grouped by day and show who changed what, for example a file change
 or a group membership change.
+
+![Activity: changes grouped by day](../assets/hessenbox-activity-en.jpg)
 
 ## Notifications
 
