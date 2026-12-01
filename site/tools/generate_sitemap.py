@@ -38,7 +38,7 @@ def locale_of(path: str) -> str | None:
         return "en"  # site root: the landing page is an en page
     if parts[0] == "de":
         return "de"
-    if parts[0] in ("sogo5", "sogo6", "docs", "suite"):  # EN docs route bases
+    if parts[0] in ("sogo5", "sogo6", "docs", "suite", "opensme", "hessenbox"):
         return "en"
     return None
 

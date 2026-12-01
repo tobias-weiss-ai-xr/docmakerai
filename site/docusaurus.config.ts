@@ -138,14 +138,25 @@ const config: Config = {
       },
     ],
     [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'hessenbox',
+        path: 'hessenbox-docs',
+        routeBasePath: 'hessenbox',
+        sidebarPath: './hessenbox-sidebars.ts',
+        editUrl: undefined,
+        breadcrumbs: true,
+      },
+    ],
+    [
       require.resolve('@easyops-cn/docusaurus-search-local'),
       {
         hashed: true,
         language: ['en', 'de'],
         indexDocs: true,
         indexPages: true,
-        docsRouteBasePath: ['/', 'suite', 'opensme'],
-        docsDir: ['docs', 'suite-docs', 'opensme-docs', 'versioned_docs'],
+        docsRouteBasePath: ['/', 'suite', 'opensme', 'hessenbox'],
+        docsDir: ['docs', 'suite-docs', 'opensme-docs', 'hessenbox-docs', 'versioned_docs'],
         searchBarPosition: 'right',
         highlightSearchTermsOnTargetPage: true,
       },
@@ -171,6 +182,7 @@ const config: Config = {
         items: [
           { to: '/suite', label: 'openEduSuite', position: 'left' },
           { to: '/opensme', label: 'openSME-compose', position: 'left' },
+          { to: '/hessenbox', label: 'next.hessenbox', position: 'left' },
           {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
@@ -216,6 +228,10 @@ const config: Config = {
               {
                 label: 'openSME-compose',
                 to: '/opensme/',
+              },
+              {
+                label: 'next.hessenbox',
+                to: '/hessenbox/',
               },
               {
                 label: 'GitHub',
