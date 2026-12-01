@@ -63,7 +63,7 @@ App-Einstellungen.
 Einträge sind nach Tag gruppiert und zeigen, wer was geändert hat, zum Beispiel
 eine Dateiänderung oder eine Gruppenmitgliedschaft.
 
-![Aktivität: Änderungen nach Tag gruppiert](../assets/hessenbox-activity-de.jpg)
+![Aktivität: Filter-Sidebar für Aktivitäten, Dateiänderungen, Kalender, Aufgaben, Kontakte und Deck](../assets/hessenbox-activity-de.jpg)
 
 ## Benachrichtigungen
 

@@ -87,7 +87,7 @@ Nutzen Sie sie mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client. Das
 Dialogfenster hat **In die Zwischenablage kopieren** und **So greifen Sie mit
 WebDAV auf Dateien zu**.
 
-![WebDAV-Bereich: WebDAV-URL und Kopierbutton](../assets/hessenbox-webdav-de.jpg)
+![WebDAV-Bereich: Kopierbutton und Hilfe-Link](../assets/hessenbox-webdav-de.jpg)
 
 ## Tastaturkürzel
 

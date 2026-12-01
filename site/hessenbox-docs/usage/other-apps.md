@@ -59,7 +59,7 @@ changes**, **Security**, **File shares**, **Calendar**, **Tasks**, **Comments**,
 Entries are grouped by day and show who changed what, for example a file change
 or a group membership change.
 
-![Activity: changes grouped by day](../assets/hessenbox-activity-en.jpg)
+![Activity: filter sidebar for activities, file changes, calendar, tasks, contacts and Deck](../assets/hessenbox-activity-en.jpg)
 
 ## Notifications
 

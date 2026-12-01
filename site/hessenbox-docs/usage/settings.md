@@ -85,7 +85,7 @@ https://next.hessenbox.de/remote.php/dav/files/<account>/
 Use it with a WebDAV client or the Nextcloud desktop client. The dialog has
 **Copy to clipboard** and **How to access files using WebDAV**.
 
-![WebDAV section: WebDAV URL and copy button](../assets/hessenbox-webdav-en.jpg)
+![WebDAV section: copy button and help link](../assets/hessenbox-webdav-en.jpg)
 
 ## Keyboard shortcuts
 
