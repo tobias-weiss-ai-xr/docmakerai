@@ -65,3 +65,6 @@ bundle-summary.txt
 
 # Code graph
 .codegraph/
+
+# Local outreach drafts (not part of the repo)
+outreach/
