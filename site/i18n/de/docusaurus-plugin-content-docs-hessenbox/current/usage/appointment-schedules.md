@@ -27,7 +27,7 @@ Buchungskalender geschrieben und blockieren diese Zeiten wie andere Termine.
 
 ## Terminplan anlegen
 
-![Kalender-Sidebar: roter Kasten und Pfeil markieren den +-Button neben Terminpläne](../assets/hessenbox-appointment-plus-de.png)
+![Kalender-Sidebar: roter Kasten und Pfeil markieren den +-Button neben Terminplänen](../assets/hessenbox-appointment-plus-de.png)
 
 1. Öffnen Sie die **Kalender**-App und sehen Sie die linke Sidebar.
 2. Unter **Terminpläne** klicken Sie auf **+** (**Neu erstellen**). Ein

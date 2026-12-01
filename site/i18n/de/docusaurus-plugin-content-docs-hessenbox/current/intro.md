@@ -3,13 +3,13 @@ title: "next.hessenbox"
 sidebar_label: "Überblick"
 sidebar_position: 1
 slug: /
-description: "Der Sync-and-Share-Dienst des Hessischen Hochschulverbunds: Dateien, Freigaben, Kalender, Kontakte und Collaboration-Apps"
+description: "Der Sync-and-Share-Dienst des Hessischen Hochschulverbunds: Dateien, Freigaben, Kalender, Kontakte und Kollaborations-Apps"
 ---
 import PageSEO from '@site/src/components/PageSEO';
 
 <PageSEO
   title="next.hessenbox"
-  description="Der Sync-and-Share-Dienst des Hessischen Hochschulverbunds: Dateien, Freigaben, Kalender, Kontakte und Collaboration-Apps"
+  description="Der Sync-and-Share-Dienst des Hessischen Hochschulverbunds: Dateien, Freigaben, Kalender, Kontakte und Kollaborations-Apps"
   keywords={["next.hessenbox", "Hessenbox", "Sync and Share", "Hessischer Hochschulverbund"]}
   suffix="next.hessenbox"
   defaultKeywords={["Hessenbox", "Hochschule"]}
@@ -20,7 +20,7 @@ import PageSEO from '@site/src/components/PageSEO';
 [next.hessenbox](https://next.hessenbox.de) ist der **Sync-and-Share-Dienst** des
 Hessischen Hochschulverbunds. Mitglieder erhalten einen persönlichen Cloud-Speicher
 für Dateien und Fotos, geteilte Ordner, Kalender, Kontakte und kleine
-Collaboration-Apps — alles mit einem Login.
+Kollaborations-Apps — alles mit einem Login.
 
 Melden Sie sich mit Ihrem Hochschul-Account an. Die Seiten unten gehen davon aus,
 dass Sie bereits angemeldet sind, und beschreiben, was Sie in der Oberfläche sehen.
@@ -54,10 +54,8 @@ Gelöschte Dateien bleiben in **Gelöschte Dateien**, bis sie endgültig entfern
 - [Kalender](./usage/calendar) — Termine und Kalenderverwaltung
 - [Terminpläne](./usage/appointment-schedules) — öffentliche Buchungsseiten
 - [Kontakte](./usage/contacts) — Adressbücher, Gruppen und Teams
-- [Weitere Apps](./usage/other-apps) — Photos, Deck, Tasks und Activity
+- [Weitere Apps](./usage/other-apps) — Fotos, Deck, Aufgaben und Aktivität
 - [Einstellungen und Barrierefreiheit](./usage/settings) — Profil, Kontingent, WebDAV und Tastaturbedienung
-
-Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine Browser-Erweiterung wie Dark Reader.
 
 ## Barrierefreiheit
 

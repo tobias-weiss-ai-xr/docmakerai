@@ -57,8 +57,6 @@ stay in the **Deleted files** view until they are removed permanently.
 - [Other apps](./usage/other-apps) — Photos, Deck, Tasks and Activity
 - [Settings and accessibility](./usage/settings) — profile, quota, WebDAV and keyboard use
 
-Use the operating system or browser high-contrast / dark-mode setting (for example Windows `Win+Ctrl+C`, macOS *Increase contrast*, or a browser extension such as Dark Reader).
-
 ## Accessibility
 
 - Start at the top of a page with `Ctrl+Home` (German keyboards: `Strg+Pos1`).
