@@ -50,8 +50,8 @@ Die Einstellungsnavigation hat:
 **Aussehen und Barrierefreiheit** steuert Design, Kontrast und Schrift.
 **Sicherheit** verwaltet Sitzungen und Geräte. **Benachrichtigungen** steuert,
 welche Ereignisse Benachrichtigungen auslösen. **Teilen** steuert das
-Standardverhalten beim Teilen. **Verfügbarkeit** und **Ablauf** betreffen Präsenz
-und automatisierte Abläufe.
+Standardverhalten beim Teilen; Einzelheiten finden Sie unter [Freigaben](./sharing).
+**Verfügbarkeit** und **Ablauf** betreffen Präsenz und automatisierte Abläufe.
 
 ![Aussehen und Barrierefreiheit: System-, helles, dunkles und kontrastreiches Design](../assets/hessenbox-settings-appearance-de.jpg)
 
