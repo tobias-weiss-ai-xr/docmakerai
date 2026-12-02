@@ -21,6 +21,8 @@ interface VideoFallbackProps {
   srcWebM?: string; // WebM video URL (VP9 codec)
   poster?: string; // Poster image URL
   captions?: string; // WebVTT caption file URL
+  captionsLang?: string; // WebVTT track language (default: en)
+  captionsLabel?: string; // WebVTT track label (default: Captions)
   alt?: string; // Description for accessibility
   width?: number; // Video width (pixels)
   height?: number; // Video height (pixels)
@@ -45,6 +47,8 @@ export default function VideoFallback({
   srcWebM,
   poster,
   captions,
+  captionsLang,
+  captionsLabel,
   alt,
   width,
   height,
@@ -101,8 +105,8 @@ export default function VideoFallback({
           <track
             kind="captions"
             src={captions}
-            srcLang="en"
-            label="English Captions"
+            srcLang={captionsLang || "en"}
+            label={captionsLabel || "Captions"}
             default
           />
         )}

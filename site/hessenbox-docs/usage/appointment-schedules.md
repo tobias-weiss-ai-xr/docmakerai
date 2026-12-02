@@ -5,6 +5,7 @@ sidebar_position: 8
 description: "Create a public appointment schedule in next.hessenbox and let guests book free slots without an account"
 ---
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO
   title="Appointment schedules"
@@ -19,6 +20,17 @@ import PageSEO from '@site/src/components/PageSEO';
 An appointment schedule is a reusable **public booking page** attached to a
 calendar. You define your available times once; guests pick a free slot through
 a link — without an account.
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/appointment-schedules-teaser.mp4"
+  poster="/docmakerai/clips/appointment-schedules-teaser.png"
+  captions="/docmakerai/clips/appointment-schedules-teaser.vtt"
+  captionsLang="en"
+  captionsLabel="English captions"
+  alt="Teaser: create an appointment schedule, copy the public link, and book a slot as a guest"
+  width="640"
+  height="360"
+/>
 
 :::info
 An appointment schedule is not a single event. The bookings it receives are

@@ -5,6 +5,7 @@ sidebar_position: 8
 description: "Einen öffentlichen Terminplan in next.hessenbox anlegen und Gäste ohne Account freie Zeitfenster buchen lassen"
 ---
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO
   title="Terminpläne"
@@ -19,6 +20,17 @@ import PageSEO from '@site/src/components/PageSEO';
 Ein Terminplan ist eine wiederverwendbare **öffentliche Buchungsseite**, die an
 einen Kalender angebunden ist. Sie legen Ihre verfügbaren Zeiten einmal fest;
 Gäste wählen über einen Link ein freies Zeitfenster — ohne Account.
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/appointment-schedules-teaser-de.mp4"
+  poster="/docmakerai/clips/appointment-schedules-teaser-de.png"
+  captions="/docmakerai/clips/appointment-schedules-teaser-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
+  alt="Kurzvideo: Terminplan erstellen, öffentlichen Link teilen und als Gast ein Zeitfenster buchen"
+  width="640"
+  height="360"
+/>
 
 :::info
 Ein Terminplan ist kein einzelner Termin. Die Buchungen werden in den gewählten
