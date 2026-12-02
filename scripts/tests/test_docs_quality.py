@@ -29,6 +29,8 @@ DOC_DIRS = [
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-suite" / "current",
     SITE / "opensme-docs",
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-opensme" / "current",
+    SITE / "hessenbox-docs",
+    SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-hessenbox" / "current",
 ]
 DE_DIRS = [d for d in DOC_DIRS if "i18n" in str(d)]
 
@@ -1000,7 +1002,7 @@ def test_image_version_discipline(doc_dir):
                 continue
             if is_v5 and kind in ("sogo5-mockup", "sogo5-live"):
                 continue
-            if not is_v5 and kind in ("sogo6-live", "suite-live"):
+            if not is_v5 and kind in ("sogo6-live", "suite-live", "hessenbox-live"):
                 continue
             if (
                 not is_v5

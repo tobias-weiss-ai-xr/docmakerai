@@ -739,6 +739,41 @@
       "origin": "live-pipeline (ai./operaton./n8n.openedusuite.org via openedusuite realm)",
       "note": "AI chat protection filter notice (commit 776204bf)",
       "captured": "2026-11-17"
+    },
+    "hessenbox-docs/assets/hessenbox-appointment-plus.png": {
+      "kind": "hessenbox-live",
+      "origin": "live-capture",
+      "note": "Real hessenbox live capture"
+    },
+    "hessenbox-docs/assets/hessenbox-appointment-create-dialog.png": {
+      "kind": "hessenbox-live",
+      "origin": "live-capture",
+      "note": "Real hessenbox live capture"
+    },
+    "hessenbox-docs/assets/hessenbox-appointment-book.png": {
+      "kind": "hessenbox-live",
+      "origin": "live-capture",
+      "note": "Real hessenbox live capture"
+    },
+    "hessenbox-docs/assets/hessenbox-appointment-book-form.png": {
+      "kind": "hessenbox-live",
+      "origin": "live-capture",
+      "note": "Real hessenbox live capture"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-appointment-plus-de.png": {
+      "kind": "hessenbox-live",
+      "origin": "live-capture",
+      "note": "Real hessenbox live capture"
+    },
+    "suite-docs/assets/portal-forgejo-tile.png": {
+      "kind": "suite-live",
+      "origin": "live-pipeline (id.openedusuite.org, openedusuite realm)",
+      "note": "Forgejo tile in the openEduSuite portal"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-suite/current/assets/portal-forgejo-tile.png": {
+      "kind": "suite-live",
+      "origin": "live-pipeline (id.openedusuite.org, openedusuite realm)",
+      "note": "Forgejo tile in the openEduSuite portal"
     }
   }
 }
