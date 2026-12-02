@@ -50,8 +50,9 @@ The settings navigation has:
 
 **Appearance and accessibility** controls theme, contrast and font settings.
 **Security** manages sessions and devices. **Notifications** controls which
-events send notifications. **Sharing** controls default sharing behaviour.
-**Availability** and **Flow** relate to presence and automated workflows.
+events send notifications. **Sharing** controls default sharing behaviour; see
+[Sharing](./sharing) for details. **Availability** and **Flow** relate to presence
+and automated workflows.
 
 ![Appearance and accessibility: system, light, dark and high-contrast designs](../assets/hessenbox-settings-appearance-en.jpg)
 

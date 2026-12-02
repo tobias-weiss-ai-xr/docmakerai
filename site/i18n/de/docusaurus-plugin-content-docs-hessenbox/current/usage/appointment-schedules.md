@@ -74,7 +74,7 @@ https://next.hessenbox.de/index.php/apps/calendar/appointment/<schedule-id>
 
 Öffnen Sie **Vorschau** oder nutzen Sie **Link kopieren** aus dem gespeicherten
 Dialogfenster oder dem **Aktionen**-Menü des Terminplans und geben Sie die Adresse
-an Gäste weiter.
+an Gäste weiter. Für allgemeine Optionen zum Teilen siehe [Freigaben](./sharing).
 
 ![Öffentliche Buchungsseite: Datumsauswähler, Zeitzone und freie Zeitfenster](../assets/hessenbox-appointment-book-de.jpg)
 

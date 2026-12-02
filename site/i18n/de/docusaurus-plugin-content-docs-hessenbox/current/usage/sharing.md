@@ -38,7 +38,8 @@ das Element in **Mit Ihnen geteilt**.
 
 Unter **Externe Freigaben** können Sie externe Empfänger eingeben. Unter
 **Linkfreigaben** wählen Sie **Neuen Freigabe-Link erstellen** (oder
-**Öffentlichen Link erstellen**).
+**Öffentlichen Link erstellen**). Informationen zur WebDAV-Verbindung Ihrer
+Dateien finden Sie unter [Einstellungen und Barrierefreiheit](./settings).
 
 Auf dieser Instanz verlangt das Dialogfenster für den öffentlichen Link:
 

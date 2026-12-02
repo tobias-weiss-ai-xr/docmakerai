@@ -33,7 +33,8 @@ Choose a recipient and confirm the share. The recipient sees the item in
 ## External shares and public links
 
 Under **External shares** you can enter external recipients. Under **Link shares**
-choose **Create a new share link** (or **Create public link**).
+choose **Create a new share link** (or **Create public link**). For managing
+the WebDAV connection to your files, see [Settings and accessibility](./settings).
 
 On this instance the public link dialog requires:
 

@@ -74,7 +74,8 @@ https://next.hessenbox.de/index.php/apps/calendar/appointment/<schedule-id>
 ```
 
 Open **Preview**, or use **Copy link** from the saved dialog or from the
-schedule's **Actions** menu, and share the address with guests.
+schedule's **Actions** menu, and share the address with guests. For more
+general sharing options, see [Sharing](./sharing).
 
 ![Public booking page: date picker, time zone and free slots](../assets/hessenbox-appointment-book.png)
 
