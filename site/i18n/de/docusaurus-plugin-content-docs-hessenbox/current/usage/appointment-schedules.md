@@ -131,9 +131,7 @@ In der Sidebar bietet das **Aktionen**-Menü eines Terminplans:
 - Sie sollten die Dialogüberschriften **Terminplan erstellen**,
   **Buchungsverfügbarkeit** und **Planungsbeschränkungen** sowie den Button
   **Speichern** hören.
-- **Screenreader (NVDA):** Der Lesemodus erlaubt das Bewegen durch die Seite; der
-  Fokusmodus ist nötig, um in Felder zu tippen. `h` springt zwischen Überschriften,
-  sodass die Abschnittsüberschriften oben schnell orientieren.
+- **Screenreader:** Informationen zum Lese- und Fokusmodus finden Sie im [zentralen Hinweis zur Barrierefreiheit](../intro#barrierefreiheit). `h` springt zwischen Überschriften, sodass die Abschnittsüberschriften oben schnell orientieren.
 - `Escape` verlässt den Fokusmodus des Screenreaders und löscht in der Regel das
   Formular nicht; schließen Sie das Dialogfenster mit dem **Schließen**-Button.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum

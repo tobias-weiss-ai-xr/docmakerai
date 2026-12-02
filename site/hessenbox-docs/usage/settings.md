@@ -106,8 +106,7 @@ The Files shortcuts are listed in [Files and folders](./files#keyboard-shortcuts
 
 - Use `Ctrl+Home` (German keyboards: `Strg+Pos1`) to start at the top of a page.
 - Do not depend on a fixed tab order; navigate by the names you hear.
-- **Screenreader users (NVDA):** reading mode lets you move through the page;
-  focus mode is needed to type into fields. `h` jumps between headings.
+- **Screenreader users:** See the [intro accessibility note](../intro#accessibility) for guidance on reading and focus modes. `h` jumps between headings.
 - `Escape` leaves the screenreader's focus mode and normally does not clear form
   values; use the visible **Close** or **Cancel** button to dismiss a dialog.
 - High contrast and dark mode come from the operating system or browser — for
