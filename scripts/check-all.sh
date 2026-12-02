@@ -90,6 +90,27 @@ run_fast() {
   else
     echo "!! pytest not found — skipping unit tests (pip install pytest)"
   fi
+
+  # Hessenbox accessibility validation
+  # Skip if accessibility/validate.py or target directories do not exist
+  if have python3 && [ -f accessibility/validate.py ] && \
+     [ -d "site/hessenbox-docs" ] && \
+     [ -d "site/i18n/de/docusaurus-plugin-content-docs-hessenbox/current" ]; then
+    run_step "Hessenbox accessibility validation (EN)" \
+      python3 accessibility/validate.py site/hessenbox-docs
+    run_step "Hessenbox accessibility validation (DE)" \
+      python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs-hessenbox/current
+  else
+    echo "!! accessibility/validate.py or hessenbox docs targets not found — skipping (ensure accessibility validator exists and directories are built)"
+  fi
+
+  # Hessenbox parity check tool
+  if [ -f scripts/check_hessenbox_parity.py ]; then
+    run_step "Hessenbox EN/DE parity validation" \
+      python3 scripts/check_hessenbox_parity.py
+  else
+    echo "!! scripts/check_hessenbox_parity.py not found — skipping (ensure parity checker script exists)"
+  fi
 }
 
 run_full() {
