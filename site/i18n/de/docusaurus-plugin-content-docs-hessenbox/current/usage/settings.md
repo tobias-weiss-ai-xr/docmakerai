@@ -108,7 +108,7 @@ Die Dateien-Kürzel stehen in [Dateien und Ordner](./files#tastaturkürzel-in-da
 - Beginnen Sie mit `Strg+Pos1` (`Ctrl+Home`) am Seitenanfang.
 - Verlassen Sie sich nicht auf eine feste Tab-Reihenfolge; orientieren Sie sich
   an den Namen, die Sie hören.
-- **Für Screenreader** finden Sie Informationen zum Lese- und Fokusmodus im [zentralen Hinweis zur Barrierefreiheit](../intro#barrierefreiheit). `h` springt zwischen Überschriften.
+- **Für Screenreader** finden Sie Informationen zum Lese- und Fokusmodus im [zentralen Hinweis zur Barrierefreiheit](../#barrierefreiheit). `h` springt zwischen Überschriften.
 - `Escape` verlässt den Fokusmodus des Screenreaders und löscht in der Regel keine
   Formularwerte; schließen Sie ein Dialogfenster mit dem sichtbaren **Schließen**-
   oder **Abbrechen**-Button.

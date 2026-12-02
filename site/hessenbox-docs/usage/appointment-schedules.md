@@ -130,7 +130,7 @@ In the sidebar, the **Actions** menu of a schedule offers:
 - You should hear the dialog headings **Create appointment schedule**,
   **Booking availability** and **Planning restrictions**, and the button
   **Save**.
-- **Screenreader users:** See the [intro accessibility note](../intro#accessibility) for guidance on reading and focus modes. `h` jumps between headings, so the
+- **Screenreader users:** See the [intro accessibility note](../#accessibility) for guidance on reading and focus modes. `h` jumps between headings, so the
   section headings above help you orient quickly.
 - `Escape` leaves the screenreader's focus mode and normally does not clear
   the form; use the **Close** button to dismiss the dialog.
