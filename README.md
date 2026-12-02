@@ -17,18 +17,21 @@
 
 DocMaker AI captures UI workflows as annotated WebP animations and generates multi-version Docusaurus documentation sites. The published site opens at `/` with a landing page that presents the project and the **openEduSuite**, and links the **SOGo 5** user guide as its nucleus. Built for the [SOGo Groupware](https://www.sogo.nu) user guide but works for any web application.
 
-## Ecosystem & Governance
+## What DocMaker AI Does
 
-- **Hessenbox Docs App** — A dedicated documentation application located at `site/hessenbox-docs` with a German i18n mirror.
-- **CMS Integration** — Documentation content is managed and mirrored via the [cms.uni-marburg.de](https://cms.uni-marburg.de) platform.
-- **Privacy Gate** — A screenshot privacy/redaction gate ensures sensitive UI data is redacted before animations are published.
-
+1. **Capture workflows** — Playwright records UI interactions (clicks, typing, navigation)
 2. **Annotate frames** — Pillow overlays step headers, UI highlights, and visual cues
 3. **Generate animations** — ffmpeg assembles frames into optimized WebP sequences
 4. **Validate quality** — Blank capture detection, retry logic, quality reports
 5. **Build docs site** — Docusaurus multi-version site with embedded animations
 6. **Auto-optimize** — WebP/PNG optimization (54% size reduction achieved)
 7. **CI/CD pipeline** — GitHub Actions for lint, test, build, deploy
+
+## Ecosystem & Governance
+
+- **Hessenbox Docs App** — A dedicated documentation application located at `site/hessenbox-docs` with a German i18n mirror.
+- **CMS Integration** — Documentation content is managed and mirrored via the [cms.uni-marburg.de](https://cms.uni-marburg.de) platform.
+- **Privacy Gate** — A screenshot privacy/redaction gate ensures sensitive UI data is redacted before animations are published.
 
 ## Key Features
 
