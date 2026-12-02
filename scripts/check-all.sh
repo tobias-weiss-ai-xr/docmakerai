@@ -104,6 +104,14 @@ run_fast() {
     echo "!! accessibility/validate.py or hessenbox docs targets not found — skipping (ensure accessibility validator exists and directories are built)"
   fi
 
+  # Hessenbox internal link checker — catch broken relative paths before publishing
+  if [ -f scripts/check_hessenbox_links.py ]; then
+    run_step "Hessenbox internal link validation" \
+      python3 scripts/check_hessenbox_links.py
+  else
+    echo "!! scripts/check_hessenbox_links.py not found — skipping (ensure script exists)"
+  fi
+
   # Hessenbox parity check tool
   if [ -f scripts/check_hessenbox_parity.py ]; then
     run_step "Hessenbox EN/DE parity validation" \
