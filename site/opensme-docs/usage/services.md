@@ -20,7 +20,8 @@ default — profiles control what runs.
 ## Communication
 
 - **SOGo** — mail, calendar, contacts and tasks. See the [SOGo guides](/sogo6/).
-- **Matrix** — chat and messaging.
+- **Matrix (Tuwunel)** — chat and messaging, with Element Web as the client
+  and the intercom bot in the shared room. See [Team Chat](./chat.md).
 
 ## AI
 

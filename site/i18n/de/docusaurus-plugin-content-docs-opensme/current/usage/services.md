@@ -20,7 +20,8 @@ standardmäßig aktiv — Profile steuern, was läuft.
 ## Kommunikation
 
 - **SOGo** — Mail, Kalender, Kontakte und Aufgaben. Siehe die [SOGo-Guides](/sogo6/).
-- **Matrix** — Chat und Messaging.
+- **Matrix (Tuwunel)** — Chat und Messaging, Element Web als Client, Intercom-Bot
+  im geteilten Raum; siehe [Team-Chat](./chat.md).
 
 ## KI
 
