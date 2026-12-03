@@ -18,7 +18,8 @@ perspectives.
 
 ## For users
 
-You reach the chat client at the `element.` address of your deployment. The
+You reach the chat client at the configured `CHAT_DOMAIN` of your
+deployment (fleet default: `chat.home.<domain>` — it serves Element Web). The
 login screen already shows the configured homeserver — you never type it.
 
 1. **Sign in** with the account your administrator created (username +
