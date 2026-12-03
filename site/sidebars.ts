@@ -5,6 +5,12 @@ const sidebars: SidebarsConfig = {
     'index',
     {
       type: 'category',
+      label: '💬 Team Chat (openSME)',
+      collapsed: false,
+      items: ['chat-tuwunel'],
+    },
+    {
+      type: 'category',
       label: '🚀 Quick Start',
       collapsed: false,
       items: [
