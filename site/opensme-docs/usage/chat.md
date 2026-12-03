@@ -51,6 +51,7 @@ the container is honestly named `opensme-tuwunel`.
 | `CHAT_REGISTRATION_TOKEN` | required by `/register`; mint with `openssl rand -hex 16` |
 | `TUWUNEL_APPSERVICE_DIR` | read-only directory of appservice registrations (`services/tuwunel.d/`); empty means none — opt-in by deployment |
 | `TUWUNEL_RATE_LIMITING__LOGIN__ACCOUNT__*` | token bucket on *successful* sign-ins; the overlay raises it (10 burst, one per ~50 s) because a self-healing bot starves itself with 429s otherwise — wrong passwords never count on this axis |
+| `TUWUNEL_CONFIG` | points at `services/tuwunel.config/oidc.toml` — the identity-provider layer (rendered per deployment, mode 0600, `userid_claims = ["email", "sub"]` so accounts derive from the email claim via userinfo). Env selection, **not** a `-c` argument: the image's health probe only sees config passed through the environment |
 
 ### The broker appservice
 
@@ -82,7 +83,7 @@ on the host.
 | Python + PostgreSQL + gunicorn | single Rust binary + RocksDB | one moving part less; chat no longer shares the suite's Postgres |
 | login limits counted failures | limits count **successful** sign-ins per account | bots may restart; brute force is protected by failure caps elsewhere |
 | lax query strings tolerated | sync `filter` JSON must be percent-encoded | strictness caught a latent bot bug the same day |
-| Zitadel OIDC login | registration token + passwords | OIDC is the documented follow-up; the callback route moves to `/_tuwunel/sso/callback/<client_id>` and must be registered at the IdP first |
+| Zitadel OIDC login | Zitadel OIDC login, again | re-implemented as `[[global.identity_provider]]` — but the callback route is `/_tuwunel/sso/callback/<client_id>`; the provider pins `callback_url` to the static segment `…/zitadel` to break the client_id ⇄ redirect-list chicken-and-egg |
 | `/_synapse/admin` REST | the admin room (`!admin …`) | no HTTP admin surface to secure |
 
 The old `synapse_db` stays on the database server as an offline backup; drop
@@ -92,8 +93,10 @@ it when the chat-history retention window ends.
 
 The runtime journey `tests/05-e2e/tuwunel_chat.py` walks the promise against a
 live server (discovery, wrong-token rejection, throwaway signup, whoami, room
-create, message → sync round trip, and the appservice chapter: virtual-user
-registration, self-owned room, login-free posting). The Layer-0 contract
+create, message → sync round trip, the appservice chapter: virtual-user
+registration, self-owned room, login-free posting; and with
+`CHAT_EXPECT_OIDC=1` the SSO chapter: `/login` advertises `m.login.sso` and the
+redirect lands on the IdP authorize endpoint with PKCE). The Layer-0 contract
 `tests/00-static/check_chat_tuwunel.py` guards the cutover decisions
 themselves — version-pinned image, single domain knob, read-only appservice
 mount, blackbox probe coherence.

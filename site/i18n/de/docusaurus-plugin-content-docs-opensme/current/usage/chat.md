@@ -36,6 +36,7 @@ Service-Key heißt bewusst weiter `synapse` (Broker und Element erreichen
 | `CHAT_REGISTRATION_TOKEN` | Pflicht für `/register`; `openssl rand -hex 16` |
 | `TUWUNEL_APPSERVICE_DIR` | Read-only-Verzeichnis der Appservice-Registrierungen (`services/tuwunel.d/`) |
 | `TUWUNEL_RATE_LIMITING__LOGIN__ACCOUNT__*` | Token-Bucket auf **erfolgreiche** Logins; das Overlay hebt ihn an (10 Burst, einer pro ~50 s), sonst hungert sich ein neu startender Bot selbst aus (429) |
+| `TUWUNEL_CONFIG` | Identity-Provider-Schicht (`services/tuwunel.config/oidc.toml`, role-gerendert, 0600, `userid_claims=["email","sub"]`); die Auswahl läuft über die Umgebung, nicht über `-c`, weil sonst der Health-Check des Images die Konfiguration nicht sieht |
 
 Der API-Broker meldet sich als **Application Service** an (`_broker*`-virtuelle
 Nutzer, ohne Passwörter). Das Registrierungsfile setzt `url: null` — ein
@@ -51,8 +52,7 @@ und legt `#support` an — idempotent.
 PostgreSQL + Python → eine Rust-Binary mit RocksDB (Chat berührt die Suite-DB
 nicht mehr); Login-Limits zählen erfolgreiche Logins statt Fehlversuche;
 Query-Parameter müssen sauber encoded sein (das `filter`-JSON des Bots);
-OIDC-Login ist Follow-up (Callback `/(_tuwunel/sso/callback/<client_id>` vorab
-am IdP registrieren); Admin-API läuft über den Admin-Raum (`!admin …`). Die
+OIDC-Login wieder vorhanden (`[[global.identity_provider]]`; das statische Callback-Segment `/_tuwunel/sso/callback/zitadel` löst das Henne-Ei-Problem zwischen client_id und Redirect-Liste); Admin-API läuft über den Admin-Raum (`!admin …`). Die
 alte `synapse_db` bleibt als Offline-Backup liegen.
 
 ### Verifikation
