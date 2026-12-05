@@ -103,8 +103,8 @@ es hier keine Anleitung: **MARVIN**, das Campus-Management; **ILIAS**, die
 uni-weite Lernplattform (die eigene Lernplattform der Suite ist die Kachel
 **Lernplattform (ILIAS)** oben, beschrieben in
 [Lernplattform (ILIAS)](/suite/usage/lms)); **next.hessenbox** für Cloud-Sync
-und Freigaben; das **Personenverzeichnis**; und **BigBlueButton (Uni)**,
-die eigene Videokonferenz-Instanz der Hochschule.
+und Freigaben; das **Personenverzeichnis**; **Mensa** und **Mensa Erlenring**
+für Speisepläne; und **BigBlueButton (Uni)**, die eigene Videokonferenz-Instanz der Hochschule.
 
 Nicht jede Kachel ist für alle: Was Sie sehen, hängt von Ihrer Rolle ab
 und davon, welche Dienste Ihre Einrichtung betreibt. Fehlt ein Dienst oder

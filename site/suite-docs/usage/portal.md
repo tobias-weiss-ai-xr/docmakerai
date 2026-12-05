@@ -101,8 +101,9 @@ no guide here: **MARVIN**, the campus management system; **ILIAS**, the
 university-wide learning platform (the suite's own ILIAS is the
 **Lernplattform (ILIAS)** tile above, described in
 [Learning platform (ILIAS)](/suite/usage/lms)); **next.hessenbox** for cloud
-sync and share; the **Personenverzeichnis** staff directory; and
-**BigBlueButton (Uni)**, the university's own video conference instance.
+sync and share; the **Personenverzeichnis** staff directory; **Mensa** and
+**Mensa Erlenring** for dining menus; and **BigBlueButton (Uni)**, the
+university's own video conference instance.
 
 Not every tile is for everyone: what you see depends on your role and on
 which services your institution runs. If a service you need is missing or
