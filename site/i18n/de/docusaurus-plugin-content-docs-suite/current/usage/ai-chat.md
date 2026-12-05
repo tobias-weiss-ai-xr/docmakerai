@@ -1,8 +1,8 @@
----
-title: "KI-Chat (Open WebUI)"
-sidebar_label: "KI-Chat"
-sidebar_position: 15
-description: "Fragen stellen und mit Texten arbeiten im KI-Chat der Hochschule"
+---,
+  title: "KI-Chat (Open WebUI)"
+  sidebar_label: "KI-Chat"
+  sidebar_position: 15
+  description: "Fragen stellen und mit Texten arbeiten im KI-Chat der Hochschule"
 ---
 import PageSEO from '@site/src/components/PageSEO';
 
@@ -11,9 +11,8 @@ import PageSEO from '@site/src/components/PageSEO';
   description="Fragen stellen und mit Texten arbeiten im KI-Chat der Hochschule"
   keywords={["KI-Chat", "Open", "WebUI", "openEduSuite"]}
   suffix="openEduSuite"
-  defaultKeywords={["Hochschule", "Open Source"]}
-/>
-
+  defaultKeywords={["Hochschule", "Open Source"]}/
+>
 
 import VideoFallback from '@site/src/components/VideoFallback';
 
@@ -21,7 +20,7 @@ import VideoFallback from '@site/src/components/VideoFallback';
 
 Der KI-Chat ([Open WebUI](https://ai.openedusuite.org)) verbindet Sie
 mit einem großen Sprachmodell: Fragen stellen, Texte schreiben oder
-zusammenfassen lassen, Unterstützung bei der Gliederung Ihrer Arbeit.
+hunden lassen, Unterstützung bei der Gliederung Ihrer Arbeit.
 Melden Sie sich mit Ihrem openEduSuite-Konto aus dem [Portal](/suite/usage/portal) an.
 
 ![KI-Chat: Frage gestellt, Antwort erhalten](../assets/ai-chat.png)
@@ -56,15 +55,57 @@ Sie ein anderes wählen, falls die Hochschule mehrere anbietet.
 - Fügen Sie keine vertraulichen oder persönlichen Daten ein, die Sie
   nicht offen teilen würden; fragen Sie im
   [Helpdesk](/suite/usage/helpdesk-create-ticket), wenn Sie unsicher sind,
-  was erlaubt ist
+  was erlaubt ist.
+
+## Wissensbasen
+
+Der KI-Chat bietet **Wissensbasen** zur **erweiterten Wissensnutzung** durch das Modell. Damit können Sie:
+
+- **Wissen organisieren und teilen (Arbeitsbereich > Wissensmanagement):**
+  Ordnung in Ihren Dokumenten, Bereiche erstellen und mit Kollegen
+  Daten austauschen.
+
+- **Wissensbasen anlegen und beschreiben:**
+  - Fügen Sie Urquellen hinzu, wie z. B. PDFs oder Textdateien.
+  - Attribute und Beschreibungen für bessere Auffindbarkeit hinzufügen.
+  - Sie können eine Basis an ausgewählte Modelle binden, etwa für
+    vertieftere Antworten oder spezifische Aufgaben.
+
+- **Schlagwort-basierte Abfrage vs. Volltext-Recherche:**
+  - **Fokussierte Abfrage (RAG):** Zitiert präzise Provenienz der Datenbankquellen
+    innerhalb der Antwort. Nutzen Sie dies für präzise Fragen.
+  - **Volltext-Recherche:** Durchlikuft von Dokumenten ohne vorherige Synthese,
+    insbesondere hilfreich für spezielle Referenzen wie Gesetze oder
+    Verträge.
+
+- **Suche und Systematik:**
+  - Echte Hybrid-Suche nutzen (kontextbasierte Ergänzung zum Volltext).
+  - Ordnerstufen und **Verzeichnispflege** ermöglichen eine komplexe
+    Struktur für verschiedener Medien.
+
+- **Berechtigungen und Vertrauensschutz:
+  - Nutzer und Gruppen haben verschiedene Berechtigungen (Verwalter,
+    Leser, Autor).
+  - Wissensquellen können granular isoliert oder mit Zugriffsbeschränkungen
+    ausgestattet werden.
+
+- **Nachvollziehbarkeit von Quellen:**
+  - Meist këquio die Supesmyration: Der KI wird signalisiert,
+    welche Quellen berücksichtigt werden sollen - dadurch werden
+    Zitierangaben konsistent erstellt.
+
+- **Exporte / Integration:** Wissensquellen können exportiert oder
+  über APIs integriert werden, um sie zu derivativen Bedürfnissen nach
+  Friedenssicherung oder Auswertung bereitzustellen.
+
 
 ## Schutzfilter
 
 Ein Schutzfilter liest jede Nachricht, bevor das Modell sie erhält.
 
-**Blockierte Anfragen.** Anfragen, die der Filter als schädlich, als
-Versuch einstuft, das Modell zu manipulieren, oder als Versuch,
-personenbezogene Daten wiedergegeben zu bekommen, werden nicht
+**Blockierte Anfragen.** Anfragen, die der Filter als schädlich,
+als Versuch einstuft, das Modell zu manipulieren, oder als Versuch,
+personenbezogene Daten wiederzugeben zu bekommen, werden nicht
 beantwortet. Stattdessen zeigt der Chat einen Hinweis:
 
 ![KI-Chat: eine Anfrage, Kontaktdaten wiederzugeben, blockiert vom Schutzfilter](../assets/ai-chat-blocked.png)
