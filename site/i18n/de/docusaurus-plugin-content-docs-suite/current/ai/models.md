@@ -31,6 +31,8 @@ Sie das Modell über dem Eingabefeld.
 |---|---|
 | **qwen3-next-80b** | großes Modell für anspruchsvollen Chat, Autorarbeit und Agent-Läufe |
 | **qwen3-30b** | kleineres, schnelleres Modell für Zusammenfassungen, Triage und einfachere Aufgaben |
+| **hip-glm-53-flash** | zusätzlicher Upstream über hessian.AI HiP Gateway |
+| **hip-kolibri-1** | zusätzlicher Upstream über hessian.AI HiP Gateway |
 | **nomic-embed-text** | Embeddings für Retrieval und Dokumentsuche |
 
 Die Suite nutzt das große Modell für anspruchsvolle Arbeit und das kleinere
