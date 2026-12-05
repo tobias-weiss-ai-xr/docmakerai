@@ -35,6 +35,7 @@ erklärt, wie sie zusammenhängen und wo jede Funktion dokumentiert ist.
 | **OpenScience** | Forschungswerkstätten mit Sessions, Dateien, Terminal, Compute und Autoresearch | [OpenScience](/suite/usage/openscience) |
 | **Code & Repositories (Forgejo)** | Git-Repositories, Code-Review und CI — die Forge hinter den Entwicklungsfunktionen | [Code & Repositories (Forgejo)](/suite/ai/forgejo) |
 | **Agentische Entwicklung** | Repo-bezogene Coding-Agent-Läufe und Entwicklerwerkzeuge in Open WebUI für berechtigte Nutzende | [Agentische Entwicklung](/suite/ai/agentic-development) |
+| **Wissensbasen** | Arbeitsplatz-Wissensbasen für RAG und Volltextabfrage in Open WebUI, mit Quellenverweisen, Ordnern, Synchronisation und Zugriffskontrollen | [KI-Chat (Open WebUI)](/suite/usage/ai-chat#wissensbasen) |
 | **Modelle und das KI-Gateway** | Ein Gateway, Modell-Aliase, Schlüssel pro App und Budgets | [Modelle und das KI-Gateway](/suite/ai/models) |
 | **KI-Schutz und Guardrails** | Schutzfilter, PII-Behandlung, Fail-Closed-Verhalten und Gateway-Grenzen | [KI-Schutz und Guardrails](/suite/ai/guardrails) |
 
