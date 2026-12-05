@@ -87,7 +87,7 @@ Schlüsseln, Budgets und Guardrails des Gateways.
 
 1. Melden Sie sich über das [Portal](/suite/usage/portal) mit Ihrem
    openEduSuite-Konto an.
-2. Öffnen Sie den **KI-Chat** für allgemeine Fragen und Textarbeit.
+2. Öffnen Sie den **KI-Chat** für allgemeine Fragen und Textarbeit; nutzen Sie **Arbeitsbereich → Wissen** für wiederverwendbare Dokumentensammlungen.
 3. Öffnen Sie **Dify**, wenn Sie einen wiederverwendbaren Assistenten bauen
    wollen.
 4. Öffnen Sie **F13** für Behördentexte mit Quellenprüfung.

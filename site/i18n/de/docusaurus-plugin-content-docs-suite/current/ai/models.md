@@ -31,14 +31,15 @@ Sie das Modell über dem Eingabefeld.
 |---|---|
 | **qwen3-next-80b** | großes Modell für anspruchsvollen Chat, Autorarbeit und Agent-Läufe |
 | **qwen3-30b** | kleineres, schnelleres Modell für Zusammenfassungen, Triage und einfachere Aufgaben |
-| **hip-glm-53-flash** | zusätzlicher Upstream über hessian.AI HiP Gateway |
-| **hip-kolibri-1** | zusätzlicher Upstream über hessian.AI HiP Gateway |
 | **nomic-embed-text** | Embeddings für Retrieval und Dokumentsuche |
 
 Die Suite nutzt das große Modell für anspruchsvolle Arbeit und das kleinere
 für einfachere Aufgaben. Embeddings sind ein eigener Alias, den Assistenten
 und Retrieval-Funktionen wie [Dify](/suite/usage/dify) und [OpenScience](/suite/usage/openscience)
 nutzen.
+
+Je nach Betrieb können zusätzliche Aliase aus dem hessian.AI HiP-Gateway
+verfügbar sein. Wählen Sie sie im Modellauswahlfeld, wenn Ihre Instanz sie anbietet.
 
 ## Schlüssel pro App und Budgets
 
@@ -67,3 +68,9 @@ Daten und Modellanfragen bleiben unter der Kontrolle des Betreibers.
 - Die Modellauswahl ist ein gewöhnliches Bedienelement in der Chat-Oberfläche:
   `Tab` erreicht es, `Enter` oder die Pfeiltasten wählen eine Option.
 - Der Modellname ist sichtbarer Text; Screenreader lesen ihn vor.
+- Verlieren Sie die Orientierung, drücken Sie `Strg+Pos1`, um zum
+  Seitenanfang zurückzukehren.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom
+  Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“
+  oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes
+  dunkles Theme, schalten Sie es in den Einstellungen.

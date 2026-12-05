@@ -1,8 +1,8 @@
----,
-  title: "AI Chat (Open WebUI)"
-  sidebar_label: "AI Chat"
-  sidebar_position: 15
-  description: "Ask questions and work with texts using the university's AI chat"
+---
+title: "AI Chat (Open WebUI)"
+sidebar_label: "AI Chat"
+sidebar_position: 15
+description: "Ask questions and work with texts using the university's AI chat"
 ---
 import PageSEO from '@site/src/components/PageSEO';
 
@@ -11,8 +11,8 @@ import PageSEO from '@site/src/components/PageSEO';
   description="Ask questions and work with texts using the university's AI chat"
   keywords={["Chat", "Open", "WebUI", "openEduSuite"]}
   suffix="openEduSuite"
-  defaultKeywords={["higher education", "open source"]}/
->
+  defaultKeywords={["higher education", "open source"]}
+/>
 
 import VideoFallback from '@site/src/components/VideoFallback';
 
@@ -57,28 +57,48 @@ there if your university offers several.
 
 ## Knowledge Bases
 
-Your university's AI chat supports knowledge bases to **expand the model's knowledge**. Use them to:
+The AI chat can use **knowledge bases** from **Workspace → Knowledge**.
+A knowledge base is a collection of documents the model can search and
+cite. Use it when you want to ask questions across several files instead
+of pasting them into every message.
 
-- **Store and share knowledge (Workspace > Knowledge):** Organize, manage, and share document collections with colleagues.
+### Create and fill a knowledge base
 
-- **Create knowledge bases:**
-  - Choose relevant sources and add descriptions for better searchability.
-  - Upload **PDFs**, **text files**, and other structured documents.
-  - Optionally, link the **Knowledge Base** to specific models to improve their answers.
+1. Open **Workspace → Knowledge** and choose **Create** (or **New**).
+2. Give it a name and a description.
+3. Upload PDFs, text files or other documents; wait until processing
+   finishes before asking questions.
+4. Attach the knowledge base to a chat, or to a model, so the model can
+   use it in later conversations.
 
-- **PICK YOUR RETRIEVAL MODE:**
-  - **Focused retrieval (RAG):** Tightly integrate document knowledge with the model's expertise.
-  - **Full text:** Query documents as-is without synthesis (e.g., legal references).
+### Retrieval modes
 
-- **Search effectively:** Open WebUI provides **hybrid search** across content, excerpts, and citations.
+- **Focused retrieval (RAG, default):** the model searches the document
+  collection and uses the passages relevant to your question. This is
+  best for large collections.
+- **Full text:** the whole document is passed to the model word for word.
+  Use it for short reference texts, style guides or precise wording.
 
-- **Maintain organisation:** Use nested folders and **directory sync** to mirror local or remote systems.
+Open WebUI can combine keyword and vector search (hybrid search) and
+shows source citations under an answer. Click a citation to open the
+cited passage where the preview supports it.
 
-- **Manage access:** Persons and groups have distinct permissions (admin, view, edit). Share resources securely.
+### Organisation and access
 
-- **Understand provenance and citations:** Every AI response notes cited sources (if available).
+- Files can be arranged in **nested folders** inside a knowledge base.
+- **Directory sync** can mirror a local folder or a remote source into a
+  knowledge base, so only new or changed files are uploaded.
+- Access is controlled by **ownership and access grants**: a knowledge
+  base can be private, shared with groups or individual users, or public.
+  Model-attached knowledge is also scoped: the model searches only the
+  knowledge bases attached to it.
+- Knowledge bases can be exported as a backup and managed through the
+  REST API.
 
-- Export or integrate with APIs for broader usability.
+Use knowledge bases for reusable document sets, not for confidential
+material you would not share with the model provider. Ask the
+[helpdesk](/suite/usage/helpdesk-create-ticket) if you are unsure what may
+be uploaded.
 
 ## Protection Filter
 

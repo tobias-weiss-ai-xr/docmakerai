@@ -84,7 +84,7 @@ budgets and guardrails.
 ## Where to Start
 
 1. Sign in through the [portal](/suite/usage/portal) with your openEduSuite account.
-2. Open **AI Chat** for general questions and text work.
+2. Open **AI Chat** for general questions and text work; use **Workspace → Knowledge** for reusable document sets.
 3. Open **Dify** when you want to build a reusable assistant.
 4. Open **F13** for administrative text work with source checks.
 5. Open **OpenScience** for research sessions and data workflows.

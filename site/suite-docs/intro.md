@@ -104,13 +104,13 @@ runs every app — your university's portal shows the apps available to you.
 - **Text AI**: [Text Assistance (F13)](/suite/usage/f13) — AI for administrative
   texts, with source checks
 - **AI Chat**: [AI Chat (Open WebUI)](/suite/usage/ai-chat) — ask questions and
-  work with texts
+  work with texts, including reusable knowledge bases for document search
 - **AI Assistants**: [Build Your Own AI Assistants (Dify)](/suite/usage/dify) —
   assemble assistants around the university's models
 - **Research**: [OpenScience](/suite/usage/openscience) — agents,
   tools and data workflows in the browser
 - **AI & Development**: [AI & Development](/suite/ai/overview) — how chat,
-  assistants, text assistance, research, coding agents, models and guardrails fit together
+  assistants, text assistance, research, knowledge bases, coding agents, models and guardrails fit together
 - **Code & Repositories**: [Code & Repositories (Forgejo)](/suite/ai/forgejo) —
   the Git forge behind the development features
 - **Agentic Development**: [Agentic Development](/suite/ai/agentic-development) —

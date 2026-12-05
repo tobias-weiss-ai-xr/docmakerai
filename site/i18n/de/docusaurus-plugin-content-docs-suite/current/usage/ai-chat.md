@@ -1,8 +1,8 @@
----,
-  title: "KI-Chat (Open WebUI)"
-  sidebar_label: "KI-Chat"
-  sidebar_position: 15
-  description: "Fragen stellen und mit Texten arbeiten im KI-Chat der Hochschule"
+---
+title: "KI-Chat (Open WebUI)"
+sidebar_label: "KI-Chat"
+sidebar_position: 15
+description: "Fragen stellen und mit Texten arbeiten im KI-Chat der Hochschule"
 ---
 import PageSEO from '@site/src/components/PageSEO';
 
@@ -11,8 +11,8 @@ import PageSEO from '@site/src/components/PageSEO';
   description="Fragen stellen und mit Texten arbeiten im KI-Chat der Hochschule"
   keywords={["KI-Chat", "Open", "WebUI", "openEduSuite"]}
   suffix="openEduSuite"
-  defaultKeywords={["Hochschule", "Open Source"]}/
->
+  defaultKeywords={["Hochschule", "Open Source"]}
+/>
 
 import VideoFallback from '@site/src/components/VideoFallback';
 
@@ -20,7 +20,7 @@ import VideoFallback from '@site/src/components/VideoFallback';
 
 Der KI-Chat ([Open WebUI](https://ai.openedusuite.org)) verbindet Sie
 mit einem großen Sprachmodell: Fragen stellen, Texte schreiben oder
-hunden lassen, Unterstützung bei der Gliederung Ihrer Arbeit.
+zusammenfassen lassen, Unterstützung bei der Gliederung Ihrer Arbeit.
 Melden Sie sich mit Ihrem openEduSuite-Konto aus dem [Portal](/suite/usage/portal) an.
 
 ![KI-Chat: Frage gestellt, Antwort erhalten](../assets/ai-chat.png)
@@ -59,45 +59,55 @@ Sie ein anderes wählen, falls die Hochschule mehrere anbietet.
 
 ## Wissensbasen
 
-Der KI-Chat bietet **Wissensbasen** zur **erweiterten Wissensnutzung** durch das Modell. Damit können Sie:
+Der KI-Chat kann **Wissensbasen** aus **Arbeitsbereich → Wissen** nutzen.
+Eine Wissensbasis ist eine Sammlung von Dokumenten, die das Modell
+durchsuchen und zitieren kann. Nutzen Sie sie, wenn Sie Fragen über
+mehrere Dateien stellen wollen, statt sie in jede Nachricht einzufügen.
 
-- **Wissen organisieren und teilen (Arbeitsbereich > Wissensmanagement):**
-  Ordnung in Ihren Dokumenten, Bereiche erstellen und mit Kollegen
-  Daten austauschen.
+### Wissensbasis anlegen und füllen
 
-- **Wissensbasen anlegen und beschreiben:**
-  - Fügen Sie Urquellen hinzu, wie z. B. PDFs oder Textdateien.
-  - Attribute und Beschreibungen für bessere Auffindbarkeit hinzufügen.
-  - Sie können eine Basis an ausgewählte Modelle binden, etwa für
-    vertieftere Antworten oder spezifische Aufgaben.
+1. Öffnen Sie **Arbeitsbereich → Wissen** und wählen Sie **Erstellen**
+   (oder **Neu**).
+2. Geben Sie einen Namen und eine Beschreibung an.
+3. Laden Sie PDFs, Textdateien oder andere Dokumente hoch; warten Sie,
+   bis die Verarbeitung abgeschlossen ist, bevor Sie Fragen stellen.
+4. Hängen Sie die Wissensbasis an einen Chat oder an ein Modell, damit
+   das Modell sie in späteren Gesprächen nutzen kann.
 
-- **Schlagwort-basierte Abfrage vs. Volltext-Recherche:**
-  - **Fokussierte Abfrage (RAG):** Zitiert präzise Provenienz der Datenbankquellen
-    innerhalb der Antwort. Nutzen Sie dies für präzise Fragen.
-  - **Volltext-Recherche:** Durchlikuft von Dokumenten ohne vorherige Synthese,
-    insbesondere hilfreich für spezielle Referenzen wie Gesetze oder
-    Verträge.
+### Abrufmodi
 
-- **Suche und Systematik:**
-  - Echte Hybrid-Suche nutzen (kontextbasierte Ergänzung zum Volltext).
-  - Ordnerstufen und **Verzeichnispflege** ermöglichen eine komplexe
-    Struktur für verschiedener Medien.
+- **Fokussierte Suche (RAG, Standard):** Das Modell durchsucht die
+  Sammlung und nutzt die für Ihre Frage relevanten Passagen. Das ist
+  besonders für große Sammlungen geeignet.
+- **Volltext:** Das ganze Dokument wird Wort für Wort an das Modell
+  übergeben. Nutzen Sie das für kurze Referenztexte, Stilvorgaben oder
+  präzise Formulierungen.
 
-- **Berechtigungen und Vertrauensschutz:
-  - Nutzer und Gruppen haben verschiedene Berechtigungen (Verwalter,
-    Leser, Autor).
-  - Wissensquellen können granular isoliert oder mit Zugriffsbeschränkungen
-    ausgestattet werden.
+Open WebUI kann Stichwort- und Vektorsuche kombinieren (Hybridsuche)
+und zeigt Quellenverweise unter einer Antwort. Klicken Sie auf einen
+Verweis, um die zitierte Passage zu öffnen, wenn die Vorschau das
+unterstützt.
 
-- **Nachvollziehbarkeit von Quellen:**
-  - Meist këquio die Supesmyration: Der KI wird signalisiert,
-    welche Quellen berücksichtigt werden sollen - dadurch werden
-    Zitierangaben konsistent erstellt.
+### Organisation und Zugriff
 
-- **Exporte / Integration:** Wissensquellen können exportiert oder
-  über APIs integriert werden, um sie zu derivativen Bedürfnissen nach
-  Friedenssicherung oder Auswertung bereitzustellen.
+- Dateien lassen sich in **verschachtelten Ordnern** innerhalb einer
+  Wissensbasis organisieren.
+- **Verzeichnis-Synchronisation** kann einen lokalen Ordner oder eine
+  entfernte Quelle in eine Wissensbasis spiegeln; nur neue oder geänderte
+  Dateien werden hochgeladen.
+- Der Zugriff wird über **Eigentum und Zugriffsrechte** geregelt: Eine
+  Wissensbasis kann privat sein, mit Gruppen oder einzelnen Nutzenden
+  geteilt werden oder öffentlich sein. An ein Modell gebundene
+  Wissensbasen sind ebenfalls begrenzt: Das Modell durchsucht nur die
+  Wissensbasen, die ihm zugeordnet sind.
+- Wissensbasen lassen sich als Sicherung exportieren und über die
+  REST-API verwalten.
 
+Nutzen Sie Wissensbasen für wiederverwendbare Dokumentensammlungen, nicht
+für vertrauliche Materialien, die Sie nicht mit dem Modellanbieter teilen
+würden. Fragen Sie im
+[Helpdesk](/suite/usage/helpdesk-create-ticket), wenn Sie unsicher sind,
+was hochgeladen werden darf.
 
 ## Schutzfilter
 
@@ -105,7 +115,7 @@ Ein Schutzfilter liest jede Nachricht, bevor das Modell sie erhält.
 
 **Blockierte Anfragen.** Anfragen, die der Filter als schädlich,
 als Versuch einstuft, das Modell zu manipulieren, oder als Versuch,
-personenbezogene Daten wiederzugeben zu bekommen, werden nicht
+personenbezogene Daten wiedergegeben zu bekommen, werden nicht
 beantwortet. Stattdessen zeigt der Chat einen Hinweis:
 
 ![KI-Chat: eine Anfrage, Kontaktdaten wiederzugeben, blockiert vom Schutzfilter](../assets/ai-chat-blocked.png)

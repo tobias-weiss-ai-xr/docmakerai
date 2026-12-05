@@ -31,13 +31,14 @@ pick the model above the message field.
 |---|---|
 | **qwen3-next-80b** | large model for demanding chat, authoring and agent work |
 | **qwen3-30b** | smaller, faster model for summaries, triage and simpler tasks |
-| **hip-glm-53-flash** | additional upstream via hessian.AI HiP gateway |
-| **hip-kolibri-1** | additional upstream via hessian.AI HiP gateway |
 | **nomic-embed-text** | embeddings for retrieval and document search |
 
 The suite uses the large model for demanding work and the smaller model for
 simpler tasks. Embeddings are a separate alias used by assistants and
 retrieval features such as [Dify](/suite/usage/dify) and [OpenScience](/suite/usage/openscience).
+
+Depending on the deployment, additional aliases from the hessian.AI HiP gateway
+may be available. Choose them in the model picker if your instance offers them.
 
 ## Per-App Keys and Budgets
 
@@ -65,3 +66,9 @@ requests remain under the operator's control.
 - Model selection is an ordinary control in the chat interface: `Tab` reaches
   it, and `Enter` or the arrow keys select an option.
 - The model name is visible text; screen readers announce it.
+- If you lose your orientation, press `Ctrl+Home` (German keyboards:
+  `Strg+Pos1`) to return to the top of the page.
+- **High contrast and dark mode:** contrast and dark themes come from the
+  operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*,
+  or a browser extension such as Dark Reader. If the app offers its own dark
+  theme, switch it in its settings.

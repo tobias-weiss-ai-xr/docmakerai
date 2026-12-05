@@ -107,13 +107,13 @@ die für Sie verfügbaren Anwendungen.
 - **Text-KI**: [Text-Assistenz (F13)](/suite/usage/f13) — KI für Behördentexte,
   mit Quellenprüfung
 - **KI-Chat**: [KI-Chat (Open WebUI)](/suite/usage/ai-chat) — Fragen stellen und
-  mit Texten arbeiten
+  mit Texten arbeiten, einschließlich wiederverwendbarer Wissensbasen für die Dokumentsuche
 - **KI-Assistenten**: [Eigene KI-Assistenten bauen (Dify)](/suite/usage/dify) —
   Assistenten um die Modelle der Hochschule bauen
 - **Forschung**: [OpenScience](/suite/usage/openscience) — Agents,
   Tools und Daten-Workflows im Browser
 - **KI & Entwicklung**: [KI & Entwicklung](/suite/ai/overview) — wie Chat,
-  Assistenten, Text-Assistenz, Forschung, Coding-Agents, Modelle und Guardrails zusammenwirken
+  Assistenten, Text-Assistenz, Forschung, Wissensbasen, Coding-Agents, Modelle und Guardrails zusammenwirken
 - **Code & Repositories**: [Code & Repositories (Forgejo)](/suite/ai/forgejo) —
   die Git-Forge hinter den Entwicklungsfunktionen
 - **Agentische Entwicklung**: [Agentische Entwicklung](/suite/ai/agentic-development) —
