@@ -31,6 +31,8 @@ pick the model above the message field.
 |---|---|
 | **qwen3-next-80b** | large model for demanding chat, authoring and agent work |
 | **qwen3-30b** | smaller, faster model for summaries, triage and simpler tasks |
+| **hip-glm-53-flash** | additional upstream via hessian.AI HiP gateway |
+| **hip-kolibri-1** | additional upstream via hessian.AI HiP gateway |
 | **nomic-embed-text** | embeddings for retrieval and document search |
 
 The suite uses the large model for demanding work and the smaller model for
