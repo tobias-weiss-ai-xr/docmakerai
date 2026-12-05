@@ -1,8 +1,8 @@
----
-title: "AI Chat (Open WebUI)"
-sidebar_label: "AI Chat"
-sidebar_position: 15
-description: "Ask questions and work with texts using the university's AI chat"
+---,
+  title: "AI Chat (Open WebUI)"
+  sidebar_label: "AI Chat"
+  sidebar_position: 15
+  description: "Ask questions and work with texts using the university's AI chat"
 ---
 import PageSEO from '@site/src/components/PageSEO';
 
@@ -11,9 +11,8 @@ import PageSEO from '@site/src/components/PageSEO';
   description="Ask questions and work with texts using the university's AI chat"
   keywords={["Chat", "Open", "WebUI", "openEduSuite"]}
   suffix="openEduSuite"
-  defaultKeywords={["higher education", "open source"]}
-/>
-
+  defaultKeywords={["higher education", "open source"]}/
+>
 
 import VideoFallback from '@site/src/components/VideoFallback';
 
@@ -55,6 +54,31 @@ there if your university offers several.
 - Do not paste confidential or personal data you would not share
   openly; ask at the [helpdesk](/suite/usage/helpdesk-create-ticket) if you
   are unsure what is allowed
+
+## Knowledge Bases
+
+Your university's AI chat supports knowledge bases to **expand the model's knowledge**. Use them to:
+
+- **Store and share knowledge (Workspace > Knowledge):** Organize, manage, and share document collections with colleagues.
+
+- **Create knowledge bases:**
+  - Choose relevant sources and add descriptions for better searchability.
+  - Upload **PDFs**, **text files**, and other structured documents.
+  - Optionally, link the **Knowledge Base** to specific models to improve their answers.
+
+- **PICK YOUR RETRIEVAL MODE:**
+  - **Focused retrieval (RAG):** Tightly integrate document knowledge with the model's expertise.
+  - **Full text:** Query documents as-is without synthesis (e.g., legal references).
+
+- **Search effectively:** Open WebUI provides **hybrid search** across content, excerpts, and citations.
+
+- **Maintain organisation:** Use nested folders and **directory sync** to mirror local or remote systems.
+
+- **Manage access:** Persons and groups have distinct permissions (admin, view, edit). Share resources securely.
+
+- **Understand provenance and citations:** Every AI response notes cited sources (if available).
+
+- Export or integrate with APIs for broader usability.
 
 ## Protection Filter
 
