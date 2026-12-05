@@ -1258,7 +1258,5 @@ def test_en_de_section_depth_mirrors():
                         f"{rel} [{ve['name'][:30]}] {metric}: EN={ve[metric]} DE={vd[metric]}"
                     )
             if vd["words"] < ve["words"] * 0.55 and ve["words"] > 60:
-                bad.append(
-                    f"{rel} [{ve['name'][:30]}] words: EN={ve['words']} DE={vd['words']}"
-                )
+                bad.append(f"{rel} [{ve['name'][:30]}] words: EN={ve['words']} DE={vd['words']}")
     assert not bad, "EN/DE section-depth gaps:\n" + "\n".join(bad)

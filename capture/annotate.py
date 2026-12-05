@@ -107,9 +107,7 @@ def _draw_box_highlight(img: Image.Image, highlight: dict) -> Image.Image:
     return Image.alpha_composite(img, overlay)
 
 
-def _draw_label_highlight(
-    img: Image.Image, highlight: dict, label: str = ""
-) -> Image.Image:
+def _draw_label_highlight(img: Image.Image, highlight: dict, label: str = "") -> Image.Image:
     x = highlight.get("x", 0)
     y = highlight.get("y", 0)
     w = highlight.get("width", 0)
@@ -189,7 +187,15 @@ def annotate_frame(
             img = _draw_circle_highlight(img, hl)
         elif hl_type == "arrow":
             img = _draw_arrow_highlight(img, hl)
-        elif hl_type in ("box", "rectangle", "rect", "bounding_box", "outline", "red-box", "red_box"):
+        elif hl_type in (
+            "box",
+            "rectangle",
+            "rect",
+            "bounding_box",
+            "outline",
+            "red-box",
+            "red_box",
+        ):
             img = _draw_box_highlight(img, hl)
         elif hl_type in ("label", "text", "caption", "callout", "annotation", "note"):
             img = _draw_label_highlight(img, hl)

@@ -92,9 +92,7 @@ def main() -> int:
         en_headings = heading_count(en_text)
         de_headings = heading_count(de_text)
         if en_headings != de_headings:
-            errors.append(
-                f"{rel}: heading count differs (EN={en_headings}, DE={de_headings})"
-            )
+            errors.append(f"{rel}: heading count differs (EN={en_headings}, DE={de_headings})")
 
         en_images = image_count(en_text)
         de_images = image_count(de_text)
@@ -113,7 +111,9 @@ def main() -> int:
             print("  WARN:", item, file=sys.stderr)
         return 1
 
-    print(f"hessenbox parity check OK: {len(en_files)} markdown files, {len(order)} sidebar entries")
+    print(
+        f"hessenbox parity check OK: {len(en_files)} markdown files, {len(order)} sidebar entries"
+    )
     for item in warnings:
         print("  WARN:", item)
     return 0

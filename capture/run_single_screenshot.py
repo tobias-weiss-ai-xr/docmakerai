@@ -21,11 +21,7 @@ from capture.run_screenshot_captures import SCREENSHOT_DIR
 
 def _escape_ffmpeg_text(text: str) -> str:
     return (
-        str(text)
-        .replace("\\", "\\\\")
-        .replace(":", "\\:")
-        .replace("'", "\\'")
-        .replace("%", "\\%")
+        str(text).replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'").replace("%", "\\%")
     )
 
 
