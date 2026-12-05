@@ -62,6 +62,14 @@ A knowledge base is a collection of documents the model can search and
 cite. Use it when you want to ask questions across several files instead
 of pasting them into every message.
 
+### When to use a knowledge base
+
+| Need | Use |
+| --- | --- |
+| Ask about one file in one conversation | Upload the file to the chat |
+| Reuse a set of documents across conversations | A knowledge base |
+| Keep a short reference or style guide in context | A note or a full-text attachment |
+
 ### Create and fill a knowledge base
 
 1. Open **Workspace → Knowledge** and choose **Create** (or **New**).
@@ -70,6 +78,17 @@ of pasting them into every message.
    finishes before asking questions.
 4. Attach the knowledge base to a chat, or to a model, so the model can
    use it in later conversations.
+
+![Open WebUI: create a knowledge base](../assets/openwebui-knowledge-create-en.jpg)
+
+### Attach it to a chat or model
+
+- In a chat, use the knowledge attachment control in the message area.
+  The model then searches the attached knowledge for that conversation.
+- For a model, open the model's **Knowledge** field and attach the
+  knowledge base. The model searches only the attached knowledge bases.
+- If you attach nothing, the model can browse all knowledge bases you are
+  allowed to access.
 
 ### Retrieval modes
 
@@ -90,7 +109,8 @@ cited passage where the preview supports it.
   knowledge base, so only new or changed files are uploaded.
 - Access is controlled by **ownership and access grants**: a knowledge
   base can be private, shared with groups or individual users, or public.
-  Model-attached knowledge is also scoped: the model searches only the
+  The **Access** menu on the knowledge base row opens these grants.
+- Model-attached knowledge is scoped: the model searches only the
   knowledge bases attached to it.
 - Knowledge bases can be exported as a backup and managed through the
   REST API.
@@ -99,6 +119,24 @@ Use knowledge bases for reusable document sets, not for confidential
 material you would not share with the model provider. Ask the
 [helpdesk](/suite/usage/helpdesk-create-ticket) if you are unsure what may
 be uploaded.
+
+### Troubleshooting
+
+- **No answer from a document:** wait until processing is finished; check
+  the file preview; make sure the knowledge base is attached; ask a more
+  specific question.
+- **No citations:** citations appear when the model retrieves document
+  passages. Notes, web pages and some file types may not show a preview.
+- **Access denied:** check your `Workspace → Knowledge` permission and the
+  knowledge base's access grants.
+- **Full text too large:** use focused retrieval or a smaller document.
+
+### Advanced
+
+- External vector databases such as Qdrant, Milvus or pgvector can be used
+  as knowledge sources; this is an advanced, experimental setup.
+- The `oikb` tool can keep a knowledge base in sync with a local directory,
+  Git repository, S3 bucket or Confluence space.
 
 ## Protection Filter
 

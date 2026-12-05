@@ -64,6 +64,14 @@ Eine Wissensbasis ist eine Sammlung von Dokumenten, die das Modell
 durchsuchen und zitieren kann. Nutzen Sie sie, wenn Sie Fragen über
 mehrere Dateien stellen wollen, statt sie in jede Nachricht einzufügen.
 
+### Wann eine Wissensbasis sinnvoll ist
+
+| Bedarf | Nutzung |
+| --- | --- |
+| Frage zu einer Datei in einem Gespräch | Datei direkt in den Chat hochladen |
+| Mehrere Dokumente über Gespräche hinweg wiederverwenden | Wissensbasis |
+| Kurze Referenz oder Stilvorgabe immer im Kontext | Notiz oder Volltext-Anhang |
+
 ### Wissensbasis anlegen und füllen
 
 1. Öffnen Sie **Arbeitsbereich → Wissen** und wählen Sie **Erstellen**
@@ -73,6 +81,18 @@ mehrere Dateien stellen wollen, statt sie in jede Nachricht einzufügen.
    bis die Verarbeitung abgeschlossen ist, bevor Sie Fragen stellen.
 4. Hängen Sie die Wissensbasis an einen Chat oder an ein Modell, damit
    das Modell sie in späteren Gesprächen nutzen kann.
+
+![Open WebUI: Wissensspeicher erstellen](../assets/openwebui-knowledge-create-de.jpg)
+
+### An einen Chat oder ein Modell hängen
+
+- In einem Chat nutzen Sie die Wissensanhänge im Eingabebereich. Das
+  Modell durchsucht dann für dieses Gespräch die angehängten Inhalte.
+- Für ein Modell öffnen Sie das **Wissen**-Feld des Modells und hängen
+  die Wissensbasis an. Das Modell durchsucht nur die ihm zugeordneten
+  Wissensbasen.
+- Hängen Sie nichts an, kann das Modell alle Wissensbasen durchsuchen,
+  auf die Sie Zugriff haben.
 
 ### Abrufmodi
 
@@ -97,9 +117,10 @@ unterstützt.
   Dateien werden hochgeladen.
 - Der Zugriff wird über **Eigentum und Zugriffsrechte** geregelt: Eine
   Wissensbasis kann privat sein, mit Gruppen oder einzelnen Nutzenden
-  geteilt werden oder öffentlich sein. An ein Modell gebundene
-  Wissensbasen sind ebenfalls begrenzt: Das Modell durchsucht nur die
-  Wissensbasen, die ihm zugeordnet sind.
+  geteilt werden oder öffentlich sein. Das Menü **Zugriff** in der Zeile
+  der Wissensbasis öffnet diese Freigaben.
+- An ein Modell gebundene Wissensbasen sind ebenfalls begrenzt: Das Modell
+  durchsucht nur die Wissensbasen, die ihm zugeordnet sind.
 - Wissensbasen lassen sich als Sicherung exportieren und über die
   REST-API verwalten.
 
@@ -108,6 +129,28 @@ für vertrauliche Materialien, die Sie nicht mit dem Modellanbieter teilen
 würden. Fragen Sie im
 [Helpdesk](/suite/usage/helpdesk-create-ticket), wenn Sie unsicher sind,
 was hochgeladen werden darf.
+
+### Typische Probleme
+
+- **Keine Antwort aus einem Dokument:** Warten Sie, bis die Verarbeitung
+  abgeschlossen ist; prüfen Sie die Dateivorschau; stellen Sie sicher, dass
+  die Wissensbasis angehängt ist; fragen Sie genauer.
+- **Keine Quellenverweise:** Verweise erscheinen, wenn das Modell
+  Dokumentpassagen abruft. Notizen, Webseiten und einige Dateitypen zeigen
+  möglicherweise keine Vorschau.
+- **Zugriff verweigert:** Prüfen Sie Ihre Berechtigung für
+  **Arbeitsbereich → Wissen** und die Zugriffsrechte der Wissensbasis.
+- **Volltext zu groß:** Nutzen Sie die fokussierte Suche oder ein kleineres
+  Dokument.
+
+### Erweitert
+
+- Externe Vektor-Datenbanken wie Qdrant, Milvus oder pgvector können als
+  Wissensquellen dienen; das ist eine fortgeschrittene, experimentelle
+  Einrichtung.
+- Das Werkzeug `oikb` kann eine Wissensbasis mit einem lokalen Ordner,
+  einem Git-Repository, einem S3-Bucket oder einem Confluence-Space
+  synchron halten.
 
 ## Schutzfilter
 
