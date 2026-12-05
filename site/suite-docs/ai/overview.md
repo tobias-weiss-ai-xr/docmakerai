@@ -35,6 +35,7 @@ where each feature is documented.
 | **OpenScience** | Research workspaces with sessions, files, terminal, compute and autoresearch | [OpenScience](/suite/usage/openscience) |
 | **Code & Repositories (Forgejo)** | Git repositories, code review and CI — the forge behind the development features | [Code & Repositories (Forgejo)](/suite/ai/forgejo) |
 | **Agentic Development** | Repo-aware coding-agent runs and developer tools inside Open WebUI for authorized users | [Agentic Development](/suite/ai/agentic-development) |
+| **Knowledge Bases** | Workspace knowledge bases for RAG and full-text retrieval in Open WebUI, with source citations, folders, sync, and access control | [AI Chat (Open WebUI)](/suite/usage/ai-chat#knowledge-bases) |
 | **Models and the AI Gateway** | One gateway, model aliases, per-app keys and budgets | [Models and the AI Gateway](/suite/ai/models) |
 | **AI Protection and Guardrails** | Protection filter, PII handling, fail-closed behavior and gateway boundaries | [AI Protection and Guardrails](/suite/ai/guardrails) |
 
