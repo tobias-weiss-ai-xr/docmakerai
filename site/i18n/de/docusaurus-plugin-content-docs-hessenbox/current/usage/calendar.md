@@ -17,14 +17,13 @@ import PageSEO from '@site/src/components/PageSEO';
 # Kalender
 
 Die **Kalender**-App öffnet in einer Monatsansicht. Die linke Sidebar hat einen
-Datumsauswähler, **Vorheriger Monat**, **Nächster Monat**, **Neuen Termin
-erstellen**, **Heute**, ein Suchfeld **Termine filtern …** und die Kalenderliste.
+Datumsauswähler, **Vorheriger Monat**, **Nächster Monat**, **Neuen Termin erstellen**,
+**Heute**, ein Suchfeld **Termine filtern …** und die Kalenderliste.
 
-Kalender erscheinen unter **Meine Kalender** (zum Beispiel **Geburtstage von
-Kontakten**, **Persönlich** und aus Deck geteilte Kalender), unter
-**Besprechungsvorschläge** und unter **Terminpläne**. Jeder Kalender hat
-**Kalender bearbeiten** oder **Kalender bearbeiten und teilen** und einen
-**Neu erstellen**-Button.
+Kalender erscheinen unter **Meine Kalender** (zum Beispiel **Geburtstage von Kontakten**,
+**Persönlich** und aus Deck geteilte Kalender), unter **Besprechungsvorschläge** und unter
+**Terminpläne**. Jeder Kalender hat **Kalender bearbeiten** oder **Kalender bearbeiten und teilen**
+und einen **Neu erstellen**-Button.
 
 ## Termin anlegen
 
@@ -77,7 +76,7 @@ Siehe [Terminpläne](./appointment-schedules) für Anlegen und Teilen.
 - Im Termin-Editor sind die Felder **Titel**, **Startdatum**, **Startzeit**,
   **Enddatum**, **Endzeit**, **Ort**, **Beschreibung** und **Teilnehmer**.
   `Tab` (ggf. mehrfach), bis Sie das Feld hören.
-- `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
+- `Strg+Pos1` bringt Sie an den Seitenanfang.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
   Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
   Browser-Erweiterung wie Dark Reader.

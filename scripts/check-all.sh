@@ -104,6 +104,20 @@ run_fast() {
     echo "!! accessibility/validate.py or hessenbox docs targets not found — skipping (ensure accessibility validator exists and directories are built)"
   fi
 
+  # Suite accessibility validation — the hessenbox-only gate let suite
+  # accessibility regressions through (missing high-contrast notes, missing
+  # Accessibility sections); cover the suite app the same way.
+  if have python3 && [ -f accessibility/validate.py ] && \
+     [ -d "site/suite-docs" ] && \
+     [ -d "site/i18n/de/docusaurus-plugin-content-docs-suite/current" ]; then
+    run_step "Suite accessibility validation (EN)" \
+      python3 accessibility/validate.py site/suite-docs
+    run_step "Suite accessibility validation (DE)" \
+      python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs-suite/current
+  else
+    echo "!! accessibility/validate.py or suite docs targets not found — skipping"
+  fi
+
   # Hessenbox internal link checker — catch broken relative paths before publishing
   if [ -f scripts/check_hessenbox_links.py ]; then
     run_step "Hessenbox internal link validation" \

@@ -34,9 +34,9 @@ organise contacts by role or team.
 
 ## Teams
 
-Under **Teams** you can create your own teams for sharing. Choose **Create a new
-team**; the description says you can add Nextcloud users, contacts, or anyone via
-email. Teams appear in the sidebar and are used in sharing and activity views.
+Under **Teams** you can create your own teams for sharing. Choose **Create a new team**; the
+description says you can add Nextcloud users, contacts, or anyone via email. Teams appear in
+the sidebar and are used in sharing and activity views.
 
 ![Create a new team: own teams for sharing](../assets/hessenbox-contacts-team-en.jpg)
 
@@ -47,8 +47,8 @@ books and contact groups.
 
 ## Accessibility
 
-- The sidebar lists buttons **Import contacts**, **New contact**, **Add address
-  book**, **Add contact group** and **Create a new team**.
+- The sidebar lists buttons **Import contacts**, **New contact**, **Add address book**,
+  **Add contact group** and **Create a new team**.
 - The main area is announced as **Contacts**; empty address books show a clear
   **There are no contacts yet** note.
 - `Ctrl+Home` (`Strg+Pos1`) returns to the top of the page.

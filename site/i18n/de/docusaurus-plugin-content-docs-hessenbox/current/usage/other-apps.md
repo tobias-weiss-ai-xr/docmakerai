@@ -30,12 +30,11 @@ Die **Fotos**-App zeigt **Alle Medien** und hat Filter für **Fotos**, **Videos*
 
 ## Deck
 
-**Deck** organisiert Arbeit als Boards und Karten. Die Sidebar hat **Anstehende
-Karten**, **Alle Boards**, **Board hinzufügen**, **Board importieren** und
-**Deck-Einstellungen**. Die Hauptansicht gruppiert Karten nach Fälligkeit:
-**Überfällig**, **Heute**, **Morgen**, **Nächste 7 Tage**, **Später** und
-**Kein Fälligkeitsdatum**. **Karte hinzufügen** erstellt eine Karte; Karten lassen
-sich zwischen Listen ziehen.
+**Deck** organisiert Arbeit als Boards und Karten. Die Sidebar hat **Anstehende Karten**,
+**Alle Boards**, **Board hinzufügen**, **Board importieren** und **Deck-Einstellungen**. Die
+Hauptansicht gruppiert Karten nach Fälligkeit: **Überfällig**, **Heute**, **Morgen**,
+**Nächste 7 Tage**, **Später** und **Kein Fälligkeitsdatum**. **Karte hinzufügen** erstellt
+eine Karte; Karten lassen sich zwischen Listen ziehen.
 
 ![Deck: anstehende Karten nach Fälligkeit](../assets/hessenbox-deck-de.jpg)
 
@@ -54,11 +53,10 @@ und mit **Teilaufgaben ausblenden** ein- oder ausblenden.
 
 ## Aktivität
 
-**Aktivität** zeigt Änderungen im Dienst. Die Sidebar filtert nach **Alle
-Aktivitäten**, **Von Ihnen**, **Von anderen**, **Teams**, **Favoriten**,
-**Dateiänderungen**, **Sicherheit**, **Dateifreigaben**, **Kalender**, **Aufgaben**,
-**Kommentare**, **Kontakte** und **Deck**. **Aktivitätseinstellungen** öffnet die
-App-Einstellungen.
+**Aktivität** zeigt Änderungen im Dienst. Die Sidebar filtert nach **Alle Aktivitäten**,
+**Von Ihnen**, **Von anderen**, **Teams**, **Favoriten**, **Dateiänderungen**,
+**Sicherheit**, **Dateifreigaben**, **Kalender**, **Aufgaben**, **Kommentare**, **Kontakte**
+und **Deck**. **Aktivitätseinstellungen** öffnet die App-Einstellungen.
 
 Einträge sind nach Tag gruppiert und zeigen, wer was geändert hat, zum Beispiel
 eine Dateiänderung oder eine Gruppenmitgliedschaft.
@@ -75,7 +73,7 @@ erhalten.
 
 - App-Namen und Filter-Namen sind Links oder Überschriften; `Tab` plus die
   sichtbaren Namen reichen zur Orientierung.
-- `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
+- `Strg+Pos1` bringt Sie an den Seitenanfang.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
   Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
   Browser-Erweiterung wie Dark Reader.

@@ -22,7 +22,7 @@ columns.
 
 ## Views
 
-The left sidebar has these views:
+The sidebar has these views:
 
 - **All files** — everything in your personal space
 - **Personal files** — only your own files

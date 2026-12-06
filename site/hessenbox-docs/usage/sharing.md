@@ -16,8 +16,8 @@ import PageSEO from '@site/src/components/PageSEO';
 
 # Sharing
 
-Sharing is managed in the details sidebar of a file or folder. Open **Sharing
-options** in the file row, or open **Details** from the **Actions** menu.
+Sharing is managed in the details sidebar of a file or folder. Open **Sharing options** in
+the file row, or open **Details** from the **Actions** menu.
 
 ## Internal shares
 
@@ -69,8 +69,8 @@ collecting documents from participants.
 
 - The sharing sidebar has tabs **Sharing** and **Activity**; the tab names are
   announced.
-- Fields are named **Search for internal recipients**, **Enter external
-  recipients**, **Password protection** and **Enable link expiration (enforced)**.
+- Fields are named **Search for internal recipients**, **Enter external recipients**,
+  **Password protection** and **Enable link expiration (enforced)**.
 - Use `Tab` (possibly several times) until you hear the field or button you need.
 - `Ctrl+Home` (`Strg+Pos1`) returns to the top of the page.
 

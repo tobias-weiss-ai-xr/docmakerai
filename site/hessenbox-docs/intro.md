@@ -37,8 +37,8 @@ The app menu at the top left holds:
 - **Deck** — boards and cards for small projects
 - **Tasks** — task lists connected to your personal calendar and Deck boards
 
-The **Settings menu** next to your name offers your profile, **Appearance and
-accessibility**, **Settings**, **Accounts**, **Help & privacy** and **Log out**.
+The **Settings menu** next to your name offers your profile, **Appearance and accessibility**,
+**Settings**, **Accounts**, **Help & privacy** and **Log out**.
 
 ## Storage
 

@@ -42,7 +42,7 @@ other event.
 
 ![Calendar sidebar: the red box and arrow mark the + button next to Appointment schedules](../assets/hessenbox-appointment-plus.png)
 
-1. Open the **Calendar** app and look at the left sidebar.
+1. Open the **Calendar** app and look at the sidebar.
 2. Under **Appointment schedules**, click the **+** (**Create new**) button.
    A dialog titled **Create appointment schedule** opens.
 3. Fill in the schedule:
@@ -132,13 +132,11 @@ In the sidebar, the **Actions** menu of a schedule offers:
 
 - Start from the top with `Ctrl+Home` (German keyboards: `Strg+Pos1`) and then
   explore the page; do not rely on a fixed tab order.
-- The form fields are labelled **Appointment name**, **Location**,
-  **Description**, **Duration (minutes)**, **Booking calendar**, **Calendars
-  to check for conflicts** and **Visibility**. Use `Tab` (possibly several
-  times) until you hear the field you want.
-- The weekday rows are labelled with the day name and the fields **Pick a start
-  time for …** and **Pick a end time for …**. Buttons **Add** and
-  **Delete slot** follow each row.
+- The form fields are labelled **Appointment name**, **Location**, **Description**,
+  **Duration (minutes)**, **Booking calendar**, **Calendars to check for conflicts** and
+  **Visibility**. Use `Tab` (possibly several times) until you hear the field you want.
+- The weekday rows are labelled with the day name and the fields **Pick a start time for …**
+  and **Pick a end time for …**. Buttons **Add** and **Delete slot** follow each row.
 - You should hear the dialog headings **Create appointment schedule**,
   **Booking availability** and **Planning restrictions**, and the button
   **Save**.

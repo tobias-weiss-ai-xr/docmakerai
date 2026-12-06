@@ -16,9 +16,9 @@ import PageSEO from '@site/src/components/PageSEO';
 
 # Dateien und Ordner
 
-Die **Dateien**-App ist Ihr persönlicher Cloud-Speicher. Sie öffnet bei **Alle
-Dateien** und zeigt Ordner und Dateien in einer Tabelle mit den Spalten **Name**,
-**Größe** und **Geändert**.
+Die **Dateien**-App ist Ihr persönlicher Cloud-Speicher. Sie öffnet bei **Alle Dateien** und
+zeigt Ordner und Dateien in einer Tabelle mit den Spalten **Name**, **Größe** und
+**Geändert**.
 
 ## Ansichten
 
@@ -91,10 +91,9 @@ Das Dialogfenster **Dateien-Einstellungen** zeigt eine **WebDAV-URL**, zum Beisp
 https://next.hessenbox.de/remote.php/dav/files/<account>/
 ```
 
-Nutzen Sie diese URL mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client, um
-Ihre Dateien auf einen lokalen Computer zu synchronisieren. Das Dialogfenster hat
-außerdem **In die Zwischenablage kopieren** und einen Link **So greifen Sie mit
-WebDAV auf Dateien zu**.
+Nutzen Sie diese URL mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client, um Ihre
+Dateien auf einen lokalen Computer zu synchronisieren. Das Dialogfenster hat außerdem **In die Zwischenablage kopieren**
+und einen Link **So greifen Sie mit WebDAV auf Dateien zu**.
 
 ## Dateien-Einstellungen
 
@@ -134,7 +133,7 @@ Das Dialogfenster listet:
   **Name**, **Größe** und **Geändert** ändern die Reihenfolge.
 - Buttons sind benannt, zum Beispiel **Ordner … öffnen**, **Freigabeoptionen** und
   **Aktionen**. `Tab` (ggf. mehrfach), bis Sie den gewünschten Button hören.
-- `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
+- `Strg+Pos1` bringt Sie an den Seitenanfang.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
   Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
   Browser-Erweiterung wie Dark Reader.

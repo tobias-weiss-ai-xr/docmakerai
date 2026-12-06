@@ -20,10 +20,9 @@ Die **Kontakte**-App verwaltet Adressbücher, Kontaktgruppen und Teams.
 
 ## Adressbücher
 
-Die Sidebar bietet **Kontakte importieren**, **Neuer Kontakt**, **Alle Kontakte**,
-einen **Adressbuch hinzufügen**-Button und Ihre Adressbücher. Ist ein Adressbuch
-leer, zeigt die Seite **Es gibt noch keine Kontakte** mit einem **Kontakt
-erstellen**-Button.
+Die Sidebar bietet **Kontakte importieren**, **Neuer Kontakt**, **Alle Kontakte**, einen
+**Adressbuch hinzufügen**-Button und Ihre Adressbücher. Ist ein Adressbuch leer, zeigt die
+Seite **Es gibt noch keine Kontakte** mit einem **Kontakt erstellen**-Button.
 
 **Kontakte importieren** nimmt eine Kontaktdatei (zum Beispiel vCard oder CSV) und
 fügt die Einträge einem Adressbuch hinzu.
@@ -49,12 +48,11 @@ Damit verwalten Sie Adressbücher und Kontaktgruppen.
 
 ## Barrierefreiheit
 
-- Die Sidebar listet Buttons **Kontakte importieren**, **Neuer Kontakt**,
-  **Adressbuch hinzufügen**, **Add contact group** und **Ein neues Team
-  erstellen**.
+- Die Sidebar listet Buttons **Kontakte importieren**, **Neuer Kontakt**, **Adressbuch hinzufügen**,
+  **Add contact group** und **Ein neues Team erstellen**.
 - Der Hauptbereich wird als **Kontakte** angesagt; leere Adressbücher zeigen einen
   klaren **Es gibt noch keine Kontakte**-Hinweis.
-- `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
+- `Strg+Pos1` bringt Sie an den Seitenanfang.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
   Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
   Browser-Erweiterung wie Dark Reader.

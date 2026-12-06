@@ -74,11 +74,10 @@ Nutzen Sie das zum Einsammeln von Dokumenten.
 
 - Die Freigaben-Sidebar hat die Tabs **Teilen** und **Aktivität**; die Tab-Namen
   werden angesagt.
-- Felder sind benannt: **Nach internen Empfängern suchen**, **Externe Empfänger
-  eingeben**, **Passwortschutz** und **Ablaufdatum des Links aktivieren
-  (erzwungen)**.
+- Felder sind benannt: **Nach internen Empfängern suchen**, **Externe Empfänger eingeben**,
+  **Passwortschutz** und **Ablaufdatum des Links aktivieren (erzwungen)**.
 - `Tab` (ggf. mehrfach), bis Sie das benötigte Feld oder den Button hören.
-- `Strg+Pos1` (`Ctrl+Home`) bringt Sie an den Seitenanfang.
+- `Strg+Pos1` bringt Sie an den Seitenanfang.
 - Hoher Kontrast und Dark Mode kommen vom Betriebssystem oder Browser — zum
   Beispiel Windows `Win+Strg+C`, macOS *Increase contrast* oder eine
   Browser-Erweiterung wie Dark Reader.

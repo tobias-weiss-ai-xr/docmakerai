@@ -37,8 +37,8 @@ Das App-Menü oben links enthält:
 - **Deck** — Boards und Karten für kleine Projekte
 - **Aufgaben** — Aufgabenlisten, verbunden mit dem persönlichen Kalender und Deck-Boards
 
-Das **Einstellungen-Menü** neben Ihrem Namen bietet Ihr Profil, **Aussehen und
-Barrierefreiheit**, **Einstellungen**, **Konten**, **Hilfe & Datenschutz** und **Abmelden**.
+Das **Einstellungen-Menü** neben Ihrem Namen bietet Ihr Profil, **Aussehen und Barrierefreiheit**,
+**Einstellungen**, **Konten**, **Hilfe & Datenschutz** und **Abmelden**.
 
 ## Speicherplatz
 
@@ -61,7 +61,7 @@ Gelöschte Dateien bleiben in **Gelöschte Dateien**, bis sie endgültig entfern
 
 Dies ist der zentrale Screenreader-Hinweis für die gesamte next.hessenbox-Dokumentation.
 
-- Beginnen Sie am Seitenanfang mit `Strg+Pos1` (`Ctrl+Home`), dann erschließen Sie die Seite per Navigation.
+- Beginnen Sie am Seitenanfang mit `Strg+Pos1`, dann erschließen Sie die Seite per Navigation.
 - Schalten Sie NVDA mit `CapsLock+Z` vom Lesemodus in den Fokusmodus. Im Fokusmodus springt `h` zu Überschriften; `Tab` bewegt durch typische Buttons und Eingabefelder.
 - `Escape` verlässt den NVDA-Fokusmodus. Es löscht in der Regel keine Formulareingaben und bricht kein Formular ab.
 - Die genaue Tab-Reihenfolge hängt von Browser, Instanz und Screenreader-Einstellungen ab. Verlassen Sie sich nicht auf einen festen Tab-für-Tab-Pfad: bewegen Sie sich, bis Sie den gewünschten Link, Button oder das Feld hören.

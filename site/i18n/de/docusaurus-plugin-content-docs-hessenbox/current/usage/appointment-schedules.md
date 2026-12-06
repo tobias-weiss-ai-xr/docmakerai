@@ -131,15 +131,14 @@ In der Sidebar bietet das **Aktionen**-Menü eines Terminplans:
 
 ## Barrierefreiheit
 
-- Beginnen Sie mit `Strg+Pos1` (`Ctrl+Home`) am Seitenanfang und erschließen Sie
+- Beginnen Sie mit `Strg+Pos1` am Seitenanfang und erschließen Sie
   die Seite; verlassen Sie sich nicht auf eine feste Tab-Reihenfolge.
-- Die Formularfelder sind benannt: **Terminname**, **Ort**, **Beschreibung**,
-  **Dauer (Minuten)**, **Buchungskalender**, **Kalender die auf Konflikte
-  überprüft werden sollen** und **Sichtbarkeit**. `Tab` (ggf. mehrfach), bis Sie
-  das gewünschte Feld hören.
-- Die Wochentagszeilen sind mit dem Tagnamen und den Feldern **Pick a start time
-  for …** und **Pick a end time for …** benannt. Buttons **Hinzufügen** und
-  **Zeitfenster löschen** folgen jeder Zeile.
+- Die Formularfelder sind benannt: **Terminname**, **Ort**, **Beschreibung**, **Dauer (Minuten)**,
+  **Buchungskalender**, **Kalender die auf Konflikte überprüft werden sollen** und
+  **Sichtbarkeit**. `Tab` (ggf. mehrfach), bis Sie das gewünschte Feld hören.
+- Die Wochentagszeilen sind mit dem Tagnamen und den Feldern **Pick a start time for …** und
+  **Pick a end time for …** benannt. Buttons **Hinzufügen** und **Zeitfenster löschen**
+  folgen jeder Zeile.
 - Sie sollten die Dialogüberschriften **Terminplan erstellen**,
   **Buchungsverfügbarkeit** und **Planungsbeschränkungen** sowie den Button
   **Speichern** hören.

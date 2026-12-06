@@ -27,8 +27,7 @@ import PageSEO from '@site/src/components/PageSEO';
   E-Mail-Adressen
 - **Telefonnummer**, **Ort**, **Geburtsdatum**
 - **Sprache**, **Gebietsschema**, **Erster Tag der Woche**, **Zeitzone**
-- **Webseite**, **X (früher Twitter)**, **Bluesky**, **Fediverse (wie z. B.
-  Mastodon)**
+- **Webseite**, **X (früher Twitter)**, **Bluesky**, **Fediverse (wie z. B. Mastodon)**
 
 Profilfelder haben Sichtbarkeitsstufen; der Button **Ändern des Geltungsbereich von …** neben einem Feld zeigt, ob der Wert lokal, federated oder öffentlich ist. Über diesen Button ändern Sie, wer ihn sehen kann.
 
@@ -70,10 +69,9 @@ Das **Einstellungen-Menü** oben rechts neben Ihrem Namen bietet:
 
 ## Kontingent und Speicher
 
-Die Dateien-Sidebar zeigt das Kontingent, zum Beispiel **78 GB von 1 TB
-verwendet** mit einem Fortschrittsbalken. Das genaue Kontingent hängt vom Account
-ab. Löschen verschiebt Dateien in **Gelöschte Dateien**; endgültiges Entfernen
-gibt Platz frei.
+Die Dateien-Sidebar zeigt das Kontingent, zum Beispiel **78 GB von 1 TB verwendet** mit
+einem Fortschrittsbalken. Das genaue Kontingent hängt vom Account ab. Löschen verschiebt
+Dateien in **Gelöschte Dateien**; endgültiges Entfernen gibt Platz frei.
 
 ## WebDAV und Sync
 
@@ -83,9 +81,8 @@ Das Dialogfenster **Dateien-Einstellungen** zeigt eine **WebDAV-URL**:
 https://next.hessenbox.de/remote.php/dav/files/<account>/
 ```
 
-Nutzen Sie sie mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client. Das
-Dialogfenster hat **In die Zwischenablage kopieren** und **So greifen Sie mit
-WebDAV auf Dateien zu**.
+Nutzen Sie sie mit einem WebDAV-Client oder dem Nextcloud-Desktop-Client. Das Dialogfenster
+hat **In die Zwischenablage kopieren** und **So greifen Sie mit WebDAV auf Dateien zu**.
 
 ![WebDAV-Bereich: Kopierbutton und Hilfe-Link](../assets/hessenbox-webdav-de.jpg)
 
@@ -105,7 +102,7 @@ Die Dateien-Kürzel stehen in [Dateien und Ordner](./files#tastaturkürzel-in-da
 
 ## Barrierefreiheit
 
-- Beginnen Sie mit `Strg+Pos1` (`Ctrl+Home`) am Seitenanfang.
+- Beginnen Sie mit `Strg+Pos1` am Seitenanfang.
 - Verlassen Sie sich nicht auf eine feste Tab-Reihenfolge; orientieren Sie sich
   an den Namen, die Sie hören.
 - **Für Screenreader** finden Sie Informationen zum Lese- und Fokusmodus im [zentralen Hinweis zur Barrierefreiheit](../#barrierefreiheit). `h` springt zwischen Überschriften.

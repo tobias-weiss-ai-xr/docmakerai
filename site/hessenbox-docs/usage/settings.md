@@ -26,8 +26,7 @@ import PageSEO from '@site/src/components/PageSEO';
 - **Full name**, **Pronouns**, **Email**, additional email addresses
 - **Phone number**, **Location**, **Date of birth**
 - **Language**, **Locale**, **First day of week**, **Timezone**
-- **Website**, **X (formerly Twitter)**, **Bluesky**, **Fediverse (e.g.
-  Mastodon)**
+- **Website**, **X (formerly Twitter)**, **Bluesky**, **Fediverse (e.g. Mastodon)**
 
 Profile fields have visibility scopes; the scope button next to a field shows
 whether the value is local, federated or public. Use the scope button to change

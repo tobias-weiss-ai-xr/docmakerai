@@ -16,14 +16,14 @@ import PageSEO from '@site/src/components/PageSEO';
 
 # Calendar
 
-The **Calendar** app opens in a month grid. The left sidebar has a date picker,
+The **Calendar** app opens in a month grid. The sidebar has a date picker,
 **Previous month**, **Next month**, **Create new event**, **Today**, a search
 field **Filter events …** and the calendar list.
 
-Calendars appear under **My calendars** (for example **Geburtstage von
-Kontakten**, **Personal** and calendars shared from Deck), under **Meeting
-proposals**, and under **Appointment schedules**. Each calendar has **Edit
-calendar** or **Edit and share calendar**, and a **Create new** button.
+Calendars appear under **My calendars** (for example **Geburtstage von Kontakten**,
+**Personal** and calendars shared from Deck), under **Meeting proposals**, and under
+**Appointment schedules**. Each calendar has **Edit calendar** or **Edit and share calendar**,
+and a **Create new** button.
 
 ## Create an event
 

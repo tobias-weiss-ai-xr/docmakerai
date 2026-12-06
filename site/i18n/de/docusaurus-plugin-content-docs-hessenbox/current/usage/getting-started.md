@@ -64,7 +64,7 @@ zur Login-Seite zurück.
 
 ## Barrierefreiheit
 
-- Beginnen Sie am Seitenanfang mit `Strg+Pos1` (`Ctrl+Home`).
+- Beginnen Sie am Seitenanfang mit `Strg+Pos1`.
 - Das App-Menü ist eine Navigationsliste; die App-Namen sind Links.
 - `Tab` bewegt Sie durch Links und Bedienelemente. Die genaue Reihenfolge hängt
   von Browser und Screenreader ab; orientieren Sie sich an den Namen, die Sie

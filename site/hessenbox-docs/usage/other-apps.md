@@ -22,19 +22,17 @@ The **Photos** app shows **All media** and has filters for **Photos**, **Videos*
 **Albums**, **Collaborative albums**, **Folders**, **Favorites**, **On this day**,
 **Shared with you** and **Places**.
 
-**Create new album from filters** builds an album from a filter set. **Photos
-settings** opens the app settings. If there is no media, the page says **No
-photos or videos in here**.
+**Create new album from filters** builds an album from a filter set. **Photos settings**
+opens the app settings. If there is no media, the page says **No photos or videos in here**.
 
 ![Photos: all media with filters for photos, videos, albums, folders and places](../assets/hessenbox-photos-en.jpg)
 
 ## Deck
 
-**Deck** organises work as boards and cards. The sidebar has **Upcoming cards**,
-**All boards**, **Add board**, **Import board** and **Deck settings**. The main
-view groups cards by due date: **Overdue**, **Today**, **Tomorrow**, **Next 7
-days**, **Later** and **No due**. **Add card** creates a card; cards can be
-dragged between lists.
+**Deck** organises work as boards and cards. The sidebar has **Upcoming cards**, **All boards**,
+**Add board**, **Import board** and **Deck settings**. The main view groups cards by due
+date: **Overdue**, **Today**, **Tomorrow**, **Next 7 days**, **Later** and **No due**. **Add card**
+creates a card; cards can be dragged between lists.
 
 ![Deck: upcoming cards grouped by due date](../assets/hessenbox-deck-en.jpg)
 
@@ -51,10 +49,10 @@ can be renamed and hidden or shown with **Hide subtasks**.
 
 ## Activity
 
-**Activity** shows changes in the service. The sidebar filters by **All
-activities**, **By you**, **By others**, **Teams**, **Favorites**, **File
-changes**, **Security**, **File shares**, **Calendar**, **Tasks**, **Comments**,
-**Contacts** and **Deck**. **Activity settings** opens the app settings.
+**Activity** shows changes in the service. The sidebar filters by **All activities**, **By you**,
+**By others**, **Teams**, **Favorites**, **File changes**, **Security**, **File shares**,
+**Calendar**, **Tasks**, **Comments**, **Contacts** and **Deck**. **Activity settings**
+opens the app settings.
 
 Entries are grouped by day and show who changed what, for example a file change
 or a group membership change.
