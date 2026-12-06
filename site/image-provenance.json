@@ -914,6 +914,10 @@
     "i18n/de/docusaurus-plugin-content-docs-suite/current/assets/openwebui-knowledge-create-de.jpg": {
       "kind": "suite-live",
       "origin": "live-pipeline (ai.openedusuite.org, create-knowledge-base dialog, test account only)"
+    },
+    "hessenbox-docs/assets/hessenbox-files-new-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de New menu, re-shot 2026-12-06 after the first capture came out black)"
     }
   }
 }
