@@ -152,6 +152,34 @@ was hochgeladen werden darf.
   einem Git-Repository, einem S3-Bucket oder einem Confluence-Space
   synchron halten.
 
+### Die institutionelle Wissensbasis abfragen (KB-Recherche)
+
+Der Chat bietet außerdem die institutionelle Wissens-Pipeline: Wählen Sie
+im Modellwähler das Modell **KB-Recherche** (Anbieter **Wissensbasis (KB)**).
+Es antwortet ausschließlich aus den kuratierten institutionellen
+Wissensbasen, nicht aus Ihren eigenen Uploads.
+
+- Das Modell erscheint im **Modellwähler** unter dem Anbieter
+  **Wissensbasis (KB)**.
+- Eine **Basis-Wissensbasis** mit Fakten zur Philipps-Universität Marburg
+  steht allen angemeldeten Nutzenden zur Verfügung.
+- **Fachspezifische Wissensbasen** (z. B. FB12 Mathematik und Informatik,
+  FB20 Medizin, Fleet-Runbooks) werden nur für Mitglieder der jeweiligen
+  Gruppe beantwortet; Gruppen außerhalb des Zuständigkeitsbereichs werden
+  abgelehnt. Die Sichtbarkeit wird serverseitig über die
+  Gruppenzugehörigkeit gesteuert.
+- Antworten zitieren die Fakten in einem Block, der mit
+  `Gefunden in der Wissensbasis:` beginnt, mit nummerierten Fakten, die
+  jeweils eine Gruppenkennzeichnung wie `_(Gruppe: kb_marburg_baseline)_`
+  tragen. Es werden nur Fakten aus Gruppen zitiert, denen Sie angehören.
+- Ist die Wissensbasis nicht erreichbar (z. B. bei Zeitüberschreitung oder
+  Authentifizierungsfehler), liefert das Modell `[KB nicht erreichbar]`.
+
+Diese Pipeline ist getrennt von der weiter oben beschriebenen
+Self-Service-Funktion **Arbeitsbereich → Wissen**: Sie antwortet aus den
+kuratierten institutionellen Wissensbasen, während **Arbeitsbereich →
+Wissen** selbst hochgeladene Dokumente bedient.
+
 ## Schutzfilter
 
 Ein Schutzfilter liest jede Nachricht, bevor das Modell sie erhält.
