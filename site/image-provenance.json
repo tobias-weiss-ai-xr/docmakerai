@@ -774,6 +774,146 @@
       "kind": "suite-live",
       "origin": "live-pipeline (id.openedusuite.org, openedusuite realm)",
       "note": "Forgejo tile in the openEduSuite portal"
+    },
+    "hessenbox-docs/assets/hessenbox-activity-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-app-menu-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-appointment-actions-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-calendar-details-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-calendar-event-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-contacts-team-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-deck-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-file-actions-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-photos-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-settings-appearance-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-settings-profile-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-sharing-link-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-tasks-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "hessenbox-docs/assets/hessenbox-webdav-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-activity-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-app-menu-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-appointment-actions-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-appointment-book-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-appointment-book-form-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-appointment-create-dialog-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-calendar-details-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-calendar-event-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-contacts-team-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-deck-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-file-actions-de-main.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-files-new-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-photos-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-settings-appearance-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-settings-profile-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-sharing-internal-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-sharing-link-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-tasks-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-hessenbox/current/assets/hessenbox-webdav-de.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de, redacted: personal names/avatars/values blacked out or cropped)"
+    },
+    "suite-docs/assets/openwebui-knowledge-create-en.jpg": {
+      "kind": "suite-live",
+      "origin": "live-pipeline (ai.openedusuite.org, create-knowledge-base dialog, test account only)"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-suite/current/assets/openwebui-knowledge-create-de.jpg": {
+      "kind": "suite-live",
+      "origin": "live-pipeline (ai.openedusuite.org, create-knowledge-base dialog, test account only)"
     }
   }
 }

@@ -926,6 +926,14 @@ _BLANK_ALLOWED = {
 }
 
 
+_RASTER_EXTS = (".png", ".jpg", ".jpeg", ".webp", ".gif")
+
+
+def _raster_assets(doc_dir: Path):
+    """All raster screenshots in a docs dir's assets folder."""
+    return sorted(f for f in (doc_dir / "assets").glob("*") if f.suffix.lower() in _RASTER_EXTS)
+
+
 def _blank_metrics(png: Path):
     from PIL import Image, ImageFilter, ImageStat
 
@@ -946,7 +954,7 @@ def test_screenshots_are_not_blank_or_error_pages(doc_dir):
     ship. Calibrated: real UI screenshots have luma <= 232, >= 97 quantized
     colors and >= 1.5% edge pixels; error pages sit at luma ~248 / ~33 colors."""
     bad = []
-    for png in sorted((doc_dir / "assets").glob("*.png")):
+    for png in _raster_assets(doc_dir):
         if (str(doc_dir.relative_to(SITE)), png.name) in _BLANK_ALLOWED:
             continue
         edge_ratio, n_colors, luma = _blank_metrics(png)
@@ -972,7 +980,12 @@ def test_provenance_manifest_is_current():
     """Every asset file has a provenance entry and every entry points at a
     real file — a new image without provenance cannot slip into a doc, and
     deleted files must not leave stale entries behind."""
-    on_disk = {str(p.relative_to(SITE)) for d in DOC_DIRS for p in (d / "assets").glob("*.png")}
+    on_disk = {
+        str(p.relative_to(SITE))
+        for d in DOC_DIRS
+        for p in (d / "assets").glob("*")
+        if p.suffix.lower() in _RASTER_EXTS
+    }
     listed = set(_PROVENANCE)
     missing = sorted(on_disk - listed)
     stale = sorted(listed - on_disk)

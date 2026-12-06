@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Check for broken internal links in the hessenbox docs (EN and DE).
+Check for broken internal links in the hessenbox and suite docs (EN and DE).
 Handles relative paths and anchor links (e.g., ../intro.md#accessibility).
 """
 
@@ -14,6 +14,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EN_DIR = ROOT / "site" / "hessenbox-docs"
 DE_DIR = ROOT / "site" / "i18n" / "de" / "docusaurus-plugin-content-docs-hessenbox" / "current"
+SUITE_EN_DIR = ROOT / "site" / "suite-docs"
+SUITE_DE_DIR = ROOT / "site" / "i18n" / "de" / "docusaurus-plugin-content-docs-suite" / "current"
+SCAN_DIRS = [EN_DIR, DE_DIR, SUITE_EN_DIR, SUITE_DE_DIR]
 
 # Regex patterns
 MdLinkPattern = re.compile(r"\[(.*)\]\((.*)(#.*)?\)")  # [text](path#anchor)
@@ -109,11 +112,12 @@ def main() -> int:
     errors: list[str] = []
     worsenings: list[str] = []
 
-    print("Scanning EN docs for broken links...")
-    check_directory(EN_DIR, errors, worsenings)
-
-    print("Scanning DE docs for broken links...")
-    check_directory(DE_DIR, errors, worsenings)
+    for d in SCAN_DIRS:
+        if not d.is_dir():
+            print(f"!! skipping missing dir {d}", file=sys.stderr)
+            continue
+        print(f"Scanning {d.relative_to(ROOT)} for broken links...")
+        check_directory(d, errors, worsenings)
 
     if errors:
         print("\nFailed link validation:", file=sys.stderr)
@@ -125,7 +129,7 @@ def main() -> int:
 
     print(
         f"✔ All links ({len(errors)} errors, {len(worsenings)} warnings) "
-        f"valid in {EN_DIR.name} and {DE_DIR.name}"
+        f"valid in {len(SCAN_DIRS)} doc directories"
     )
     return 0
 
