@@ -138,6 +138,33 @@ be uploaded.
 - The `oikb` tool can keep a knowledge base in sync with a local directory,
   Git repository, S3 bucket or Confluence space.
 
+### Ask the institutional knowledge base (KB-Recherche)
+
+The chat also offers the institutional knowledge pipe: choose the model
+**KB-Recherche** (provider **Wissensbasis (KB)**) in the model picker. It
+answers only from the curated institutional knowledge bases, not from your
+own uploads.
+
+- The model appears in the **model picker** under the provider
+  **Wissensbasis (KB)**.
+- A **baseline** knowledge base with facts about Philipps-Universität
+  Marburg is available to all logged-in users.
+- **Subject knowledge bases** (e.g. FB12 Mathematik und Informatik,
+  FB20 Medizin, fleet runbooks) are only answered for members of the
+  corresponding group; out-of-scope groups are denied. Visibility is
+  enforced server-side by group membership.
+- Answers cite the facts in a block starting
+  `Gefunden in der Wissensbasis:` with numbered facts, each carrying a
+  group label such as `_(Gruppe: kb_marburg_baseline)_`. Only facts from
+  groups you belong to are cited.
+- If the knowledge base cannot be reached (e.g. on timeout or an
+  authentication failure), the model returns `[KB nicht erreichbar]`.
+
+This pipe is separate from the self-serve **Workspace → Knowledge**
+feature described above: it answers from the curated institutional
+knowledge bases, while **Workspace → Knowledge** serves documents you
+upload yourself.
+
 ## Protection Filter
 
 A protection filter reads every message before the model does.
