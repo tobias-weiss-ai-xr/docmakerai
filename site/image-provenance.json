@@ -918,6 +918,10 @@
     "hessenbox-docs/assets/hessenbox-files-new-en.jpg": {
       "kind": "hessenbox-live",
       "origin": "live-pipeline (next.hessenbox.de New menu, re-shot 2026-12-06 after the first capture came out black)"
+    },
+    "hessenbox-docs/assets/hessenbox-sharing-internal-en.jpg": {
+      "kind": "hessenbox-live",
+      "origin": "live-pipeline (next.hessenbox.de sharing panel, re-shot 2026-12-06; recipient name and avatar blacked out)"
     }
   }
 }

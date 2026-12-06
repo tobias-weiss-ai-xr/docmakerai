@@ -27,6 +27,8 @@ Under **Sharing** → **Internal shares**:
 - **Others with access** lists everyone who already has access.
 - **Copy internal link** copies a link for people who are already signed in.
 
+![Internal shares: search for internal recipients, access list, and copy internal link](../assets/hessenbox-sharing-internal-en.jpg)
+
 Choose a recipient and confirm the share. The recipient sees the item in
 **Shared with you**.
 
