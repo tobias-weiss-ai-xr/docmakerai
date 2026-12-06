@@ -19,7 +19,7 @@ import PageSEO from '@site/src/components/PageSEO';
 
 The suite's coding-agent features are not a separate public portal tile. They
 are an extension inside **Open WebUI** for authorized users, built on top of
-the [Forgejo](/suite/ai/forgejo) repositories.
+the [Forgejo](/suite/ai/forgejo) repositories. You can access these through the [Portal](/suite/usage/portal).
 
 ![Open WebUI AI chat: a question is asked and an answer streams in](../assets/ai-chat.png)
 
@@ -69,3 +69,4 @@ need repositories, use [Code & Repositories (Forgejo)](/suite/ai/forgejo).
 - Results appear as chat messages or reports; screen readers read them as
   normal conversation text.
 - `Ctrl+Home` (German keyboards: `Strg+Pos1`) returns to the top of the page.
+- **High contrast and dark mode:** contrast and dark themes come from the operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*, or a browser extension such as Dark Reader. If the app offers its own dark theme, switch it in its settings; the navigation described above still applies.

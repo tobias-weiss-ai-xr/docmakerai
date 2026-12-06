@@ -22,7 +22,7 @@ speichert Repositories, Branches und Commits und ist der Einstiegspunkt für
 die Entwicklungsfunktionen in [Agentische Entwicklung](/suite/ai/agentic-development).
 
 Das Portal zeigt eine Kachel **Forgejo (Git Forge)**. Melden Sie sich mit
-Ihrem openEduSuite-Konto an; die Forge nutzt denselben Login wie die anderen
+Ihrem openEduSuite-Konto über das [Portal](/suite/usage/portal) an; die Forge nutzt denselben Login wie die anderen
 Anwendungen.
 
 ![Die Forgejo-Kachel im openEduSuite-Portal — Repositories, Code-Review und CI](../assets/portal-forgejo-tile.png)
@@ -60,3 +60,4 @@ Cloud-FS (OpenCloud/Nextcloud), während Forgejo Git-Objekte speichert. Siehe
 - Repository-Seiten nutzen Standardlinks und Buttons; Screenreader lesen
   Dateinamen, Commit-Nachrichten und Aktionen vor.
 - `Strg+Pos1` führt zurück zum Seitenanfang.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“ oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene Bedienung gilt weiterhin.

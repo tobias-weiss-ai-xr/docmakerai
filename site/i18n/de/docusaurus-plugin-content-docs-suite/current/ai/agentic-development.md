@@ -20,6 +20,7 @@ import PageSEO from '@site/src/components/PageSEO';
 Die Coding-Agent-Funktionen der Suite sind keine eigene öffentliche
 Portal-Kachel. Sie sind eine Erweiterung innerhalb von **Open WebUI** für
 berechtigte Nutzende, aufbauend auf den [Forgejo](/suite/ai/forgejo)-Repositories.
+Den Zugang finden Sie über das [Portal](/suite/usage/portal).
 
 ![KI-Chat in Open WebUI: eine Frage wird gestellt und eine Antwort erscheint](../assets/ai-chat.png)
 
@@ -70,3 +71,4 @@ für Repositories nutzen Sie [Code & Repositories (Forgejo)](/suite/ai/forgejo).
 - Ergebnisse erscheinen als Chat-Nachrichten oder Reports; Screenreader lesen
   sie als normalen Gesprächstext.
 - `Strg+Pos1` führt zurück zum Seitenanfang.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“ oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene Bedienung gilt weiterhin.
