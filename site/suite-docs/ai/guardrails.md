@@ -38,7 +38,7 @@ The text in parentheses names the category, for example *Unsafe PII* or
 *Controversial Jailbreak*. If a harmless question is blocked, the filter may
 have been unavailable or mistaken: wait a few minutes and ask again, or
 rephrase. Tell the [helpdesk](/suite/usage/helpdesk-create-ticket) if it keeps
-happening.
+happening. Access to the chat is available via the [Portal](/suite/usage/portal).
 
 ## Fail-Closed Behavior
 
@@ -72,3 +72,4 @@ or personal data you would not share openly.
 - The filter's notice is ordinary text in the conversation; there is nothing
   extra to operate.
 - `Ctrl+Home` (German keyboards: `Strg+Pos1`) returns to the top of a page.
+- **High contrast and dark mode:** contrast and dark themes come from the operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*, or a browser extension such as Dark Reader. If the app offers its own dark theme, switch it in its settings; the navigation described above still applies.

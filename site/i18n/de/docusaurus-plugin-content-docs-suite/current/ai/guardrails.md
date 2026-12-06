@@ -39,6 +39,7 @@ oder *Controversial Jailbreak*. Wird eine harmlose Frage blockiert, war der
 Filter möglicherweise nicht erreichbar oder hat sich geirrt: Warten Sie einige
 Minuten und fragen Sie erneut, oder formulieren Sie um. Melden Sie es dem
 [Helpdesk](/suite/usage/helpdesk-create-ticket), wenn es häufiger passiert.
+Den Zugang zum Chat finden Sie über das [Portal](/suite/usage/portal).
 
 ## Fail-Closed-Verhalten
 
@@ -72,3 +73,4 @@ vertraulichen oder persönlichen Daten ein, die Sie nicht offen teilen würden.
 - Der Hinweis des Filters ist gewöhnlicher Text im Gespräch; es gibt nichts
   zusätzlich zu bedienen.
 - `Strg+Pos1` führt zurück zum Seitenanfang.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“ oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene Bedienung gilt weiterhin.

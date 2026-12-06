@@ -25,7 +25,7 @@ das Modell hinter einem Alias zu wechseln, ohne die App zu ändern.
 ## Modell-Aliase
 
 Die sichtbaren Modellnamen sind Aliase. Im [KI-Chat](/suite/usage/ai-chat) wählen
-Sie das Modell über dem Eingabefeld.
+Sie das Modell über dem Eingabefeld. Den Zugang zum KI-Chat finden Sie über das [Portal](/suite/usage/portal).
 
 | Alias | Zweck |
 |---|---|
@@ -73,4 +73,5 @@ Daten und Modellanfragen bleiben unter der Kontrolle des Betreibers.
 - **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom
   Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“
   oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes
-  dunkles Theme, schalten Sie es in den Einstellungen.
+  dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene
+  Bedienung gilt weiterhin.

@@ -51,7 +51,8 @@ must not relay.*
 ## E5 — Portal & discoverability
 
 **US-5.1** *Every new service appears as a tile with correct labels in all four
-UI languages — runtime catalogue and bundle land in the same commit.*
+UI languages — runtime catalogue and bundle land in the same commit.* You can
+launch the services through the [Portal](/suite/usage/portal).
 
 ## E6 — GitOps & delivery
 
@@ -86,3 +87,9 @@ Seed the live knowledge bases and default-groups (E1/E3), patch the mail
 adapter's dot-stuffing, normalise test gates onto `uv`, move both service
 passwords into the secret store, and lift the repository mirror into cluster
 cron. Each step is tracked as a task in the deployment repository.
+
+## Accessibility
+
+- The site is operated via keyboard: `Tab` and `Enter` are used for navigation.
+- If you lose your orientation, press `Ctrl+Home` to return to the top of the page.
+- **High contrast and dark mode:** contrast and dark themes come from the operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*, or a browser extension such as Dark Reader. If the app offers its own dark theme, switch it in its settings; the navigation described above still applies.

@@ -22,7 +22,7 @@ repositories, branches and commits, and it is the entry point for the
 development features described in [Agentic Development](/suite/ai/agentic-development).
 
 The portal shows a **Forgejo (Git Forge)** tile. Sign in with your
-openEduSuite account; the forge uses the same login as the other apps.
+openEduSuite account via the [Portal](/suite/usage/portal); the forge uses the same login as the other apps.
 
 ![The Forgejo tile in the openEduSuite portal — repositories, code review, and CI](../assets/portal-forgejo-tile.png)
 
@@ -56,3 +56,4 @@ Cloud-FS (OpenCloud/Nextcloud), while Forgejo stores Git objects. See
 - Repository pages use standard links and buttons; screen readers announce
   file names, commit messages, and actions.
 - `Ctrl+Home` (German keyboards: `Strg+Pos1`) returns to the top of a page.
+- **High contrast and dark mode:** contrast and dark themes come from the operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*, or a browser extension such as Dark Reader. If the app offers its own dark theme, switch it in its settings; the navigation described above still applies.

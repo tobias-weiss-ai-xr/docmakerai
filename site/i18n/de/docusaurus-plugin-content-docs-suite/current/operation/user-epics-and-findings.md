@@ -51,7 +51,7 @@ fremde Absender ablehnt.*
 
 **US-5.1** *Jeder neue Dienst erscheint als Kachel mit korrekter Beschriftung
 in allen vier Oberflächensprachen — Laufzeitkatalog und Sprachbundle landen in
-einem Commit.*
+einem Commit.* Den Zugang zu den Diensten finden Sie über das [Portal](/suite/usage/portal).
 
 ## E6 — GitOps & Auslieferung
 
@@ -86,3 +86,9 @@ Live-Seeding der Wissensbasen und Standardgruppen (E1/E3), Dot-Stuffing-Patch
 des Mail-Adapters, Normierung der Test-Gates auf `uv`, beide Dienstpasswörter in
 den Secret-Store, und der Quellcode-Spiegel als Cluster-Job. Jeder Schritt ist
 als Aufgabe im Auslieferungsrepository geführt.
+
+## Barrierefreiheit
+
+- Die Seite wird per Tastatur bedient: `Tab` und `Enter` dienen der Navigation.
+- Verlieren Sie die Orientierung, drücken Sie `Strg+Pos1`, um zum Seitenanfang zurückzukehren.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“ oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene Bedienung gilt weiterhin.
