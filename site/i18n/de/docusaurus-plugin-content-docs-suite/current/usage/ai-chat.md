@@ -177,8 +177,8 @@ Wissensbasen, nicht aus Ihren eigenen Uploads.
 
 Diese Pipeline ist getrennt von der weiter oben beschriebenen
 Self-Service-Funktion **Arbeitsbereich → Wissen**: Sie antwortet aus den
-kuratierten institutionellen Wissensbasen, während **Arbeitsbereich →
-Wissen** selbst hochgeladene Dokumente bedient.
+kuratierten institutionellen Wissensbasen, während die Funktion
+**Arbeitsbereich → Wissen** selbst hochgeladene Dokumente bedient.
 
 ## Schutzfilter
 
