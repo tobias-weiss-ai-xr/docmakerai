@@ -18,8 +18,6 @@ permissions:
 # -r requirements.txt -> pytest) on those hosts. Every self-hosted job therefore
 # guards on the PR head repo: fork PRs are skipped, same-repo PRs (incl.
 # dependabot, whose head repo is this one) and pushes still run.
-env:
-  IS_FORK_PR: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
 
 jobs:
   cleanup-artifacts:
@@ -49,7 +47,7 @@ jobs:
   python-quality:
     name: python-tests
     runs-on: [self-hosted, ci]
-    if: env.IS_FORK_PR != 'true'
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     defaults:
       run:
         working-directory: .
@@ -111,7 +109,7 @@ jobs:
   accessibility-check:
     name: Accessibility Validation
     runs-on: [self-hosted, ci]
-    if: env.IS_FORK_PR != 'true'
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     steps:
       - uses: actions/checkout@v7
 
@@ -132,7 +130,7 @@ jobs:
     name: Coverage Trend Guard
     needs: [python-quality]
     runs-on: [self-hosted, ci]
-    if: github.event_name == 'pull_request' && env.IS_FORK_PR != 'true'
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
     steps:
       - uses: actions/checkout@v7
 
@@ -185,7 +183,7 @@ jobs:
   build-site:
     name: Build Docusaurus Site
     runs-on: [self-hosted, ci]
-    if: env.IS_FORK_PR != 'true'
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     defaults:
       run:
         working-directory: site
@@ -246,7 +244,7 @@ jobs:
     name: Bundle Size Budget
     needs: [build-site]
     runs-on: [self-hosted, ci]
-    if: github.event_name == 'pull_request' && env.IS_FORK_PR != 'true'
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
     permissions:
       contents: read
       issues: write
