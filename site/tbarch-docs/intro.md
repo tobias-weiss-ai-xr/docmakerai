@@ -11,13 +11,17 @@ description: "Age-encrypted, content-addressed email archiving for Thunderbird �
 thunderbird-archive is a Thunderbird WebExtension plus a FastMCP server that
 archives your email as **age-encrypted, content-addressed blobs**. It fetches
 raw RFC822 messages from Thunderbird over a local HTTP polling bridge and
-writes each one to `<archive_dir>/<sha256-of-plaintext>.age`, decryptable only
-with your [age](https://age-encryption.org/) secret key.
+writes each one to `<archive_dir>/<first-2-chars-of-sha256>/<sha256>.age`
+(blobs are sharded into 256 subfolders to keep any single directory small for
+the sync client), decryptable only with your [age](https://age-encryption.org/)
+secret key.
 
 The point of the design: the archive can live in a **cloud-synced folder**
 (Nextcloud, Syncthing, …) without ever putting mail plaintext where a third
 party can read it. The sync folder holds only opaque `.age` files plus a small
-`state.jsonl` index (hashes and ids — never subject, sender, or body).
+`state.jsonl` index. That index records, per message, only an internal id, the
+account/folder it came from, the Thunderbird message id, the blob hash and
+path — **never the subject, sender, or body**.
 
 This section is the documentation landing page inside docmakerai. The
 authoritative, version-controlled documentation lives in the
@@ -42,8 +46,9 @@ and is kept there as the source of truth.
 Thunderbird ──(raw RFC822, local HTTP bridge)──▶ MCP server
                                                   │
                                                   ├─ sha256(plaintext) → blob name
-                                                  ├─ age-encrypt(plaintext) → <sha256>.age
-                                                  └─ append to state.jsonl (hash + id only)
+                                                  ├─ age-encrypt(plaintext) → <xx>/<sha256>.age
+                                                  └─ append to state.jsonl (id, account,
+                                                     folder, TB msg-id, hash, path)
                                                         │
                                                         ▼
                                               <archive_dir>/  (cloud-synced folder)

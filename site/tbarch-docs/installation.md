@@ -54,8 +54,10 @@ Edit the config:
 - `archive_dir` — **inside a cloud-synced folder**, e.g.
   `archive_dir = "~/Nextcloud/email-archive"`.
 - `age_recipient` — the `age1...` public key from step 1.
-- `key_file` — path to the age secret key. Optional, but enables
-  `verify_archive` and cryptographically-checked dedup.
+- `key_file` — path to the age secret key. Optional, but needed for search,
+  read, restore and verify (they decrypt blobs); without it only archiving
+  works, and dedup trusts blob filenames instead of cryptographically
+  confirming them.
 
 ## 3. Install dependencies and build the extension
 

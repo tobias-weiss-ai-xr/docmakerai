@@ -58,8 +58,11 @@ Konfiguration bearbeiten:
 - `archive_dir` — **innerhalb eines Cloud-Sync-Ordners**, z. B.
   `archive_dir = "~/Nextcloud/email-archive"`.
 - `age_recipient` — der `age1...`-Öffentliche Schlüssel aus Schritt 1.
-- `key_file` — Pfad zum age-Geheimnis. Optional; ermöglicht `verify_archive`
-  und kryptografisch geprüfte Deduplizierung.
+- `key_file` — Pfad zum age-Geheimnis. Optional, aber für Suche, Lesen,
+  Wiederherstellen und Verifizierung erforderlich (sie entschlüsseln Blobs);
+  ohne ihn funktioniert nur das Archivieren, und die Deduplizierung verlässt
+  sich auf Blob-Dateinamen statt die Klartext-Hashes kryptografisch zu
+  bestätigen.
 
 ## 3. Abhängigkeiten installieren und die Erweiterung bauen
 

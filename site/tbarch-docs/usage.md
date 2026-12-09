@@ -29,7 +29,10 @@ the labels below are the German strings you will see). Click the extension's
 - **Auto-Sweep** archives the inboxes of all accounts every 30 minutes.
 - **Nach dem Archivieren löschen** deletes mail from Thunderbird *after the
   server confirms the blob exists* — a `{skipped: true}` dedup hit counts as
-  confirmed. Disable for copy-only behaviour.
+  confirmed. **Unread protection:** a freshly archived message that is still
+  *unread* is kept in the mailbox (it is cleaned up by a later run once you
+  have read it); only already-read messages, dedup hits, or an explicit
+  force-delete are removed. Disable entirely for copy-only behaviour.
 
 Context menu on selected messages: **„Verschlüsselt archivieren"**.
 
@@ -61,10 +64,16 @@ synced dir. Bodies are decrypted per request and never cached to disk.
 | `list_accounts` / `list_folders` / `list_messages` / `fetch_message` | Read mail through Thunderbird (never marks anything as read) |
 | `archive_email` | Fetch one message and archive it as an age-encrypted blob |
 | `archive_sweep` | Sweep every folder (deletes only on explicit `deleteAfter: true`) |
-| `search_archive` | Search by subject/from/to/date |
-| `get_archived_message` | Decrypt one blob, return headers + text body |
-| `restore_email` | Verify a blob's hash and re-import it into a folder |
-| `verify_archive` | Verify every blob decrypts and matches its hash |
+| `search_archive` | Search by subject/from/to/date — **requires `key_file`** (decrypted header index) |
+| `get_archived_message` | Decrypt one blob, return headers + text body — **requires `key_file`** |
+| `restore_email` | Verify a blob's hash and re-import it into a folder — **requires `key_file`** |
+| `verify_archive` | Verify every blob decrypts and matches its hash — **requires `key_file`** |
+
+The four decrypting tools (`search_archive`, `get_archived_message`,
+`restore_email`, `verify_archive`) need the `key_file` setting; without it they
+return `no key_file configured`. `archive_email` / `archive_sweep` work without
+it (encrypt-only), but then dedup trusts blob filenames instead of
+cryptographically confirming them.
 
 ## Restore
 
@@ -82,4 +91,5 @@ Restores decrypt the blob, verify its content hash, and re-import it via
   a no-op (`{skipped: true}`).
 - **Fetch is untouched:** archiving never marks mail as read.
 - **Privacy:** `state.jsonl` and the sync folder contain no subject, sender,
-  or body — only opaque blobs and a hash/ID index.
+  or body — only opaque blobs plus a small index of internal ids, account,
+  folder, Thunderbird message id, blob hash and path.

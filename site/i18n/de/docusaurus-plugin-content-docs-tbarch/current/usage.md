@@ -30,7 +30,11 @@ Klicken Sie die **Toolbar-Schaltfläche** der Erweiterung, um das Popup zu
 - **Auto-Sweep** archiviert die Posteingänge aller Konten alle 30 Minuten.
 - **Nach dem Archivieren löschen** löscht Mails aus Thunderbird *erst, wenn
   der Server das Blob bestätigt hat* — ein `{skipped: true}`-Dedup-Treffer
-  zählt als bestätigt. Deaktivieren für reines Kopieren.
+  zählt als bestätigt. **Ungelesen-Schutz:** eine frisch archivierte, noch
+  *ungelesene* Mail bleibt in der Mailbox (sie wird von einem späteren Lauf
+  bereinigt, sobald sie gelesen wurde); entfernt werden nur bereits gelesene
+  Nachrichten, Dedup-Treffer oder ein explizites erzwungenes Löschen.
+  Deaktivieren für reines Kopieren.
 
 Kontextmenü auf markierten Nachrichten: **„Verschlüsselt archivieren"**.
 
@@ -63,10 +67,17 @@ und nie auf der Festplatte zwischengespeichert.
 | `list_accounts` / `list_folders` / `list_messages` / `fetch_message` | Mails über Thunderbird lesen (markiert nichts als gelesen) |
 | `archive_email` | Eine Nachricht holen und als alter-verschlüsselten Blob archivieren |
 | `archive_sweep` | Jeden Ordner durchlaufen (löscht nur bei explizitem `deleteAfter: true`) |
-| `search_archive` | Suche nach Betreff/Absender/Empfänger/Datum |
-| `get_archived_message` | Einen Blob entschlüsseln, Header + Textkörper zurückgeben |
-| `restore_email` | Den Hash eines Blobs prüfen und ihn in einen Ordner zurückimportieren |
-| `verify_archive` | Prüfen, dass jeder Blob entschlüsselbar ist und zu seinem Hash passt |
+| `search_archive` | Suche nach Betreff/Absender/Empfänger/Datum — **benötigt `key_file`** (entschlüsselter Header-Index) |
+| `get_archived_message` | Einen Blob entschlüsseln, Header + Textkörper zurückgeben — **benötigt `key_file`** |
+| `restore_email` | Den Hash eines Blobs prüfen und ihn in einen Ordner zurückimportieren — **benötigt `key_file`** |
+| `verify_archive` | Prüfen, dass jeder Blob entschlüsselbar ist und zu seinem Hash passt — **benötigt `key_file`** |
+
+Die vier entschlüsselnden Werkzeuge (`search_archive`, `get_archived_message`,
+`restore_email`, `verify_archive`) benötigen die Einstellung `key_file`; ohne
+sie geben sie `no key_file configured` zurück. `archive_email` /
+`archive_sweep` funktionieren ohne sie (nur Verschlüsselung), aber dann
+verlässt sich die Deduplizierung auf Blob-Dateinamen statt die
+Klartext-Hashes kryptografisch zu bestätigen.
 
 ## Wiederherstellen
 
@@ -86,5 +97,6 @@ importieren ihn über `messages.import` zurück. Wiederherstellungen berühren
   Archivieren ist ein No-op (`{skipped: true}`).
 - **Fetch ist unberührt:** Archivieren markiert keine Mails als gelesen.
 - **Privatsphäre:** `state.jsonl` und der Sync-Ordner enthalten keinen
-  Betreff, keinen Absender und keinen Text — nur opake Blobs und einen
-  Hash/ID-Index.
+  Betreff, keinen Absender und keinen Text — nur opake Blobs plus einen
+  kleinen Index aus internen IDs, Konto, Ordner, Thunderbird-Nachrichten-ID,
+  Blob-Hash und Pfad.

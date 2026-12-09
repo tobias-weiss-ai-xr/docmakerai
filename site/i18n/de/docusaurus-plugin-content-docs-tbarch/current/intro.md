@@ -11,14 +11,16 @@ description: "Alter-verschlüsseltes, inhaltsadressiertes E-Mail-Archiv für Thu
 thunderbird-archive ist eine Thunderbird-WebExtension plus FastMCP-Server, die
 E-Mails als **alter-verschlüsselte, inhaltsadressierte Blobs** archiviert. Sie
 holt rohe RFC822-Nachrichten aus Thunderbird über eine lokale HTTP-Polling-
-Brücke und schreibt jede als `<archive_dir>/<sha256-des-Klartexts>.age` —
-entschlüsselbar nur mit dem eigenen age-Geheimnis.
+Brücke und schreibt jede als `<archive_dir>/<erste-2-Zeichen-des-sha256>/<sha256>.age`
+(Blobs sind in 256 Unterordner gesplittert, damit ein einzelnes Verzeichnis für
+den Sync-Client klein bleibt) — entschlüsselbar nur mit dem eigenen age-Geheimnis.
 
 Der Designpunkt: Das Archiv kann in einem **Cloud-Sync-Ordner** liegen
 (Nextcloud, Syncthing, …), ohne dass E-Mail-Klartext dort in lesbarer Form für
 Dritte entsteht. Der Sync-Ordner enthält nur opake `.age`-Dateien plus eine
-kleine `state.jsonl`-Indexdatei (Hashes und IDs — nie Betreff, Absender oder
-Text).
+kleine `state.jsonl`-Indexdatei. Diese indexiert pro Nachricht nur eine interne
+ID, Konto/Ordner der Herkunft, die Thunderbird-Nachrichten-ID, Blob-Hash und
+Pfad — **nie Betreff, Absender oder Text**.
 
 Dieser Abschnitt ist die Dokumentations-Landingpage innerhalb von docmakerai.
 Die maßgebliche, versionskontrollierte Dokumentation lebt im
@@ -43,8 +45,9 @@ Die maßgebliche, versionskontrollierte Dokumentation lebt im
 Thunderbird ──(rohes RFC822, lokale HTTP-Brücke)──▶ MCP-Server
                                                   │
                                                   ├─ sha256(Klartext) → Blob-Name
-                                                  ├─ age-verschlüsseln(Klartext) → <sha256>.age
-                                                  └─ an state.jsonl anhängen (nur Hash + ID)
+                                                  ├─ age-verschlüsseln(Klartext) → <xx>/<sha256>.age
+                                                  └─ an state.jsonl anhängen (ID, Konto,
+                                                     Ordner, TB-Msg-ID, Hash, Pfad)
                                                         │
                                                         ▼
                                               <archive_dir>/  (Cloud-Sync-Ordner)
