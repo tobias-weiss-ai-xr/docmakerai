@@ -40,6 +40,22 @@ The agent is grounded in the repository: the file list is passed with the
 question, so the answer is about the actual code rather than a generic guess.
 That is a determinism aid, not a replacement for reading the repository.
 
+## Isolated Runs: Jobs and the unkernel Guest
+
+A repository analysis can run in two kinds of isolated environments:
+
+- **A one-shot Job** (`pi_run`): a short-lived Kubernetes Job with its own
+  ephemeral filesystem. The default, hardened run.
+- **The unkernel guest** (`pi_unkernel`): the agent runs inside a small guest
+  that boots a real Linux kernel compiled to WebAssembly. The guest starts in
+  under a second, sees the repository only through a read-only window, and
+  makes no network requests except through the suite's model gateway. This is
+  the stricter of the two boundaries; it is available for authorized users and
+  may take several minutes to return an answer.
+
+Both runs end after one question: they are one-shot, leave nothing behind, and
+return their result as a report you review before acting on it.
+
 ## Safety and Boundaries
 
 - **Scoped to repositories:** the tools are for repository work, not a

@@ -42,6 +42,23 @@ Der Agent ist im Repository verankert: Die Dateiliste wird mit der Frage
 allgemeinen Vermutung. Das ist eine Determinismus-Hilfe, kein Ersatz für das
 Lesen des Repositories.
 
+## Isolierte Läufe: Jobs und der unkernel-Gast
+
+Eine Repository-Analyse kann in zwei Arten isolierter Umgebungen laufen:
+
+- **Ein Einmal-Job** (`pi_run`): ein kurzlebiger Kubernetes-Job mit eigenem
+  temporärem Dateisystem. Der standardmäßige, gehärtete Lauf.
+- **Der unkernel-Gast** (`pi_unkernel`): Der Agent läuft in einem kleinen Gast,
+  der einen echten Linux-Kernel in WebAssembly bootet. Der Gast startet in
+  unter einer Sekunde, sieht das Repository nur durch ein
+  schreibgeschütztes Fenster und macht keine Netzwerkzugriffe außer über das
+  Modell-Gateway der Suite. Das ist die striktere der beiden Grenzen; er
+  steht berechtigten Nutzenden zur Verfügung und kann mehrere Minuten für
+  eine Antwort benötigen.
+
+Beide Läufe enden nach einer Frage: Sie sind Einmal-Läufe, hinterlassen nichts
+und geben ihr Ergebnis als Report zurück, den Sie vor dem Handeln prüfen.
+
 ## Sicherheit und Grenzen
 
 - **Auf Repositories begrenzt:** Die Werkzeuge sind für Repository-Arbeit, kein
