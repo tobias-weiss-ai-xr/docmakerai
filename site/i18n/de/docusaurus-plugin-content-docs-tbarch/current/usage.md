@@ -1,0 +1,88 @@
+---
+title: "Verwendung"
+sidebar_label: "Verwendung"
+sidebar_position: 2
+description: "E-Mails mit thunderbird-archive archivieren, durchsuchen und wiederherstellen — Thunderbird-UI, CLI und MCP-Werkzeuge"
+---
+
+# Verwendung
+
+Es gibt drei Wege, mit dem Archiv zu arbeiten: die Thunderbird-Oberfläche,
+die lokale Weboberfläche/CLI und die MCP-Werkzeuge. Alle schreiben durch
+denselben Verschlüsselungs- und Dedup-Pfad, die Ergebnisse sind also
+identisch.
+
+## Thunderbird-Oberfläche
+
+Klicken Sie die **Toolbar-Schaltfläche** der Erweiterung, um das Popup zu
+öffnen:
+
+- **Status-Punkt** — grün = Erweiterung + Server verbunden, gelb = Server
+  läuft, Erweiterung schweigt, rot = Server läuft nicht.
+- **Konto/Ordner-Auswahl** + *Unterordner einbeziehen* → *Ordner
+  archivieren* archiviert einen Ordner (optional mit Unterordnern).
+- **Alle Ordner archivieren** durchläuft jeden Ordner jedes Kontos.
+- **Altersfilter** (*älter als 1 Monat … 15 Jahre*) hält aktuelle Mails in
+  der Mailbox; Standard ist 15 Jahre (längste, sicherste). Regeln pro Ordner
+  überschreiben den Standard.
+- **Als „Archiviert" markieren** markiert neu archivierte Nachrichten
+  optional mit einem Keyword.
+- **Auto-Sweep** archiviert die Posteingänge aller Konten alle 30 Minuten.
+- **Nach dem Archivieren löschen** löscht Mails aus Thunderbird *erst, wenn
+  der Server das Blob bestätigt hat* — ein `{skipped: true}`-Dedup-Treffer
+  zählt als bestätigt. Deaktivieren für reines Kopieren.
+
+Kontextmenü auf markierten Nachrichten: **„Verschlüsselt archivieren"**.
+
+Der Fortschritt erscheint als Badge (`n/total`, dann ✓/!); die
+Zusammenfassung des letzten Laufs steht in der Popup-Fußzeile.
+
+## Suchen und lesen
+
+```sh
+bun run src/cli.ts search rechnung            # Treffer in Datum/Absender/Betreff/Empfänger
+bun run src/cli.ts show 9089ff12cbaa          # vollständige Rohnachricht per Hash-Präfix
+bun run src/ui.ts                             # lokale Weboberfläche (nur Loopback)
+```
+
+Der Header-Index wird lokal unter
+`~/.cache/thunderbird-archive/index-<dir-hash>.json` zwischengespeichert —
+niemals im Sync-Ordner. Nachrichtentexte werden pro Anfrage entschlüsselt
+und nie auf der Festplatte zwischengespeichert.
+
+![Suche im Archiv](./assets/archive-search.png)
+
+![Entschlüsselte Nachrichtenansicht](./assets/archive-message.png)
+
+## MCP-Werkzeuge
+
+| Werkzeug | Beschreibung |
+|---|---|
+| `list_accounts` / `list_folders` / `list_messages` / `fetch_message` | Mails über Thunderbird lesen (markiert nichts als gelesen) |
+| `archive_email` | Eine Nachricht holen und als alter-verschlüsselten Blob archivieren |
+| `archive_sweep` | Jeden Ordner durchlaufen (löscht nur bei explizitem `deleteAfter: true`) |
+| `search_archive` | Suche nach Betreff/Absender/Empfänger/Datum |
+| `get_archived_message` | Einen Blob entschlüsseln, Header + Textkörper zurückgeben |
+| `restore_email` | Den Hash eines Blobs prüfen und ihn in einen Ordner zurückimportieren |
+| `verify_archive` | Prüfen, dass jeder Blob entschlüsselbar ist und zu seinem Hash passt |
+
+## Wiederherstellen
+
+```sh
+bun run src/cli.ts restore <sha-präfix> <folderId>
+```
+
+Wiederherstellungen entschlüsseln den Blob, prüfen seinen Inhalts-Hash und
+importieren ihn über `messages.import` zurück. Wiederherstellungen berühren
+`state.jsonl` nicht.
+
+## Semantik, die man kennen sollte
+
+- **Append-only:** archivierte Nachrichten werden nie überschrieben oder
+  gelöscht.
+- **Dedup:** Der Blob-Name ist der sha256 des Klartexts; zweimaliges
+  Archivieren ist ein No-op (`{skipped: true}`).
+- **Fetch ist unberührt:** Archivieren markiert keine Mails als gelesen.
+- **Privatsphäre:** `state.jsonl` und der Sync-Ordner enthalten keinen
+  Betreff, keinen Absender und keinen Text — nur opake Blobs und einen
+  Hash/ID-Index.
