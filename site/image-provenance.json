@@ -970,6 +970,18 @@
       "origin": "local capture (headless Chrome + import on the demo stack)",
       "note": "Thunderbird with the extension toolbar button (anonymized)",
       "captured": "2026-12-09"
+    },
+    "tbarch-docs/assets/thunderbird-archive-config-menu.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (Thunderbird extension config menu, demo stack)",
+      "note": "thunderbird-archive configuration menu (popup): account, folders, filters, post-archive options. Email anonymized to 'weissto@staff... (anonymisiert)'.",
+      "captured": "2026-12-09"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-tbarch/current/assets/thunderbird-archive-config-menu.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (Thunderbird extension config menu, demo stack)",
+      "note": "thunderbird-archive configuration menu (popup): account, folders, filters, post-archive options. Email anonymized to 'weissto@staff... (anonymisiert)'.",
+      "captured": "2026-12-09"
     }
   }
 }

@@ -113,6 +113,11 @@ for the sideload route.
 *The extension's toolbar button sits in the Thunderbird toolbar; its popup is
 the control center.*
 
+![thunderbird-archive configuration menu](./assets/thunderbird-archive-config-menu.png)
+
+*The configuration menu (popup): account, folders to include, sub-folder and
+age filters, and the post-archive options (tag, delete).*
+
 After a restart, `curl http://127.0.0.1:8642/health` must report
 `thunderbirdConnected: true`.
 

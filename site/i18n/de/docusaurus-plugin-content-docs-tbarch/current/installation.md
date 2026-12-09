@@ -118,6 +118,11 @@ Den Profildienst zeigt auch **Hilfe → Problemanalysen-Informationen**
 *Die Toolbar-Schaltfläche der Erweiterung sitzt in der Thunderbird-Toolbar;
 ihr Popup ist das Kontrollzentrum.*
 
+![Konfigurationsmenü von thunderbird-archive](./assets/thunderbird-archive-config-menu.png)
+
+*Das Konfigurationsmenü (Popup): Konto, einzubindende Ordner, Unterordner- und
+Altersfilter sowie die Optionen nach dem Archivieren (Taggen, Löschen).*
+
 Nach dem Neustart muss `curl http://127.0.0.1:8642/health`
 `thunderbirdConnected: true` melden.
 
