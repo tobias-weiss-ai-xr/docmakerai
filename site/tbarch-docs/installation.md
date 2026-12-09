@@ -18,7 +18,7 @@ description: "Install thunderbird-archive: age identity, config, MCP server, and
 
 The steps below use `sh` syntax. On Windows run them from PowerShell with
 `$env:VAR = "value"` instead of `VAR=value`, and note the platform-specific
-hints in [age CLI](#age-cli) and [Start the server](#4-start-the-mcp-server-http-bridge).
+hints in [age CLI](#age-cli-per-platform) and [Start the server](#4-start-the-mcp-server--http-bridge).
 
 ## 1. Generate an age identity
 

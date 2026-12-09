@@ -18,7 +18,7 @@ description: "thunderbird-archive installieren: age-Identität, Konfiguration, M
 
 Die Beispiele unten nutzen `sh`-Syntax. Unter Windows setzen Sie Umgebungsvariablen in
 PowerShell mit `$env:VAR = "wert"` statt `VAR=wert`; plattformspezifische Hinweise
-stehen bei [age-CLI](#age-cli-pro-plattform) und [MCP-Server starten](#4-mcp-Server--http-brücke-starten).
+stehen bei [age-CLI](#age-cli-pro-plattform) und [MCP-Server starten](#4-mcp-server--http-brücke-starten).
 
 ## 1. Age-Identität erzeugen
 
