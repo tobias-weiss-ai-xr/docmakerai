@@ -12,9 +12,13 @@ description: "Install thunderbird-archive: age identity, config, MCP server, and
 | Component | Requirement |
 |---|---|
 | **Thunderbird** | 115.0 or newer |
-| **Runtime** | [Bun](https://bun.sh) 1.4+ |
-| **age CLI** | `age` / `age-keygen` on `PATH` (the server shells out to it) |
-| **Config** | `~/.config/thunderbird-archive/config.toml` |
+| **Runtime** | [Bun](https://bun.sh) 1.4+ (Windows: `winget install Oven-sh.Bun`) |
+| **age CLI** | `age` / `age-keygen` v1.2.1+ on `PATH` (the server shells out to it) |
+| **Config** | `~/.config/thunderbird-archive/config.toml` (Windows: `%USERPROFILE%\.config\…`) |
+
+The steps below use `sh` syntax. On Windows run them from PowerShell with
+`$env:VAR = "value"` instead of `VAR=value`, and note the platform-specific
+hints in [age CLI](#age-cli) and [Start the server](#4-start-the-mcp-server-http-bridge).
 
 ## 1. Generate an age identity
 
@@ -26,6 +30,18 @@ age-keygen -o ~/.config/thunderbird-archive/key.txt
 `age-keygen` prints the matching **public key** (`age1...`) — copy it. Keep
 the key file **outside** any synced folder; it is the only recovery path for
 the archive.
+
+### age CLI per platform
+
+- **Debian/Ubuntu**: `sudo apt install age` · **Arch**: `sudo pacman -S age`
+- **macOS**: official binary from
+  [age releases](https://github.com/FiloSottile/age/releases) (`age-v…-darwin-amd64.tar.gz`; Apple Silicon: `-arm64`). No admin rights? Install to `~/.local/bin` and add it to `PATH`.
+- **Windows**: winget/Chocolatey do not reliably provide age — download the
+  official `age-v…-windows-amd64.zip`, unpack it (e.g. `%LOCALAPPDATA%\age\`)
+  and add that folder to your **user PATH**. `age-keygen` may then warn
+  *"writing secret key to a world-readable file"* — harmless on NTFS.
+
+Verify with `age --version` (and `age-keygen --version`) before continuing.
 
 ## 2. Configure
 
@@ -48,10 +64,20 @@ bun install
 bash scripts/build-xpi.sh        # → dist/thunderbird-archive.xpi
 ```
 
+On Windows, run `build-xpi.sh` from **Git Bash** (bundled with Git for
+Windows) or WSL — it is a POSIX shell script.
+
 ## 4. Start the MCP server (+ HTTP bridge)
 
 ```sh
+# Linux / macOS
 ENABLE_HTTP_SERVER=true bun run src/index.ts
+```
+
+```powershell
+# Windows (PowerShell)
+$env:ENABLE_HTTP_SERVER = "true"
+bun run src/index.ts
 ```
 
 The bridge binds loopback only (`127.0.0.1:8642`). Sanity check:
@@ -62,7 +88,9 @@ curl http://127.0.0.1:8642/health
 ```
 
 For a systemd user service, see `deploy/tbarch-server.service` in the
-repository.
+repository. On Windows, keep the bridge alive by starting it with
+`Start-Process` or a scheduled task (closing the terminal would otherwise
+stop the server); on macOS, a login item or launchd agent does the same.
 
 ## 5. Install the extension in Thunderbird
 
@@ -70,6 +98,15 @@ repository.
 2. Click the **gear** icon → **Install Add-on From File...**.
 3. Pick `dist/thunderbird-archive.xpi` and confirm.
 4. **Restart Thunderbird completely** — the extension only loads at startup.
+
+Alternate route (no UI): copy the `.xpi` into your Thunderbird profile's
+`extensions/` folder — Linux `~/.thunderbird/<profile>/`, macOS
+`~/Library/Application Support/Thunderbird/Profiles/<profile>/`, Windows
+`%APPDATA%\Thunderbird\Profiles\<profile>\` — and restart Thunderbird. The
+profile path is also shown under **Help → Troubleshooting Information**
+(*Profile Folder*). Unsigned add-ons need
+`xpinstall.signatures.required=false` and `extensions.autoDisableScopes=0`
+for the sideload route.
 
 ![Thunderbird with the extension installed](./assets/thunderbird-main.png)
 
