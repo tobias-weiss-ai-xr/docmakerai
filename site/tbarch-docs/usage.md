@@ -13,7 +13,9 @@ encryption and dedup path, so the results are identical.
 
 ## Thunderbird UI
 
-Click the extension's **toolbar button** to open the popup:
+The extension's UI is in **German** (it follows your Thunderbird language;
+the labels below are the German strings you will see). Click the extension's
+**toolbar button** to open the popup:
 
 - **Status dot** — green = extension + server connected, yellow = server up
   but extension silent, red = server not running.
@@ -39,6 +41,8 @@ the popup footer.
 ```sh
 bun run src/cli.ts search rechnung            # date/from/subject/to matches
 bun run src/cli.ts show 9089ff12cbaa          # full raw message by hash prefix
+bun run src/cli.ts open 9089ff12cbaa          # decrypt + open in the default mail client
+bun run src/cli.ts reindex                    # rebuild the local header index
 bun run src/ui.ts                             # local web UI (loopback only)
 ```
 

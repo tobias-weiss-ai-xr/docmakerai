@@ -7,6 +7,16 @@ description: "Häufige Probleme mit thunderbird-archive beheben: Erweiterung nic
 
 # Fehlerbehebung
 
+Schnelldiagnose — suchen Sie Ihr Symptom:
+
+| Symptom | Wahrscheinliche Ursache | Weiter zu |
+|---|---|---|
+| `thunderbirdConnected: false` | Server läuft, Erweiterung schweigt | [Erweiterung nicht verbunden](#thunderbird-extension-not-connected) |
+| `age: command not found` | age-CLI fehlt im `PATH` | [age nicht gefunden](#age--age-keygen-command-not-found) |
+| `no key_file configured` | `key_file` nicht gesetzt (für Entschlüsselung nötig) | [kein key_file](#no-key_file-configured) |
+| `config.toml not found` | Konfiguration nicht kopiert / falscher Pfad | [Konfiguration nicht gefunden](#konfiguration-nicht-gefunden) |
+| Age-Geheimnis verloren | kein Wiederherstellungspfad vorhanden | [Geheimnis verloren](#age-geheimnis-verloren) |
+
 ## „Thunderbird extension not connected"
 
 Prüfen Sie der Reihe nach:
@@ -33,6 +43,16 @@ Der Server ruft die `age`-CLI als Prozess auf. Installieren Sie sie
 (`apt install age`, `brew install age`, `pacman -S age` oder die offiziellen
 Binäre von [age-encryption.org](https://age-encryption.org/)), bestätigen Sie
 mit `age --version` und starten Sie den Server neu.
+
+Unter **Windows** stellen winget/Chocolatey age nicht zuverlässig bereit —
+nutzen Sie das offizielle `age-v…-windows-amd64.zip` und ergänzen Sie den
+Ordner im **Benutzer-PATH**. Unter **macOS** ohne Adminrechte nach
+`~/.local/bin` installieren und in den `PATH` aufnehmen.
+
+> `age-keygen` kann unter Windows/NTFS *"writing secret key to a
+> world-readable file"* ausgeben. Das ist eine harmlose Warnung zu den
+> Dateiberechtigungen, kein Fehler — der Schlüssel wird trotzdem korrekt
+> geschrieben.
 
 ## `no key_file configured`
 

@@ -37,6 +37,22 @@ Die maßgebliche, versionskontrollierte Dokumentation lebt im
 - **Thunderbird-UI.** Toolbar-Popup und Kontextmenü für Ordner- oder
   Komplettdurchläufe mit Altersfilter und optionalem Auto-Sweep.
 
+## Wie eine Nachricht zum Archiv-Blob wird
+
+```
+Thunderbird ──(rohes RFC822, lokale HTTP-Brücke)──▶ MCP-Server
+                                                  │
+                                                  ├─ sha256(Klartext) → Blob-Name
+                                                  ├─ age-verschlüsseln(Klartext) → <sha256>.age
+                                                  └─ an state.jsonl anhängen (nur Hash + ID)
+                                                        │
+                                                        ▼
+                                              <archive_dir>/  (Cloud-Sync-Ordner)
+```
+
+Klartext erreicht den Sync-Ordner nie: dort liegen nur der opake `.age`-Blob
+und der Hash/ID-Index.
+
 ![Das Extension-Popup — das Kontrollzentrum](./assets/extension-popup.png)
 
 ## Wo es weitergeht
@@ -47,6 +63,13 @@ Die maßgebliche, versionskontrollierte Dokumentation lebt im
   [Verwendung](./usage.md)
 - **Probleme lösen:**
   [Fehlerbehebung](./troubleshooting.md)
+
+## Abgrenzung
+
+thunderbird-archive ist ein persönliches Archivierungswerkzeug, keine
+Groupware-Suite. Dokumentiert werden die Thunderbird-Erweiterung und ihr
+lokaler Server; das age-Verschlüsselungsformat selbst wird upstream unter
+[age-encryption.org](https://age-encryption.org/) dokumentiert.
 
 ## Barrierefreiheit
 

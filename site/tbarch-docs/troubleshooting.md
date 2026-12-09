@@ -7,6 +7,16 @@ description: "Fix common thunderbird-archive problems: extension not connected, 
 
 # Troubleshooting
 
+Quick diagnosis — find your symptom:
+
+| Symptom | Likely cause | Go to |
+|---|---|---|
+| `thunderbirdConnected: false` | server up, extension silent | [Extension not connected](#thunderbird-extension-not-connected) |
+| `age: command not found` | age CLI missing from `PATH` | [age not found](#age--age-keygen-command-not-found) |
+| `no key_file configured` | `key_file` not set (needed for decrypt) | [no key_file](#no-key_file-configured) |
+| `config.toml not found` | config not copied / wrong path | [Config not found](#config-not-found) |
+| Lost the age secret key | no recovery path exists | [Lost key](#lost-the-age-secret-key) |
+
 ## "Thunderbird extension not connected"
 
 Check, in order:
@@ -31,6 +41,15 @@ The server shells out to the `age` CLI. Install it (`apt install age`,
 `brew install age`, `pacman -S age`, or the official binaries from
 [age-encryption.org](https://age-encryption.org/)), confirm with
 `age --version`, and restart the server.
+
+On **Windows**, winget/Chocolatey do not reliably provide age — use the
+official `age-v…-windows-amd64.zip` and add the folder to your **user PATH**.
+On **macOS** without admin rights, install to `~/.local/bin` and add it to
+`PATH`.
+
+> `age-keygen` may print *"writing secret key to a world-readable file"* on
+> Windows/NTFS. This is a harmless warning about file permissions, not an
+> error — the key is still written correctly.
 
 ## `no key_file configured`
 

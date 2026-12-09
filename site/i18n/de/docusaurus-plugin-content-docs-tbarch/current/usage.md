@@ -42,6 +42,8 @@ Zusammenfassung des letzten Laufs steht in der Popup-Fußzeile.
 ```sh
 bun run src/cli.ts search rechnung            # Treffer in Datum/Absender/Betreff/Empfänger
 bun run src/cli.ts show 9089ff12cbaa          # vollständige Rohnachricht per Hash-Präfix
+bun run src/cli.ts open 9089ff12cbaa          # entschlüsseln + im Standard-Mailprogramm öffnen
+bun run src/cli.ts reindex                    # lokalen Header-Index neu aufbauen
 bun run src/ui.ts                             # lokale Weboberfläche (nur Loopback)
 ```
 

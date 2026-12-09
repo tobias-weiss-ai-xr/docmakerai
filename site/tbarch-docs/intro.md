@@ -36,6 +36,22 @@ and is kept there as the source of truth.
 - **A Thunderbird UI.** Toolbar popup and context menu for one-click folder
   or full sweeps, with an age filter and optional auto-sweep.
 
+## How a message becomes an archive blob
+
+```
+Thunderbird ──(raw RFC822, local HTTP bridge)──▶ MCP server
+                                                  │
+                                                  ├─ sha256(plaintext) → blob name
+                                                  ├─ age-encrypt(plaintext) → <sha256>.age
+                                                  └─ append to state.jsonl (hash + id only)
+                                                        │
+                                                        ▼
+                                              <archive_dir>/  (cloud-synced folder)
+```
+
+Plaintext never reaches the sync folder: only the opaque `.age` blob and the
+hash/ID index are written there.
+
 ![The extension popup — the control center](./assets/extension-popup.png)
 
 ## Where to go next
