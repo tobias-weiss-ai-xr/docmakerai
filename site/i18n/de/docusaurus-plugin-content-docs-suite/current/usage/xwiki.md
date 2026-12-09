@@ -27,10 +27,12 @@ längstlebigen offenen Wiki-Engines.
 
 ## Lesen und anmelden
 
-Das Wiki ist offen lesbar — zum Stöbern braucht es kein Konto. Zum
-Bearbeiten wählen Sie im [Portal](/suite/usage/portal) **Log-in** (Anmelden): Sie werden zur
-openEduSuite-Anmeldung geleitet und mit Ihrem Namen zurück ins Wiki
-geführt — unter Ihrem Namen stehen dann auch Ihre Änderungen.
+Das Wiki ist offen lesbar — zum Stöbern braucht es kein Konto. Öffnen
+Sie es über die [Portal](/suite/usage/portal)-Kachel. In der Kopfleiste
+des Wikis stehen **Log-in** (Anmelden) neben **Register** (Registrieren).
+Wählen Sie **Log-in**: Sie werden zur openEduSuite-Anmeldung geleitet
+und mit Ihrem Namen zurück ins Wiki geführt — unter Ihrem Namen stehen
+dann auch Ihre Änderungen.
 
 ## Die Hauptseite
 
@@ -47,14 +49,21 @@ Aktionsleiste hält **Edit**, **Create** und **More Actions** bereit.
 ## Gemeinsam schreiben
 
 Ein Wiki wächst in kleinen Schritten: **Edit** klicken, verbessern,
-was da ist, mit einer Notiz speichern, was sich geändert hat.
-**Create** legt eine neue Seite an. Üben Sie zuerst im **Sandbox** —
-dort stört niemanden ein Experiment, und alte Versionen jeder Seite
-bleiben erhalten, wirklich verloren geht also nichts.
+was da ist, und mit einer kurzen Notiz im Feld **Version summary**
+speichern, was sich geändert hat. **Create** legt eine neue Seite an.
+Möchten Sie zuerst üben? Der Abschnitt **The basics** auf der
+Hauptseite verweist auf den **Sandbox** — einen Platz, um die Wiki-
+Funktionen auszuprobieren.
 
-Für Team-Material, das sich oft ändert, schlägt das Wiki Dateianhänge
-— und es verbindet sich natürlich mit Ihren [Projekten](/suite/usage/openproject)
-und Gesprächen im [Chat](/suite/usage/chat).
+Jede Änderung bleibt erhalten: Öffnen Sie **More Actions** und wählen
+Sie **History** — sie listet alle Versionen einer Seite, mit
+**Rollback** verfügbar. Dasselbe Menü gruppiert **Copy** unter Manage,
+**Export** und **Print Preview** unter Actions sowie **Source**,
+**Children**, **Comments**, **Attachments** und **Information** unter
+Viewers. Für Team-Material, das sich oft ändert, schlägt das Wiki
+Dateianhänge — und es verbindet sich natürlich mit Ihren
+[Projekten](/suite/usage/openproject) und Gesprächen im
+[Chat](/suite/usage/chat).
 
 ## Das Staff-Wiki
 

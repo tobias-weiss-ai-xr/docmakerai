@@ -147,12 +147,12 @@ own uploads.
 
 - The model appears in the **model picker** under the provider
   **Wissensbasis (KB)**.
-- A **baseline** knowledge base with facts about Philipps-Universität
-  Marburg is available to all logged-in users.
+- **Public knowledge bases** — a **baseline** with facts about Philipps-Universität
+  Marburg and the **fleet runbooks** — are available to all logged-in users.
 - **Subject knowledge bases** (e.g. FB12 Mathematik und Informatik,
-  FB20 Medizin, fleet runbooks) are only answered for members of the
-  corresponding group; out-of-scope groups are denied. Visibility is
-  enforced server-side by group membership.
+  FB20 Medizin) are only answered for members of the corresponding group;
+  out-of-scope groups are denied. Visibility is enforced server-side by
+  group membership (default-deny allowlist in the KB gateway).
 - Answers cite the facts in a block starting
   `Gefunden in der Wissensbasis:` with numbered facts, each carrying a
   group label such as `_(Gruppe: kb_marburg_baseline)_`. Only facts from

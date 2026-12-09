@@ -161,13 +161,14 @@ Wissensbasen, nicht aus Ihren eigenen Uploads.
 
 - Das Modell erscheint im **Modellwähler** unter dem Anbieter
   **Wissensbasis (KB)**.
-- Eine **Basis-Wissensbasis** mit Fakten zur Philipps-Universität Marburg
-  steht allen angemeldeten Nutzenden zur Verfügung.
+- **Öffentliche Wissensbasen** — eine **Basis-Wissensbasis** mit Fakten zur
+  Philipps-Universität Marburg und die **Fleet-Runbooks** — stehen allen
+  angemeldeten Nutzenden zur Verfügung.
 - **Fachspezifische Wissensbasen** (z. B. FB12 Mathematik und Informatik,
-  FB20 Medizin, Fleet-Runbooks) werden nur für Mitglieder der jeweiligen
-  Gruppe beantwortet; Gruppen außerhalb des Zuständigkeitsbereichs werden
-  abgelehnt. Die Sichtbarkeit wird serverseitig über die
-  Gruppenzugehörigkeit gesteuert.
+  FB20 Medizin) werden nur für Mitglieder der jeweiligen Gruppe beantwortet;
+  Gruppen außerhalb des Zuständigkeitsbereichs werden abgelehnt. Die
+  Sichtbarkeit wird serverseitig über die Gruppenzugehörigkeit gesteuert
+  (Default-Deny-Allowlist im KB-Gateway).
 - Antworten zitieren die Fakten in einem Block, der mit
   `Gefunden in der Wissensbasis:` beginnt, mit nummerierten Fakten, die
   jeweils eine Gruppenkennzeichnung wie `_(Gruppe: kb_marburg_baseline)_`
