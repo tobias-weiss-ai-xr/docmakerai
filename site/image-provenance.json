@@ -922,6 +922,54 @@
     "hessenbox-docs/assets/hessenbox-sharing-internal-en.jpg": {
       "kind": "hessenbox-live",
       "origin": "live-pipeline (next.hessenbox.de sharing panel, re-shot 2026-12-06; recipient name and avatar blacked out)"
+    },
+    "tbarch-docs/assets/archive-message.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Decrypted message view of the local archive UI (synthetic demo mail)",
+      "captured": "2026-12-09"
+    },
+    "tbarch-docs/assets/archive-search.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Header search of the local archive UI (synthetic demo mail)",
+      "captured": "2026-12-09"
+    },
+    "tbarch-docs/assets/extension-popup.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Thunderbird extension popup, control center (anonymized)",
+      "captured": "2026-12-09"
+    },
+    "tbarch-docs/assets/thunderbird-main.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Thunderbird with the extension toolbar button (anonymized)",
+      "captured": "2026-12-09"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-tbarch/current/assets/archive-message.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Decrypted message view of the local archive UI (synthetic demo mail)",
+      "captured": "2026-12-09"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-tbarch/current/assets/archive-search.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Header search of the local archive UI (synthetic demo mail)",
+      "captured": "2026-12-09"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-tbarch/current/assets/extension-popup.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Thunderbird extension popup, control center (anonymized)",
+      "captured": "2026-12-09"
+    },
+    "i18n/de/docusaurus-plugin-content-docs-tbarch/current/assets/thunderbird-main.png": {
+      "kind": "tbarch-live",
+      "origin": "local capture (headless Chrome + import on the demo stack)",
+      "note": "Thunderbird with the extension toolbar button (anonymized)",
+      "captured": "2026-12-09"
     }
   }
 }
