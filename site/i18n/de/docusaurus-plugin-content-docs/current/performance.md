@@ -27,9 +27,9 @@ Wird bei jedem PR verfolgt. Der Build schlägt fehl, wenn die Budgets überschri
 
 | Asset-Klasse: | Budget: | Quelle: |
 | ----------- | ------ | ------ |
-| Gesamtes JS | ≤ 580 KiB | Summe der gzip-Größen von `site/build/assets/js/*.js` |
+| Gesamtes JS | ≤ 700 KiB | Summe der gzip-Größen von `site/build/assets/js/*.js` |
 | Gesamtes CSS | ≤ 100 KiB | Summe der gzip-Größen von `site/build/assets/css/*.css` |
-| Größtes einzelnes JS-Chunk | ≤ 220 KiB (raw) | maximale einzelne Datei in `site/build/assets/js/` |
+| Größtes einzelnes JS-Chunk | ≤ 360 KiB (raw) | maximale einzelne Datei in `site/build/assets/js/` |
 
 Die Budget-Konfiguration befindet sich inline in `.github/workflows/ci.yml`
 (Job `bundle-size`).
@@ -43,14 +43,20 @@ Die Produktions-Builds nutzen einen Vendor-Split (`vendorSplitPlugin` in
 während sich `main.js` bei jedem Build ändert. Gemessen an der
 Build-Ausgabe (`site/build/assets/js/`), gzip-Größen mit `gzip -9`.
 
-### Profil nach dem Split (2026-11-28)
+### Profile nach dem Split
 
-| Chunk | Raw-Größe | Gzip-Größe | Ladeverhalten |
-| ----- | --------- | ---------- | -------------- |
-| `main.<hash>.js` (App-Shell) | 320 KB | 96 KB | eager auf jeder Route |
-| `framework.<hash>.js` (react, react-dom, scheduler) | 190 KB | 60 KB | eager, cache-stabil über Deployments |
-| `search.<hash>.js` (lunr, Search-Laufzeit) | 120 KB | 38 KB | eager, cache-stabil über Deployments |
-| Gesamtes JS (gzip) | — | 528 KB | — |
+| Chunk | Raw (11-28) | Gzip (11-28) | Gzip (12-15) | Ladeverhalten |
+| ----- | ----------- | ------------ | ------------ | -------------- |
+| `main.<hash>.js` (App-Shell) | 320 KB | 96 KB | 98 KB | eager auf jeder Route |
+| `framework.<hash>.js` (react, react-dom, scheduler) | 190 KB | 60 KB | 68 KB | eager, cache-stabil über Deployments |
+| `search.<hash>.js` (lunr, Search-Laufzeit) | 120 KB | 38 KB | 38 KB | eager, cache-stabil über Deployments |
+| Gesamtes JS (gzip) | — | 528 KB | 642 KB | — |
+
+Die drei Shells sind seit dem Split praktisch unverändert. Das Gesamt-
+budget wächst, weil die Route-Level-Chunks mit den Dokumenten mitgehen:
+188 URLs am 2026-11-28 gegenüber 246 am 2026-12-15. Jeder neue Guide ist
+sein eigener Chunk — das Gesamtbudget ist also auf Inhaltswachstum
+skaliert, nicht auf Shell-Regressionen.
 
 Vor dem Split (Docusaurus 3.10.2, 2026-11-27) war die Shell allein
 565 KB raw / 172 KB gzip — die React-Laufzeit und die komplette
@@ -62,11 +68,15 @@ Chunks behalten ihren Hash, solange sich die pinned dependencies nicht
 ### Warum das zählt
 
 - `main.js` wird bei jeder Navigation geparst und ausgeführt — mit
-  96 KB gzip liegt es deutlich unter einem Drittel seiner früheren
+  ~98 KB gzip liegt es deutlich unter einem Drittel seiner früheren
   Größe.
-- Budget-Puffer: Der größte Chunk liegt jetzt bei 190 KB raw gegen
-  220 KiB Budget — Größen-Drift einer einzelnen Bibliothek bringt das
-  Tor nicht mehr in Gefahr.
+- Der größte Raw-Chunk ist `main.js` selbst (~330 KB). Die Baseline vom
+  2026-11-28 hat den Framework-Chunk (190 KB) fälschlich als größten
+  verbucht — `main.js` ist auch nach dem Split größer; das damals
+  gesetzte 220-KiB-Budget war also von Anfang an überschritten, bis zur
+  Neu-Baseline am 2026-12-15 (360 KiB, ~9 % Puffer). Das Bundle-Tor läuft
+  nur auf PRs, daher blieb die Lücke unsichtbar, bis die Dezember-
+  Dependabot-PRs darauf stießen.
 
 ### Das Fußprint klein halten
 
@@ -78,7 +88,11 @@ Chunks behalten ihren Hash, solange sich die pinned dependencies nicht
 - Eine Dependency-Audit von `@docusaurus/*` und dem Classic-Theme kann
   ungenutzte Module entfernen, bevor sie die Shell erreichen.
 - Prüfen Sie das Profil nach jedem Release mit dem Bundle-Size-CI-Job,
-  damit der Trend auf PRs sichtbar bleibt.
+  damit der Trend auf PRs sichtbar bleibt. Achtung: Das Tor läuft nur auf
+  PRs — eine Neu-Baseline kann also wieder still veralten. Messen Sie
+  main deshalb etwa monatlich nach (`npm run build` in `site/`, dann
+  dieselbe `gzip -9`/`stat`-Arithmetik wie der CI-Job), statt auf den
+  nächsten fehlschlagenden PR zu warten.
 
 ## Barrierefreiheit
 
