@@ -27,9 +27,9 @@ Tracked on every PR. Fails the build if budgets are exceeded. PR comments show t
 
 | Asset class: | Budget: | Source: |
 | ----------- | ------ | ------ |
-| Total JS | ≤ 580 KiB | summed gzip of `site/build/assets/js/*.js` |
+| Total JS | ≤ 700 KiB | summed gzip of `site/build/assets/js/*.js` |
 | Total CSS | ≤ 100 KiB | summed gzip of `site/build/assets/css/*.css` |
-| Largest single JS chunk | ≤ 220 KiB (raw) | max single file in `site/build/assets/js/` |
+| Largest single JS chunk | ≤ 360 KiB (raw) | max single file in `site/build/assets/js/` |
 
 The budget configuration lives inline in `.github/workflows/ci.yml`
 (`bundle-size` job).
@@ -44,14 +44,19 @@ während sich `main.js` bei jedem Build ändert. The numbers below were
 measured from `docusaurus build` output (`site/build/assets/js/`); gzip
 sizes use `gzip -9`.
 
-### Post-split profile (2026-11-28)
+### Post-split profiles
 
-| Chunk | Raw size | Gzip size | Load behaviour |
-| ----- | -------- | --------- | -------------- |
-| `main.<hash>.js` (app shell) | 320 KB | 96 KB | eager on every route |
-| `framework.<hash>.js` (react, react-dom, scheduler) | 190 KB | 60 KB | eager, cache-stable across deploys |
-| `search.<hash>.js` (lunr, search-local runtime) | 120 KB | 38 KB | eager, cache-stable across deploys |
-| Total JS (gzip) | — | 528 KB | — |
+| Chunk | Raw (11-28) | Gzip (11-28) | Gzip (12-15) | Load behaviour |
+| ----- | ----------- | ------------ | ------------ | -------------- |
+| `main.<hash>.js` (app shell) | 320 KB | 96 KB | 98 KB | eager on every route |
+| `framework.<hash>.js` (react, react-dom, scheduler) | 190 KB | 60 KB | 68 KB | eager, cache-stable across deploys |
+| `search.<hash>.js` (lunr, search-local runtime) | 120 KB | 38 KB | 38 KB | eager, cache-stable across deploys |
+| Total JS (gzip) | — | 528 KB | 642 KB | — |
+
+The three shells are effectively flat since the split. The total grew
+because the route-level chunks follow the docs: 188 URLs on 2026-11-28 vs
+246 on 2026-12-15. Every added guide is its own chunk, so the total
+budget is scaled for content growth, not shell regressions.
 
 Before the split (Docusaurus 3.10.2, 2026-11-27), the shell alone was
 565 KB raw / 172 KB gzip — the react runtime and the full search engine
@@ -76,10 +81,13 @@ so returning visitors load them from cache.
 ### Why it matters
 
 - `main.js` is parsed and executed on every navigation, not just on
-  first load; at 96 KB gzip it is well under a third of its former size.
-- Budget headroom: the largest chunk is now 190 KB raw against a
-  220 KiB budget — drift in any single library no longer threatens the
-  gate.
+  first load; at ~98 KB gzip it is well under a third of its former size.
+- The largest raw chunk is `main.js` itself (~330 KB). The 2026-11-28
+  baseline mistakenly recorded the framework chunk (190 KB) as the
+  largest — `main.js` is larger even post-split, so the 220 KiB budget it
+  set was exceeded from day one until the 2026-12-15 re-baseline (360 KiB,
+  ~9% headroom). The bundle-size gate only runs on PRs, so the gap stayed
+  invisible until the December dependabot PRs hit it.
 
 ### Keeping the footprint small
 
@@ -91,7 +99,10 @@ so returning visitors load them from cache.
 - A dependency audit of `@docusaurus/*` and the classic theme can drop
   unused modules before they reach the shell.
 - Re-check the profile after each release using the bundle-size CI job
-  so the trend stays visible on PRs.
+  so the trend stays visible on PRs. Note the gate is PR-only: a
+  re-baseline can silently go stale again, so re-measure main roughly
+  once a month (`npm run build` in `site/`, then the same `gzip -9`/`stat`
+  arithmetic as the CI job) rather than waiting for the next PR to fail.
 
 
 ## Accessibility

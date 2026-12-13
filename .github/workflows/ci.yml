@@ -262,14 +262,23 @@ jobs:
         run: |
           set -euo pipefail
           # Budgets (gzip for totals, raw for largest chunk)
-          # Re-baselined 2026-11-28 after the vendor-split plugin landed
-          # (docusaurus.config.ts): react/react-dom/scheduler + the eager
-          # search runtime now live in their own cache-stable chunks.
-          # Measured post-split: JS gzip 527754 B total, largest chunk raw
-          # 189663 B (framework chunk), main.js gz 95627 B (was 565192/171599).
-          JS_BUDGET=$((580 * 1024))
+          # Re-baselined 2026-12-15. The 2026-11-28 baseline (580 KB / 220 KB)
+          # was set on a wrong measurement: its comment recorded the largest
+          # raw chunk as 189663 B (framework), but main.js is 320 KB raw even
+          # post-split, so the 220 KB chunk budget was exceeded from day one
+          # and the gate simply never ran (no PRs between 11-28 and 12-11).
+          # Measured 2026-12-15 (CI runner, dependabot PR runs 48688511840/
+          # 48688503715, identical because both heads differ from main only
+          # in dev deps): JS gzip 645809 B total, largest chunk raw 337522 B
+          # (main.js). The main/framework/search shells are flat since the
+          # split (main gz 96->98 KB, framework/search identical); the total
+          # grew 528->642 KB purely from route chunks following 188->246
+          # URLs (+31% docs pages). Budgets now sit ~9% above measured totals
+          # so adding guide pages (the project's main activity) does not trip
+          # the gate, while a real dependency regression still fails it.
+          JS_BUDGET=$((700 * 1024))
           CSS_BUDGET=$((100 * 1024))
-          CHUNK_BUDGET=$((220 * 1024))
+          CHUNK_BUDGET=$((360 * 1024))
 
           # Calculate gzip sizes
           js_total=$(find site/build/assets/js -name '*.js' -exec cat {} + 2>/dev/null | gzip -9 | wc -c)
@@ -288,9 +297,9 @@ jobs:
           EOF
 
           failed=0
-          [ "$js_total" -le "$JS_BUDGET" ] || { echo "::error::JS bundle exceeds 500KB"; failed=1; }
-          [ "$css_total" -le "$CSS_BUDGET" ] || { echo "::error::CSS bundle exceeds 100KB"; failed=1; }
-          [ "$largest_chunk" -le "$CHUNK_BUDGET" ] || { echo "::error::Largest JS chunk exceeds 500KB"; failed=1; }
+          [ "$js_total" -le "$JS_BUDGET" ] || { echo "::error::JS bundle exceeds budget ($((JS_BUDGET / 1024))KB)"; failed=1; }
+          [ "$css_total" -le "$CSS_BUDGET" ] || { echo "::error::CSS bundle exceeds budget ($((CSS_BUDGET / 1024))KB)"; failed=1; }
+          [ "$largest_chunk" -le "$CHUNK_BUDGET" ] || { echo "::error::Largest JS chunk exceeds budget ($((CHUNK_BUDGET / 1024))KB)"; failed=1; }
           exit $failed
 
       - name: Comment size on PR
@@ -305,9 +314,9 @@ jobs:
             );
             const fmt = (bytes) => (bytes / 1024).toFixed(1) + ' KB';
             const body = `### Bundle Size\n\n` +
-              `- **JS total (gzip):** ${fmt(data.js_total_bytes)} (budget: 500 KB)\n` +
+              `- **JS total (gzip):** ${fmt(data.js_total_bytes)} (budget: 700 KB)\n` +
               `- **CSS total (gzip):** ${fmt(data.css_total_bytes)} (budget: 100 KB)\n` +
-              `- **Largest JS chunk:** ${fmt(data.largest_chunk_bytes)} (budget: 200 KB)\n\n` +
+              `- **Largest JS chunk (raw):** ${fmt(data.largest_chunk_bytes)} (budget: 360 KB)\n\n` +
               `_Updated: ${new Date().toISOString()}_`;
             github.rest.issues.createComment({
               issue_number: context.issue.number,
