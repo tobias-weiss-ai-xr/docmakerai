@@ -20,8 +20,20 @@ from capture.run_screenshot_captures import SCREENSHOT_DIR
 
 
 def _escape_ffmpeg_text(text: str) -> str:
+    """Escape a value for use *inside* single quotes in an ffmpeg filtergraph.
+
+    Inside ``'...'`` the filtergraph parser treats a backslash as literal, so
+    ``\'`` does NOT protect a quote — the string ends at the next ``'`` and
+    whatever follows (a ``,`` in the caption) is parsed as the next filter.
+    The only way to embed a quote is to close, escape it outside the quotes
+    and reopen: ``'\''``.
+    """
     return (
-        str(text).replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'").replace("%", "\\%")
+        str(text)
+        .replace("\\", "\\\\")
+        .replace("'", "'\\''")
+        .replace(":", "\\:")
+        .replace("%", "\\%")
     )
 
 
@@ -60,10 +72,16 @@ def make_clip(video_path: Path, mp4_path: Path, t0, start, end) -> Path | None:
             vf_parts.append(f"drawbox=x={x}:y={y}:w={w}:h={h}:color=red:t=4")
             if label:
                 ty = max(0, y - 22)
+                # The caption goes through a textfile=, never text=: a label is
+                # free-form prose (apostrophes, commas, colons) and ffmpeg's
+                # drawtext needs TWO escaping levels for text= — one wrong
+                # quote and the rest of the caption is parsed as filters.
+                label_path = mp4_path.parent / f"{mp4_path.stem}_label.txt"
+                label_path.write_text(str(label), encoding="utf-8")
                 vf_parts.append(
                     "drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:"
-                    "text='"
-                    + _escape_ffmpeg_text(label)
+                    "textfile='"
+                    + _escape_ffmpeg_text(label_path)
                     + f"':x={x}:y={ty}:fontcolor=red:fontsize=18:"
                     "box=1:boxcolor=white@0.75:boxborderw=4"
                 )
