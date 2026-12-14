@@ -2,39 +2,61 @@
  * End-to-end tests for the docmakerai homepage and root routing.
  * Site-level behavior (landing page, locales) stays single;
  * per-version landing pages are checked for both versions.
+ *
+ * Paths are derived from the base URL so the same spec runs against the
+ * production deploy (/docmakerai/), a PR preview (/docmakerai/preview/pr-N/)
+ * and a local build — nothing here may hardcode the site root.
  */
 
 import { expect, test } from '@playwright/test';
 import { VERSIONS } from './versions';
 
+/** Site root under test, with trailing slash (e.g. /docmakerai/preview/pr-35/). */
+const ROOT = new URL(
+  process.env.PLAYWRIGHT_BASE_URL ??
+    'https://tobias-weiss-ai-xr.github.io/docmakerai/',
+).pathname;
+
+/** PR previews are built with `--locale en`: no German pages there. */
+const ON_PREVIEW = ROOT.includes('/preview/');
+
 /**
  * The tools the landing page presents — one card each, none privileged.
- * On-site tools link into this site; agentflow's documentation lives in its
- * repository (agentflow-public), so that card leaves the site.
+ * On-site tools give their route below the site root; agentflow's
+ * documentation lives in its repository (agentflow-public), so that card
+ * leaves the site.
  */
 const TOOLS = [
-  {title: 'SOGo 5', href: /\/docmakerai\/sogo5\/$/},
-  {title: 'SOGo 6', href: /\/docmakerai\/sogo6\/$/},
-  {title: 'openEduSuite', href: /\/docmakerai\/suite\/?$/},
-  {title: 'openSME-compose', href: /\/docmakerai\/opensme\/?$/},
-  {title: 'next.hessenbox', href: /\/docmakerai\/hessenbox\/?$/},
-  {title: 'thunderbird-archive', href: /\/docmakerai\/tbarch\/?$/},
+  {title: 'SOGo 5', path: 'sogo5/'},
+  {title: 'SOGo 6', path: 'sogo6/'},
+  {title: 'openEduSuite', path: 'suite/?'},
+  {title: 'openSME-compose', path: 'opensme/?'},
+  {title: 'next.hessenbox', path: 'hessenbox/?'},
+  {title: 'thunderbird-archive', path: 'tbarch/?'},
   {
     title: 'agentflow',
     href: /github\.com\/tobias-weiss-ai-xr\/agentflow-public\/?$/,
-    external: true,
   },
 ] as const;
 
-/** On-site targets keep the locale: German pages link to /docmakerai/de/….
- *  Works on the regex *source*, where slashes appear escaped (\/docmakerai\/). */
-const deHref = (href: RegExp): RegExp =>
-  new RegExp(href.source.replace('docmakerai\\/', 'docmakerai\\/de\\/'));
+type Tool = (typeof TOOLS)[number];
+const isExternal = (tool: Tool): boolean => 'href' in tool;
+
+/** Expected card href. On-site targets keep the locale (…/de/sogo5/). */
+const hrefOf = (tool: Tool, locale = ''): RegExp =>
+  'href' in tool ? tool.href : new RegExp(`${ROOT}${locale}${tool.path}$`);
+
+const toolCard = (page: import('@playwright/test').Page, tool: Tool) =>
+  page
+    .locator('.landing')
+    .getByRole('link', { name: tool.title, exact: true });
 
 test.describe('Homepage', () => {
-  test('root serves the project landing page (no redirect)', async ({ page }) => {
+  test('root serves the project landing page (no redirect)', async ({
+    page,
+  }) => {
     await page.goto('.');
-    await expect(page).toHaveURL(/docmakerai\/$/);
+    await expect(page).toHaveURL(test.info().project.use.baseURL as string);
     await expect(page.locator('.landing')).toBeVisible();
     // The root page speaks for the project, not for one documented tool.
     await expect(page).toHaveTitle(/DocMaker AI/);
@@ -55,41 +77,42 @@ test.describe('Homepage', () => {
 
     // No tool is the "main thing": the old nucleus framing is gone.
     await expect(landing.getByText(/nucleus/i)).toHaveCount(0);
-    const cards = landing.getByRole('list', { name: /documented tools/i }).getByRole('link');
+    const cards = landing
+      .getByRole('list', { name: /documented tools/i })
+      .getByRole('link');
     await expect(cards).toHaveCount(TOOLS.length);
   });
 
   for (const tool of TOOLS) {
     test(`landing page links to ${tool.title}`, async ({ page }) => {
       await page.goto('.');
-      const card = page
-        .locator('.landing')
-        .getByRole('link', { name: tool.title, exact: true });
+      const card = toolCard(page, tool);
       await expect(card).toBeVisible();
-      await expect(card).toHaveAttribute('href', tool.href);
-      if ('external' in tool && tool.external) {
+      await expect(card).toHaveAttribute('href', hrefOf(tool));
+      // Cards are labelled by their product name and carry a category.
+      await expect(card).toHaveAttribute('aria-labelledby', /^[a-z0-9]+-title$/);
+      if (isExternal(tool)) {
         await expect(card).toHaveAttribute('target', '_blank');
       } else {
-        // Every card is labelled by its product name and carries a category.
         await expect(card).not.toHaveAttribute('target', '_blank');
       }
     });
   }
 
   for (const tool of TOOLS) {
-    if ('external' in tool && tool.external) continue;
+    if (isExternal(tool)) continue;
     test(`${tool.title} card opens its documentation`, async ({ page }) => {
       await page.goto('.');
-      await page
-        .locator('.landing')
-        .getByRole('link', { name: tool.title, exact: true })
-        .click();
-      await expect(page).toHaveURL(tool.href);
+      await toolCard(page, tool).click();
+      await expect(page).toHaveURL(hrefOf(tool));
       await expect(page.locator('.theme-doc-markdown')).toBeVisible();
     });
   }
 
-  test('German landing page lists the same tools in German', async ({ page }) => {
+  test('German landing page lists the same tools in German', async ({
+    page,
+  }) => {
+    test.skip(ON_PREVIEW, 'PR previews are built with --locale en only');
     await page.goto('de/');
     await expect(page.locator('.landing')).toBeVisible();
     await expect(page.locator('html')).toHaveAttribute('lang', 'de');
@@ -105,12 +128,11 @@ test.describe('Homepage', () => {
       const card = cards.filter({
         has: page.getByRole('heading', { name: tool.title, exact: true }),
       });
-      await expect(card).toHaveAttribute(
-        'href',
-        'external' in tool && tool.external ? tool.href : deHref(tool.href),
-      );
+      await expect(card).toHaveAttribute('href', hrefOf(tool, 'de/'));
     }
-    await expect(landing.getByText(/nucleus|Kern dieses Projekts/i)).toHaveCount(0);
+    await expect(
+      landing.getByText(/nucleus|Kern dieses Projekts/i),
+    ).toHaveCount(0);
   });
 });
 
