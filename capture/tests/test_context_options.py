@@ -10,6 +10,8 @@ and stay switchable for a correctly configured instance.
 
 from __future__ import annotations
 
+import json
+
 import pytest
 
 import capture.run_screenshot_captures as mod
@@ -97,3 +99,22 @@ def test_chromium_args_rejects_bare_tokens(monkeypatch: pytest.MonkeyPatch) -> N
     )
     with pytest.raises(SystemExit, match=r"must start with '--'.*vhrz2392\.hrz\.uni-marburg\.de"):
         mod.chromium_args()
+
+
+def test_auth_init_script_targets_sogo_url_host(monkeypatch: pytest.MonkeyPatch) -> None:
+    # sogo6 ≥ bfa000b0a keeps its JWT in sessionStorage (per tab). The runner
+    # replays it into every new page — but only on the host the token belongs
+    # to, which is the hostname of SOGO_URL, not a hardcoded allowlist.
+    monkeypatch.setattr(mod, "SOGO_URL", "https://vhrz2392.hrz.uni-marburg.de:9443")
+    sogo_auth = '{"token":"eyJ.b.c"}'
+    script = mod.auth_init_script(sogo_auth)
+    assert 'location.hostname === "vhrz2392.hrz.uni-marburg.de"' in script
+    # the stored value is a JSON *string*, encoded once more for the JS literal
+    assert f"sessionStorage.setItem('sogo_auth', {json.dumps(sogo_auth)})" in script
+    for legacy in ("endsWith('.sogo.nu')", "=== 'localhost'", "=== '127.0.0.1'"):
+        assert legacy in script  # demov6 and the compose stack keep working
+
+
+def test_auth_init_script_default_host(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(mod, "SOGO_URL", "https://demov6.sogo.nu")
+    assert 'location.hostname === "demov6.sogo.nu"' in mod.auth_init_script("x")

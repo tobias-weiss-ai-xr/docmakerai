@@ -22,6 +22,7 @@ import shutil
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 from playwright.async_api import BrowserContext, Locator, Page, async_playwright
 
@@ -1054,18 +1055,30 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
     sogo_auth = await login_page.evaluate('() => sessionStorage.getItem("sogo_auth")')
     # Set up init script to inject auth token into every new page
     if sogo_auth:
-        escaped = json.dumps(sogo_auth)
-        await ctx.add_init_script(f"""
-            try {{
-                // SOGo-only: other origins (portal, RT, OpenCloud) must not
-                // see this key — it breaks their SPA hydration.
-                if (location.hostname.endsWith('.sogo.nu') || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {{
-                    sessionStorage.setItem('sogo_auth', {escaped});
-                }}
-            }} catch(e) {{}}
-        """)
+        await ctx.add_init_script(auth_init_script(sogo_auth))
     await login_page.close()
     return ctx
+
+
+def auth_init_script(sogo_auth: str) -> str:
+    """Init script replaying the login page's sessionStorage token into new pages.
+
+    sogo6 >= bfa000b0a keeps its JWT in ``sessionStorage`` (per tab) instead of
+    a cookie, so a fresh page would boot logged out. Only the host the token
+    was issued for — the hostname of ``SOGO_URL``, plus the historical dev
+    hosts — receives it: other origins visited from the same context must not
+    see the key (it breaks their SPA hydration).
+    """
+    host = urlparse(SOGO_URL).hostname or "localhost"
+    return f"""
+        try {{
+            // SOGo-only: other origins (portal, RT, OpenCloud) must not
+            // see this key — it breaks their SPA hydration.
+            if (location.hostname.endsWith('.sogo.nu') || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname === {json.dumps(host)}) {{
+                sessionStorage.setItem('sogo_auth', {json.dumps(sogo_auth)});
+            }}
+        }} catch(e) {{}}
+    """
 
 
 # ── Main ──
