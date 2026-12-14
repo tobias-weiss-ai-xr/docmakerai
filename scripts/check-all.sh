@@ -118,6 +118,43 @@ run_fast() {
     echo "!! accessibility/validate.py or suite docs targets not found — skipping"
   fi
 
+  # OpenSME + Thunderbird-Archive + versioned SOGo accessibility validation —
+  # the suite-only gate let opensme/tbarch/versioned accessibility regressions
+  # through; cover those corpora the same way.
+  if have python3 && [ -f accessibility/validate.py ] && \
+     [ -d "site/opensme-docs" ] && \
+     [ -d "site/tbarch-docs" ] && \
+     [ -d "site/versioned_docs/version-5" ] && \
+     [ -d "site/versioned_docs/version-6" ]; then
+    run_step "OpenSME accessibility validation (EN)" \
+      python3 accessibility/validate.py site/opensme-docs
+    run_step "OpenSME accessibility validation (DE)" \
+      python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs-opensme/current
+    run_step "Tbarch accessibility validation (EN)" \
+      python3 accessibility/validate.py site/tbarch-docs
+    run_step "Tbarch accessibility validation (DE)" \
+      python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs-tbarch/current
+    run_step "SOGo v5 accessibility validation (EN+DE)" \
+      sh -c 'python3 accessibility/validate.py site/versioned_docs/version-5 && python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs/version-5'
+    run_step "SOGo v6 accessibility validation (EN+DE)" \
+      sh -c 'python3 accessibility/validate.py site/versioned_docs/version-6 && python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs/version-6'
+  else
+    echo "!! accessibility/validate.py or opensme/tbarch/versioned docs targets not found — skipping"
+  fi
+
+  # EN/DE heading parity (OpenSME, Tbarch) — catch heading-count or missing-DE
+  # drift between the English trees and their German mirrors.
+  if have python3 && [ -f scripts/check_heading_parity.py ] && \
+     [ -d "site/opensme-docs" ] && \
+     [ -d "site/tbarch-docs" ]; then
+    run_step "OpenSME EN/DE heading parity" \
+      python3 scripts/check_heading_parity.py site/opensme-docs site/i18n/de/docusaurus-plugin-content-docs-opensme/current
+    run_step "Tbarch EN/DE heading parity" \
+      python3 scripts/check_heading_parity.py site/tbarch-docs site/i18n/de/docusaurus-plugin-content-docs-tbarch/current
+  else
+    echo "!! scripts/check_heading_parity.py or opensme/tbarch docs targets not found — skipping"
+  fi
+
   # Hessenbox internal link checker — catch broken relative paths before publishing
   if [ -f scripts/check_hessenbox_links.py ]; then
     run_step "Hessenbox internal link validation" \
@@ -130,6 +167,8 @@ run_fast() {
   if [ -f scripts/check_hessenbox_parity.py ]; then
     run_step "Hessenbox EN/DE parity validation" \
       python3 scripts/check_hessenbox_parity.py
+    run_step "Suite EN/DE heading parity" \
+      python3 scripts/check_heading_parity.py site/suite-docs site/i18n/de/docusaurus-plugin-content-docs-suite/current
   else
     echo "!! scripts/check_hessenbox_parity.py not found — skipping (ensure parity checker script exists)"
   fi
