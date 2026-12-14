@@ -1,5 +1,4 @@
 name: E2E Tests
-
 on:
   push:
     branches: [main]
@@ -13,56 +12,135 @@ on:
       - '.github/workflows/e2e.yml'
   workflow_dispatch:
 
+# Reading the CI run of the same commit (to wait for its build job) and
+# downloading that run's build artifact needs actions:read.
+permissions:
+  contents: read
+  actions: read
+
+# A new push to the same PR/branch supersedes the previous run.
+concurrency:
+  group: e2e-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     name: Run E2E Tests
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-
+    # PR runs may wait for the CI build job, which queues on a shared runner.
+    timeout-minutes: 45
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
-
       - name: Install dependencies
         working-directory: site
         # npm ci (lockfile-pinned), not bun install: a floating @playwright/test
         # breaks reproducibility — 1.63 surfaced the stale 'Docs' navbar claim.
         run: npm ci
-
       - name: Install Playwright browsers
         working-directory: site
         run: npx playwright install --with-deps
 
-      # The suite tests the LIVE site — if it races the Pages deploy of this
-      # same commit it fails on a half-updated site (seen twice: navbar links
-      # and dropdown visibility vanished mid-deploy). Wait for this commit's
-      # deploy workflow first; if no deploy ran, the live site is current.
-      - name: Wait for the Pages deploy of this commit
+      # ── Pull requests: test THIS commit's build ───────────────────────────
+      # The CI workflow (ci.yml) builds the full EN+DE site for every PR and
+      # uploads it as docusaurus-build-<sha>. Wait for that job (not the whole
+      # run: python-tests queues much longer on the shared runner), then serve
+      # the artifact locally and run the suite against it.
+      # Until 2026-12-14 PR runs tested the LIVE site instead — i.e. main — so
+      # every spec describing new page content was red on its own PR by design
+      # and only went green after merge (issue #36).
+      - name: Wait for the CI build of this commit
+        id: ci_build
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          repo="${{ github.repository }}"
-          sha="${{ github.sha }}"
-          ok=""
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
+          for i in $(seq 1 120); do
+            runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&event=pull_request&per_page=20" 2>/dev/null || echo '{}')
+            run_id=$(jq -r '[.workflow_runs[]? | select(.path == ".github/workflows/ci.yml")]
+                            | sort_by(.run_number) | last | .id // empty' <<<"$runs")
+            if [ -n "$run_id" ]; then
+              job=$(gh api "repos/$repo/actions/runs/$run_id/jobs?per_page=100" \
+                | jq -r '.jobs[] | select(.name == "Build Docusaurus Site") | "\(.status) \(.conclusion)"')
+              echo "CI build job (run $run_id): ${job:-not created yet}"
+              case "$job" in
+                "completed success")
+                  echo "run_id=$run_id" >> "$GITHUB_OUTPUT"
+                  exit 0
+                  ;;
+                completed*)
+                  echo "::error::CI 'Build Docusaurus Site' ended as '$job' — no build artifact to test (fork PRs skip the self-hosted jobs)."
+                  exit 1
+                  ;;
+              esac
+            else
+              echo "CI run for $HEAD_SHA not visible yet"
+            fi
+            sleep 15
+          done
+          echo "::error::CI 'Build Docusaurus Site' did not finish within 30 minutes"
+          exit 1
+
+      - name: Download the CI build artifact
+        if: github.event_name == 'pull_request'
+        uses: actions/download-artifact@v8
+        with:
+          name: docusaurus-build-${{ github.sha }}
+          path: site/build
+          run-id: ${{ steps.ci_build.outputs.run_id }}
+          github-token: ${{ github.token }}
+
+      # ── Pushes to main: test the LIVE site ────────────────────────────────
+      # The deploy of this commit races this run; a half-updated site failed
+      # the suite twice (navbar links and dropdowns vanished mid-deploy). Wait
+      # for this commit's deploy workflow first (authenticated: the earlier
+      # anonymous poll was rate-limited on PRs and never saw a state).
+      - name: Wait for the Pages deploy of this commit
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          repo="$GITHUB_REPOSITORY"
           for i in $(seq 1 40); do
-            state=$(curl -sf "https://api.github.com/repos/$repo/actions/runs?head_sha=$sha" \
-              | jq -r '[.workflow_runs[] | select(.path == ".github/workflows/deploy.yml")][0] | if . == null then "none" else "\(.status) \(.conclusion // "none")" end' \
-              || echo retry)
+            runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&per_page=20" 2>/dev/null || echo '{}')
+            state=$(jq -r '[.workflow_runs[]? | select(.path == ".github/workflows/deploy.yml")][0]
+                          | if . == null then "none" else "\(.status) \(.conclusion)"' <<<"$runs")
             echo "deploy state: $state"
             case "$state" in
-              "completed success"|"completed skipped"|"none") ok=1; break ;;
-              completed*) ok=0; break ;;
+              "completed success"|"completed skipped"|"none") exit 0 ;;
+              completed*) echo "::error::Pages deploy of $HEAD_SHA ended as '$state'"; exit 1 ;;
             esac
             sleep 15
           done
-          if [ "$ok" != "1" ]; then
-            echo "Pages deploy did not settle successfully in 10 minutes (state: $state)"
-            exit 1
-          fi
+          echo "::error::Pages deploy did not settle within 10 minutes (state: $state)"
+          exit 1
 
-      - name: Run Playwright tests on live site
+      - name: Run Playwright tests
         working-directory: site
-        run: npx playwright test
         env:
-          PLAYWRIGHT_BASE_URL: https://tobias-weiss-ai-xr.github.io/docmakerai/
+          # PRs: the downloaded build, served below. main / manual: live site.
+          PLAYWRIGHT_BASE_URL: ${{ github.event_name == 'pull_request'
+            && 'http://localhost:4173/docmakerai/'
+            || 'https://tobias-weiss-ai-xr.github.io/docmakerai/' }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            npx docusaurus serve --port 4173 --no-open > /tmp/serve.log 2>&1 &
+            SERVER_PID=$!
+            trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+            for i in $(seq 1 30); do
+              curl -sf -o /dev/null http://localhost:4173/docmakerai/ && break
+              sleep 1
+            done
+            curl -sf -o /dev/null http://localhost:4173/docmakerai/ || { cat /tmp/serve.log; exit 1; }
+            echo "serving site/build on :4173"
+          fi
+          npx playwright test
 
       - name: Upload test results
         if: always()
@@ -71,7 +149,6 @@ jobs:
           name: playwright-report
           path: site/playwright-report/
           retention-days: 7
-
       - name: Upload traces
         if: always()
         uses: actions/upload-artifact@v7
