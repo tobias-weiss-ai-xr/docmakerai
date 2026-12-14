@@ -21,31 +21,46 @@ und steuern, was diese sehen oder tun können.
 
 1. Klicken Sie oben in der Navigationsleiste auf **Kalender**
 2. Klicken Sie in der Kalenderliste auf das **Dreipunkt-Menü** (⋯) neben dem Kalender, den Sie freigeben möchten
-3. Wählen Sie **Freigaben…**
+3. Wählen Sie **Sharing Settings** — das Menü des Kalenders, nicht der Werkzeugleiste
 
-![Kalendereinstellungen mit Freigabeoptionen](./assets/01-calendar-settings.png)
+![Der Dialog Calendar Sharing mit den Berechtigungsstufen](./assets/calendar-share.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/calendar-share.mp4"
+  poster="/docmakerai/clips/calendar-share.png"
+  captions="/docmakerai/clips/calendar-share-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
+  alt="Kurzclip: Freigaben-Dialog eines Kalenders in SOGo 6 öffnen"
+  width="640"
+  height="400"
+/>
 
 Hinweis: Ihr Standardkalender trägt nicht den Namen „Persönlich", sondern das
 Account-Kürzel, das das Hochschulrechenzentrum individuell vergibt.
 
 ### Schritt 2: Person eintragen
 
-Im Freigaben-Dialog geben Sie direkt die Person ein, die die Freigabe erhalten soll:
+Im Dialog **Calendar Sharing** tragen Sie im Suchfeld unter **Add User** die
+Person ein, die die Freigabe erhalten soll:
 
 1. Beginnen Sie mit der Eingabe des Namens oder der E-Mail-Adresse der Person
 2. Wählen Sie sie aus der automatischen Vervollständigungsliste aus
 
 ### Schritt 3: Berechtigung festlegen
 
-Wählen Sie für die eingetragene Person die gewünschte Berechtigung — von reinem
-Ansehen bis zur Bearbeitungsberechtigung. Für die Zusammenarbeit in einem Team
-genügt in der Regel eine Berechtigung, die das Anzeigen sowie das Erstellen und
-Bearbeiten von Ereignissen erlaubt.
+Wählen Sie für die eingetragene Person die gewünschte Berechtigung aus der
+Berechtigungsliste — **No Access**, **View Date/Time**, **View All Details**
+(Voreinstellung), **Respond**, **Modify Own Events** oder **Modify All**. Für die
+Zusammenarbeit in einem Team genügt in der Regel eine Berechtigung, die das
+Anzeigen sowie das Erstellen und Bearbeiten von Ereignissen erlaubt
+(**Modify All**).
 
 ### Schritt 4: Freigabe bestätigen
 
-Speichern Sie die Freigabe. Die Person kann nun auf Ihren Kalender entsprechend
-der festgelegten Berechtigung zugreifen.
+Klicken Sie auf **Share**, um die Person hinzuzufügen. Sie erscheint in der
+Liste **Shared with** und kann nun auf Ihren Kalender entsprechend der
+festgelegten Berechtigung zugreifen. Schließen Sie den Dialog mit **Close**.
 
 ### Schritt 5: Überprüfen (Optional)
 
@@ -73,7 +88,7 @@ die Zugriff erhalten haben.
 
 ## Freigabe entfernen oder ändern
 
-Öffnen Sie erneut das **Dreipunkt-Menü** (⋯) neben dem Kalender und wählen Sie **Freigaben…**:
+Öffnen Sie erneut das **Dreipunkt-Menü** (⋯) neben dem Kalender und wählen Sie **Sharing Settings**:
 
 - **Ändern:** Passen Sie die Berechtigung der Person an
 - **Entfernen:** Entfernen Sie den Eintrag der Person aus der Freigabeliste
@@ -115,7 +130,7 @@ Diese Anwendung unterstützt die Tastaturnavigation. Keine Maus erforderlich.
 - `Tab` durch die Kalenderliste
 - Pfeiltasten (auf/ab) zum gewünschten Kalender
 - `Tab` zum **Dreipunkt-Menü** (⋯) daneben, `Eingabetaste` zum Öffnen
-- Pfeiltasten zu **Freigaben…**, `Eingabetaste`
+- Pfeiltasten zu **Sharing Settings**, `Eingabetaste`
 
 **Schritt 3: Person eintragen**
 - `Tab` zum Eingabefeld
@@ -144,7 +159,7 @@ Diese Anwendung unterstützt die Tastaturnavigation. Keine Maus erforderlich.
 | Ansage | Bedeutung | Aktion |
 |--------|-----------|--------|
 | „Kalender, Modulüberschrift“ | Kalenderliste geladen | Zur Freigabe-Dialognavigation beginnen |
-| „Freigaben…, Menüpunkt“ | Freigaben-Dialog öffnet sich | Person eintragen |
+| „Sharing Settings, Menüpunkt“ | Freigaben-Dialog öffnet sich | Person eintragen |
 | „Bearbeiten, AutoVervollständigung, Vorschläge verfügbar“ | Personensuchfeld aktiv | Kollegenname eingeben und aus Liste wählen |
 | „Ändern, ausgewählt“ | Berechtigungsstufe gesetzt | Stufe bestätigen oder ändern |
 | „Erfolgreich gespeichert“ | Freigabe übernommen | Freigabe ist aktiv – die Person informieren |

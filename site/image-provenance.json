@@ -45,12 +45,6 @@
       "origin": "live-capture",
       "note": "Real SOGo 5 live re-capture from the dedicated sogo5-capture stack on vhrz2392 (SOGo 5.12.9 nightwing accessibility image, LDAP/Postgres, port 8085). Distinct-state framing per duplicate gate. Freebusy grids render without busy bars: this build's freebusy.ifb/ajaxRead page-action 500s (upstream demo returns 200)."
     },
-    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/00-login-page.png": {
-      "kind": "sogo5-mockup",
-      "origin": "original-site",
-      "waived": true,
-      "note": "KNOWN GAP (T5.3 backlog): SOGo-5 mockup still wired into a v6 doc; replace when a live SOGo-6 capture exists"
-    },
     "i18n/de/docusaurus-plugin-content-docs/version-6/assets/01-calendar-create-view.png": {
       "kind": "sogo5-mockup",
       "origin": "original-site",
@@ -58,12 +52,6 @@
       "note": "KNOWN GAP (T5.3 backlog): SOGo-5 mockup still wired into a v6 doc; replace when a live SOGo-6 capture exists"
     },
     "i18n/de/docusaurus-plugin-content-docs/version-6/assets/01-calendar-recurring-view.png": {
-      "kind": "sogo5-mockup",
-      "origin": "original-site",
-      "waived": true,
-      "note": "KNOWN GAP (T5.3 backlog): SOGo-5 mockup still wired into a v6 doc; replace when a live SOGo-6 capture exists"
-    },
-    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/01-calendar-settings.png": {
       "kind": "sogo5-mockup",
       "origin": "original-site",
       "waived": true,
@@ -197,12 +185,6 @@
       "origin": "live-capture",
       "note": "Real SOGo 5.8 live capture from the docker demo stack (SOGo 5 + Stalwart mail, German/English UI)"
     },
-    "versioned_docs/version-6/assets/00-login-page.png": {
-      "kind": "sogo5-mockup",
-      "origin": "original-site",
-      "waived": true,
-      "note": "KNOWN GAP (T5.3 backlog): SOGo-5 mockup still wired into a v6 doc; replace when a live SOGo-6 capture exists"
-    },
     "versioned_docs/version-6/assets/01-calendar-create-view.png": {
       "kind": "sogo5-mockup",
       "origin": "original-site",
@@ -210,12 +192,6 @@
       "note": "KNOWN GAP (T5.3 backlog): SOGo-5 mockup still wired into a v6 doc; replace when a live SOGo-6 capture exists"
     },
     "versioned_docs/version-6/assets/01-calendar-recurring-view.png": {
-      "kind": "sogo5-mockup",
-      "origin": "original-site",
-      "waived": true,
-      "note": "KNOWN GAP (T5.3 backlog): SOGo-5 mockup still wired into a v6 doc; replace when a live SOGo-6 capture exists"
-    },
-    "versioned_docs/version-6/assets/01-calendar-settings.png": {
       "kind": "sogo5-mockup",
       "origin": "original-site",
       "waived": true,
@@ -251,7 +227,8 @@
     },
     "versioned_docs/version-6/assets/calendar-ical.png": {
       "kind": "sogo6-live",
-      "origin": "live-pipeline"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "versioned_docs/version-6/assets/calendar-recurring.png": {
       "kind": "sogo6-live",
@@ -260,7 +237,8 @@
     },
     "versioned_docs/version-6/assets/calendar-share.png": {
       "kind": "sogo6-live",
-      "origin": "live-pipeline"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "versioned_docs/version-6/assets/calendar-subscribe.png": {
       "kind": "sogo6-live",
@@ -284,7 +262,8 @@
     },
     "versioned_docs/version-6/assets/contacts-import-export.png": {
       "kind": "sogo6-live",
-      "origin": "live-pipeline"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "versioned_docs/version-6/assets/freebusy.png": {
       "kind": "sogo6-live",
@@ -322,7 +301,8 @@
     },
     "versioned_docs/version-6/assets/mail-reply-forward-delete.png": {
       "kind": "sogo6-live",
-      "origin": "live-pipeline"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "versioned_docs/version-6/assets/mail-signatures.png": {
       "kind": "sogo6-live",
@@ -1011,8 +991,8 @@
     },
     "docs/assets/calendar-ical.png": {
       "kind": "sogo6-live",
-      "origin": "live-capture",
-      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "docs/assets/calendar-recurring.png": {
       "kind": "sogo6-live",
@@ -1021,8 +1001,8 @@
     },
     "docs/assets/calendar-share.png": {
       "kind": "sogo6-live",
-      "origin": "live-capture",
-      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "docs/assets/calendar-subscribe.png": {
       "kind": "sogo6-live",
@@ -1046,8 +1026,8 @@
     },
     "docs/assets/contacts-import-export.png": {
       "kind": "sogo6-live",
-      "origin": "live-capture",
-      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "docs/assets/freebusy.png": {
       "kind": "sogo6-live",
@@ -1086,8 +1066,8 @@
     },
     "docs/assets/mail-reply-forward-delete.png": {
       "kind": "sogo6-live",
-      "origin": "live-capture",
-      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "docs/assets/mail-signatures.png": {
       "kind": "sogo6-live",
@@ -1112,6 +1092,41 @@
       "kind": "sogo6-live",
       "origin": "live-pipeline",
       "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "versioned_docs/version-6/assets/login-page.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/mail-reply-forward-delete.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/contacts-import-export.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/calendar-ical.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/calendar-share.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "i18n/de/docusaurus-plugin-content-docs/version-6/assets/login-page.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
+    },
+    "docs/assets/login-page.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline",
+      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     }
   }
 }

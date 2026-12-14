@@ -23,9 +23,10 @@ Share your calendar with others by exporting it as an iCal file, or import calen
 
 In the sidebar navigation on the left, click **Calendar** to open the calendar view.
 
-### Step 2: Access Calendar Settings
+### Step 2: Open the Calendar's Three-Dot Menu
 
-Click the **Settings** gear icon in the calendar toolbar.
+Click the **three-dot menu** (⋯) next to the calendar in the calendar list —
+each calendar has its own menu with the link, import and export actions.
 
 ![Calendar settings and iCal export in SOGo 5](./assets/calendar-ical.png)
 
@@ -39,10 +40,9 @@ The calendar settings panel displays export options:
 
 ### Step 4: Import a Calendar
 
-1. Click the **Import** button in the calendar settings
-2. Select the `.ics` file you want to import
-3. Choose the target calendar for the import
-4. Click **Import** to begin
+1. Choose **Import Calendar** in the three-dot menu of the target calendar
+2. Click **Choose .ics file** and select the file you want to import
+3. Click **Import Calendar** to start the import
 
 :::info
 iCal (`.ics`) is a standard calendar file format supported by most calendar applications including Google Calendar, Microsoft Outlook, and Apple Calendar.
@@ -72,7 +72,7 @@ You can share your calendar by providing the iCal URL:
 
 | Issue | Possible Cause | Solution |
 |-------|---------------|----------|
-| Import button not visible | Calendar sharing not enabled | Contact your administrator to enable sharing |
+| Import Calendar not visible | You opened the wrong menu | Use the three-dot menu (⋯) of a calendar in the calendar list — not the toolbar |
  | Import fails | Invalid `.ics` file format | Verify the file opens in a calendar application first |
 | Export file is empty | Calendar has no events | Add events to the calendar before exporting |
 ## Accessibility

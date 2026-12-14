@@ -959,6 +959,136 @@ async def record_mail_folder_management(context: BrowserContext) -> Path | None:
 # sogo-mail-reply-forward-delete docs page is SOGo 5 content.
 
 
+async def _sidebar_item_menu(page, what: str) -> tuple[Locator, Locator]:
+    """Open the ⋯ menu next to the FIRST list item in the module sidebar.
+
+    sogo6-ui bfa000b0a has no module-wide toolbar menu: Import, Export,
+    Links and Sharing live in a per-item menu next to each address book or
+    calendar in the sidebar (probed 2026-12-15 on the vhrz2392 stack).
+    Returns the open menu and the sidebar row it belongs to (so the figure
+    shows WHICH address book / calendar the menu acts on)."""
+    btn = page.locator('[class*="sidebar"] [aria-haspopup="menu"]').first
+    await require(btn, what)
+    await btn.click()
+    await page.wait_for_timeout(500)
+    menu = page.locator('[role="menu"]').last
+    await require(menu, f"{what} — menu opened")
+    return menu, btn.locator("xpath=..")
+
+
+async def record_mail_reply_forward_delete(context: BrowserContext) -> Path | None:
+    """Message opened: toolbar with delete / reply / reply all / forward.
+
+    The icons carry stable data-testid hooks (mail-action-btn-*), no text —
+    the figure is what names them for readers."""
+    rec = ScreenshotRecorder("mail-reply-forward-delete", SCREENSHOT_DIR)
+    page = await rec.start(context)
+    await navigate_to_module(page, "mail")
+    await dismiss_hints(page)
+
+    msg = page.locator('main div[role="button"]').first
+    await require(msg, "Message in inbox")
+    await msg.click()
+    await page.wait_for_timeout(1200)
+    # The list toolbar carries its own, hover-only mail-action-btn-delete —
+    # a hidden first match would stall require(); :visible selects the
+    # reading pane's button.
+    actions = {}
+    for key in ("delete", "reply", "reply-all", "forward"):
+        loc = page.locator(f'[data-testid="mail-action-btn-{key}"]:visible')
+        await require(loc, f"toolbar button: {key}")
+        actions[key] = loc
+    await actions["reply"].hover()
+    await page.wait_for_timeout(400)
+    return await rec.capture(
+        page,
+        "Open message: delete, reply, reply all and forward in the toolbar",
+        scope=[actions["delete"], actions["reply"], actions["forward"]],
+    )
+
+
+async def record_contacts_import_export(context: BrowserContext) -> Path | None:
+    """Address book ⋯ menu open: Import and Export entries."""
+    rec = ScreenshotRecorder("contacts-import-export", SCREENSHOT_DIR)
+    page = await rec.start(context)
+    await navigate_to_module(page, "contacts")
+    await dismiss_hints(page)
+    menu, row = await _sidebar_item_menu(page, "Address book menu (⋯ next to the address book)")
+    await require(menu.get_by_role("menuitem", name="Import", exact=True), "menu item Import")
+    await require(menu.get_by_role("menuitem", name="Export", exact=True), "menu item Export")
+    return await rec.capture(page, "Address book menu: Import and Export", scope=[menu, row])
+
+
+async def record_calendar_ical(context: BrowserContext) -> Path | None:
+    """Calendar ⋯ menu open: Import Calendar / Export Calendar (and the link entry)."""
+    rec = ScreenshotRecorder("calendar-ical", SCREENSHOT_DIR)
+    page = await rec.start(context)
+    await navigate_to_module(page, "calendar")
+    await dismiss_hints(page)
+    menu, row = await _sidebar_item_menu(page, "Calendar menu (⋯ next to the calendar)")
+    await require(
+        menu.get_by_role("menuitem", name="Import Calendar", exact=True),
+        "menu item Import Calendar",
+    )
+    await require(
+        menu.get_by_role("menuitem", name="Export Calendar", exact=True),
+        "menu item Export Calendar",
+    )
+    return await rec.capture(
+        page, "Calendar menu: Import Calendar and Export Calendar", scope=[menu, row]
+    )
+
+
+async def record_calendar_share(context: BrowserContext) -> Path | None:
+    """Sharing Settings dialog with the permission list open.
+
+    Probed levels (bfa000b0a): No Access, View Date/Time, View All Details,
+    Respond, Modify Own Events, Modify All."""
+    rec = ScreenshotRecorder("calendar-share", SCREENSHOT_DIR)
+    page = await rec.start(context)
+    await navigate_to_module(page, "calendar")
+    await dismiss_hints(page)
+    menu, _row = await _sidebar_item_menu(page, "Calendar menu (⋯ next to the calendar)")
+    item = menu.get_by_role("menuitem", name="Sharing Settings", exact=True)
+    await require(item, "menu item Sharing Settings")
+    await item.click()
+    dlg = page.locator("[role='dialog']").last
+    await require(dlg.get_by_text("Calendar Sharing"), "Calendar Sharing dialog")
+    perm = dlg.locator('[role="combobox"]').first
+    await require(perm, "permission selector")
+    await perm.click()
+    await page.wait_for_timeout(600)
+    opts = page.locator('[role="option"]')
+    await require(opts.nth(3), "permission levels")
+    return await rec.capture(
+        page,
+        "Calendar Sharing: add a user, then choose the permission",
+        scope=[dlg, opts.first, opts.last],
+    )
+
+
+async def record_login_page(context: BrowserContext) -> Path | None:
+    """The login page itself (anonymous context): email step, address typed.
+
+    Replaces the SOGo-5 mockup that was wired into the v6 login docs."""
+    rec = ScreenshotRecorder("login-page", SCREENSHOT_DIR)
+    page = await rec.start(context)
+    global VIDEO_START
+    await resilient_goto(
+        page,
+        SOGO_URL + "/en/auth/login",
+        wait_selector="input[type='email'], input[type='password']",
+    )
+    VIDEO_START = time.monotonic()
+    await _clear_overlays(page)
+    email = page.locator("input[type='email']")
+    await require(email, "Email field on the login page")
+    await email.click()
+    await email.fill(USERNAME)
+    await page.wait_for_timeout(500)
+    return await rec.capture(page, "Login: enter your email address, then continue")
+
+
 async def record_password_change(context: BrowserContext) -> Path | None:
     """Password change: Security settings page with password fields filled."""
     rec = ScreenshotRecorder("password-change", SCREENSHOT_DIR)
@@ -1023,15 +1153,11 @@ def context_options(video_dir=None) -> dict:
     return kwargs
 
 
-async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext:
-    global VIDEO_T0
-    ctx = await browser.new_context(**context_options(video_dir))
-    if ENV_INTERCEPT:
-        await ctx.route("**/env", _env_intercept)
-    # Inject a visible cursor overlay so headless recordings show the
-    # mouse pointer (Playwright's headless Chromium draws none by default).
-    await ctx.add_init_script(
-        """
+# Workflows that must run WITHOUT a session (the login page itself); the
+# worker picks setup_anonymous_context for these (matched by workflow stem).
+ANON_WORKFLOWS = {"login-page"}
+
+_CURSOR_OVERLAY_JS = """
         (() => {
           if (window.__docmakerCursor) return;
           window.__docmakerCursor = true;
@@ -1046,7 +1172,31 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
           }, true);
         })();
         """
-    )
+
+
+async def new_context(browser, video_dir=None) -> BrowserContext:
+    """Context shared by the login check, anonymous and authenticated workflows:
+    viewport/locale/CSP options, env intercept and the visible cursor overlay."""
+    ctx = await browser.new_context(**context_options(video_dir))
+    if ENV_INTERCEPT:
+        await ctx.route("**/env", _env_intercept)
+    # Inject a visible cursor overlay so headless recordings show the
+    # mouse pointer (Playwright's headless Chromium draws none by default).
+    await ctx.add_init_script(_CURSOR_OVERLAY_JS)
+    return ctx
+
+
+async def setup_anonymous_context(browser, video_dir=None) -> BrowserContext:
+    """No session: for the login page itself (ANON_WORKFLOWS)."""
+    global VIDEO_T0
+    ctx = await new_context(browser, video_dir)
+    VIDEO_T0 = time.monotonic()
+    return ctx
+
+
+async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext:
+    global VIDEO_T0
+    ctx = await new_context(browser, video_dir)
     VIDEO_T0 = time.monotonic()
     # Log in on an initial page to establish session cookies in the context
     login_page = await ctx.new_page()
@@ -1102,6 +1252,11 @@ WORKFLOWS = [
     ("global-search", "record_global_search"),
     ("mail-read", "record_mail_read"),
     ("mail-folder-management", "record_mail_folder_management"),
+    ("mail-reply-forward-delete", "record_mail_reply_forward_delete"),
+    ("contacts-import-export", "record_contacts_import_export"),
+    ("calendar-ical", "record_calendar_ical"),
+    ("calendar-share", "record_calendar_share"),
+    ("login-page", "record_login_page"),
     ("password-change", "record_password_change"),
     ("tasks-add", "record_tasks_add"),
     ("sso-login", "record_sso_login"),

@@ -23,23 +23,32 @@ Share your calendar with others by exporting it as an iCal file, or import calen
 
 In the sidebar navigation on the left, click **Calendar** to open the calendar view.
 
-### Step 2: Access Calendar Settings
+### Step 2: Open the Calendar's Three-Dot Menu
 
-Click the **three-dot menu** (⋯) in the calendar toolbar.
+Click the **three-dot menu** (⋯) next to the calendar in the calendar list —
+each calendar has its own menu with the link, import and export actions.
 
-![Calendar settings and iCal export in SOGo 6](./assets/calendar-ical.png)
+![The three-dot menu of a calendar with the Get Calendar Link, Import Calendar and Export Calendar actions](./assets/calendar-ical.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/calendar-ical.mp4"
+  poster="/docmakerai/clips/calendar-ical.png"
+  captions="/docmakerai/clips/calendar-ical.vtt"
+  alt="Short clip: opening the three-dot menu of a calendar in SOGo 6"
+  width="640"
+  height="400"
+/>
 
 ### Step 3: Export Your Calendar
 
-1. Open the settings of the desired calendar via the three-dot menu
-2. Choose the export option — the calendar is downloaded as an `.ics` (iCal) file
+1. Choose **Export Calendar** in the calendar's three-dot menu
+2. The calendar is downloaded as an `.ics` (iCal) file
 
 ### Step 4: Import a Calendar
 
-1. Click the **Import** button in the calendar settings
-2. Select the `.ics` file you want to import
-3. Choose the target calendar for the import
-4. Click **Import** to begin
+1. Choose **Import Calendar** in the three-dot menu of the target calendar
+2. Click **Choose .ics file** and select the file you want to import
+3. Click **Import Calendar** to start the import
 
 :::info
 iCal (`.ics`) is a standard calendar file format supported by most calendar applications including Google Calendar, Microsoft Outlook, and Apple Calendar.
@@ -47,11 +56,8 @@ iCal (`.ics`) is a standard calendar file format supported by most calendar appl
 
 ## Import Options
 
-| Option | Description | Use When |
-|--------|--------------|---------|
-| **Add all events** | Imports all events from the file | First-time import |
-| **Merge duplicates** | Skips events with same date and title | Update existing calendar |
-| **Update existing** | Replaces events with matching times | Refreshing a shared calendar |
+The import dialog has no options to configure: the events from the chosen
+`.ics` file are imported into the calendar whose menu you used.
 
 :::warning
 Importing a calendar with hundreds of events may take several minutes. Do not close the page while the import is processing.
@@ -61,15 +67,15 @@ Importing a calendar with hundreds of events may take several minutes. Do not cl
 
 To subscribe to your calendar from another application (e.g., on your phone), you need the calendar URL:
 
-1. Open the settings of the desired calendar via the three-dot menu
-2. You will find the calendar URL there under **Links to this calendar** — not in the export dialog
+1. Open the **three-dot menu** (⋯) of the desired calendar
+2. Choose **Get Calendar Link** — the dialog shows the subscription URL (it is not in the export dialog)
 3. Share the URL with others; they can use it to subscribe to your calendar in their own application
 
 ## Troubleshooting
 
 | Issue | Possible Cause | Solution |
 |-------|---------------|----------|
-| Import button not visible | Calendar sharing not enabled | Contact your administrator to enable sharing |
+| Import Calendar not visible | You opened the wrong menu | Use the three-dot menu (⋯) of a calendar in the calendar list — not the toolbar |
  | Import fails | Invalid `.ics` file format | Verify the file opens in a calendar application first |
 | Export file is empty | Calendar has no events | Add events to the calendar before exporting |
 ## Accessibility

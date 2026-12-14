@@ -18,13 +18,29 @@ Nach dem Lesen einer E-Mail können Sie darauf antworten, sie an andere weiterle
 
 ### Schritt 1: E-Mail auswählen
 
-Klicken Sie auf die E-Mail, auf die Sie antworten möchten.
+Klicken Sie auf die E-Mail, auf die Sie antworten möchten — sie öffnet sich im
+Lesebereich.
+
+![Die Symbolleiste über einer geöffneten Nachricht mit Antworten, Weiterleiten und Löschen](./assets/mail-reply-forward-delete.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/mail-reply-forward-delete.mp4"
+  poster="/docmakerai/clips/mail-reply-forward-delete.png"
+  captions="/docmakerai/clips/mail-reply-forward-delete-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
+  alt="Kurzclip: Nachricht im Posteingang öffnen und die Symbolleiste mit Antworten, Weiterleiten und Löschen"
+  width="640"
+  height="400"
+/>
 
 ### Schritt 2: Auf Antworten klicken
 
-Klicken Sie auf das Symbol **Antworten** in der Symbolleiste des E-Mail-Viewers.
+Klicken Sie auf das Symbol **Reply** in der Symbolleiste über der geöffneten
+Nachricht.
 
-Der Antwort-Editor öffnet sich mit vorausgefülltem Empfänger und Betreff.
+Der Antwort-Editor öffnet sich unterhalb der Nachricht mit vorausgefülltem
+Empfänger und Betreff (beginnt mit "RE:") und der Original-Nachricht als Zitat.
 
 ### Schritt 3: Schreiben und Senden
 
@@ -38,7 +54,11 @@ Klicken Sie auf die E-Mail, die Sie weiterleiten möchten.
 
 ### Schritt 2: Auf Weiterleiten klicken
 
-Klicken Sie auf das Symbol **Weiterleiten**.
+Klicken Sie auf das Symbol **Forward** in der Symbolleiste über der geöffneten
+Nachricht.
+
+Der Weiterleitungs-Editor öffnet sich unterhalb der Nachricht mit vorausgefülltem
+Betreff (beginnt mit "FWD:") und der Original-Nachricht als zitiertem Block.
 
 ### Schritt 3: Empfänger hinzufügen
 
@@ -57,7 +77,8 @@ Klicken Sie auf das **Löschen**-Symbol (Papierkorb).
 Die E-Mail wird in den Ordner **Papierkorb** verschoben.
 
 :::tip
-Um eine E-Mail endgültig zu löschen, leeren Sie den Papierkorb, indem Sie auf das Dreipunkt-Menü (⋯) daneben klicken und „Papierkorb leeren" auswählen.
+Um eine E-Mail endgültig zu löschen, öffnen Sie das **Dreipunkt-Menü** (⋯) des
+Ordners Papierkorb in der Seitenleiste und wählen Sie **Empty folder**.
 :::
 
 ## Tastenkombinationen
@@ -69,14 +90,14 @@ Um eine E-Mail endgültig zu löschen, leeren Sie den Papierkorb, indem Sie auf 
 | Weiterleiten | `Tab` zu Weiterleiten, dann `Enter` |
 
 :::warning
-Löschaktionen verschieben E-Mails in den Papierkorb. Zum Wiederherstellen wählen Sie den Papierkorb aus und ziehen die E-Mail zurück in den Posteingang.
+Löschaktionen verschieben E-Mails in den Papierkorb. Zum Wiederherstellen öffnen Sie den Papierkorb, öffnen die Nachricht und verschieben sie über das Ordner-Menü in der Symbolleiste zurück in den Posteingang.
 :::
 
 ## Fehlerbehebung
 
 | Problem | Mögliche Ursache | Lösung |
 |---------|-----------------|--------|
-| Antworten/Weiterleiten-Symbol nicht sichtbar | E-Mail-Text bereits geöffnet | Schließen Sie das Verfassen-Fenster und versuchen Sie es erneut |
+| Antworten/Weiterleiten-Symbol nicht sichtbar | Keine Nachricht geöffnet | Klicken Sie zuerst auf eine Nachricht — die Symbolleiste sitzt über der geöffneten Nachricht |
 | E-Mail nach Löschen nicht im Papierkorb | Papierkorb voll | Leeren Sie zuerst den Papierkorb |
 | Antwort kommt zurück | Ungültige Empfänger-E-Mail | Überprüfen Sie, ob die E-Mail-Adresse korrekt ist |
 
