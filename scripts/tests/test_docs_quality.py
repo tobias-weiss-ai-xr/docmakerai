@@ -13,7 +13,6 @@ Catches, before they ship again:
 """
 
 import json
-import os
 import re
 from pathlib import Path
 
@@ -34,16 +33,9 @@ DOC_DIRS = [
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-hessenbox" / "current",
     SITE / "tbarch-docs",
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-tbarch" / "current",
+    SITE / "docs",
+    SITE / "i18n" / "de" / "docusaurus-plugin-content-docs" / "current",
 ]
-
-# The unpublished next-version tree (site/docs) is opt-in until its known
-# backlog is cleared and it is wired in unconditionally; automation sets
-# DOCS_QUALITY_CURRENT=1 to run the same rules against it.
-if os.environ.get("DOCS_QUALITY_CURRENT"):
-    DOC_DIRS += [
-        SITE / "docs",
-        SITE / "i18n" / "de" / "docusaurus-plugin-content-docs" / "current",
-    ]
 DE_DIRS = [d for d in DOC_DIRS if "i18n" in str(d)]
 
 # ROADMAP.md is English meta-content about the docs site, not SOGo docs

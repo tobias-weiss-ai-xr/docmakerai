@@ -122,6 +122,7 @@ run_fast() {
   # the suite-only gate let opensme/tbarch/versioned accessibility regressions
   # through; cover those corpora the same way.
   if have python3 && [ -f accessibility/validate.py ] && \
+     [ -d "site/docs" ] && \
      [ -d "site/opensme-docs" ] && \
      [ -d "site/tbarch-docs" ] && \
      [ -d "site/versioned_docs/version-5" ] && \
@@ -138,6 +139,8 @@ run_fast() {
       sh -c 'python3 accessibility/validate.py site/versioned_docs/version-5 && python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs/version-5'
     run_step "SOGo v6 accessibility validation (EN+DE)" \
       sh -c 'python3 accessibility/validate.py site/versioned_docs/version-6 && python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs/version-6'
+    run_step "SOGo next-version accessibility validation (EN+DE)" \
+      sh -c 'python3 accessibility/validate.py site/docs && python3 accessibility/validate.py site/i18n/de/docusaurus-plugin-content-docs/current'
   else
     echo "!! accessibility/validate.py or opensme/tbarch/versioned docs targets not found — skipping"
   fi
