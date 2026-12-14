@@ -71,3 +71,14 @@ hard config error.
 
 The blobs **cannot** be recovered — not by anyone. Keep offline copies of the
 key; it is the only recovery path for the archive.
+
+## Accessibility
+
+- Everything on this page happens in Thunderbird's own dialogs and menus:
+  `Tab` moves between fields and buttons, `Enter` confirms, `Escape` cancels.
+- If you lose your orientation, press `Ctrl+Home` (German keyboards:
+  `Strg+Pos1`) to return to the top of the page.
+- **High contrast and dark mode:** contrast and dark themes come from the
+  operating system or browser — Windows `Win+Ctrl+C`, macOS *Increase contrast*,
+  or a browser extension such as Dark Reader. If the app offers its own dark
+  theme, switch it in its settings; the navigation described above still applies.
