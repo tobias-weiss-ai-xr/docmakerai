@@ -23,16 +23,16 @@ sender identities (e.g., work vs. personal email).
 
 ### Step 1: Open Settings
 
-1. Click the **gear icon** ⚙ (Settings) in the top toolbar
+1. Click the **three-dot menu** (⋯) (Settings) in the top toolbar
 2. Select **Mail** → **Signatures**
 
-![Mail signatures settings](./assets/01-mail-signatures.png)
+![Mail signatures settings](./assets/mail-signatures.png)
 
 ### Step 2: Add a New Signature
 
 Click **Add Signature** or the **+** button.
 
-![Mail signatures settings](./assets/01-mail-signatures.png)
+![Mail signatures settings](./assets/mail-signatures.png)
 
 ### Step 3: Write Your Signature
 
@@ -152,17 +152,16 @@ SOGo 5 supports full keyboard navigation for managing signatures and identities.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|--------------------------------------|------------------------------|
-| Open Settings | `Alt+S` or `Tab` to gear icon, `Enter` | Top toolbar |
+| Open Settings | `Tab` to gear icon, `Enter` | Top toolbar |
 | Navigate to Mail section | `Tab` through settings sidebar | Arrow keys to Mail option |
-| Navigate to Signatures | `Tab` or arrow keys to Signatures link | Under Mail settings |
-| Navigate to Identities | `Tab` or arrow keys to Identities link | Under Mail settings |
-| Add new signature | `Tab` to Add Signature button, `Enter` | Opens signature editor |
-| Focus signature name field | `Tab` | First field in editor |
+| Navigate to IMAP Accounts | `Tab` or arrow keys to IMAP Accounts link | Under Mail settings |
+| Add new identity | `Tab` to New Identity button, `Enter` | Opens identity editor |
+| Focus name field | `Tab` | First field in editor |
 | Focus signature text area | `Tab` | Body of the signature |
-| Save changes | `Tab` to Save button, `Enter` or `Ctrl+S` | Applies settings |
-| Insert signature in compose | `Alt+I` or `Tab` to Signature button | In compose toolbar |
-| Switch sender identity | `Tab` or `Shift+Tab` to From dropdown | In compose window |
-| Delete signature | `Tab` to delete / remove button, `Enter` | Confirm deletion |
+| Switch to General tab | `Tab` to General tab, `Enter` | Placement options live here |
+| Save changes | `Tab` to Save button, `Enter` | Applies settings |
+| Switch sender identity | `Tab` to the X in the From field, `Enter` | In compose window; the identity list opens above |
+| Delete identity | `Tab` to delete / remove button, `Enter` | Confirm deletion |
 | Close settings | `Escape` | Returns to main interface |
 
 ### Screen Reader Workflow
@@ -174,36 +173,31 @@ SOGo 5 supports full keyboard navigation for managing signatures and identities.
 2. `Enter` to open settings
 3. You should hear: "Settings menu"
 
-**Step 2: Navigate to Mail → Signatures**
+**Step 2: Navigate to Mail → IMAP Accounts**
 1. `Tab` through the settings sidebar to "Mail" option
 2. `Enter` to expand Mail options
-3. Arrow keys or `Tab` to "Signatures" link
-4. `Enter` to open signature management
-5. You should hear: "Mail Signatures"
+3. Arrow keys or `Tab` to "IMAP Accounts" link
+4. `Enter` to open the account list
+5. You should hear: "IMAP Accounts"
 
-**Step 3: Add a New Signature**
-1. `Tab` to "Add Signature" or "+" button
-2. `Enter` to create new signature
-3. You should hear: "Add Signature, dialog" or "New signature, edit"
+**Step 3: Open Your Account and Add a New Identity**
+1. `Tab` to your email account in the list, `Enter` to open it
+2. `Tab` to the "New Identity" button, `Enter`
+3. You should hear: "New Identity, dialog" or similar
 
 **Step 4: Name and Write Your Signature**
-1. `Tab` to the signature name field
+1. `Tab` to the name field
 2. Type a name (e.g., "Professional")
 3. `Tab` to the signature text area
 4. Type your signature content (name, title, contact info)
 5. You should hear: "Name, edit" then "Signature, content editable"
 
-**Step 5: Set Signature Placement**
-1. `Tab` to placement dropdown
-2. Arrow keys to select option: "Append to new messages only", "Append to all messages", or "No automatic insertion"
-3. You should hear: "Placement, combo box, [selected option]"
+**Step 5: Set the Signature Placement**
+1. `Tab` to the **General** tab of the identity and open it
+2. There, choose whether and where the signature is inserted automatically
+3. You should hear: "General, tab"
 
-**Step 6: Set as Default (Optional)**
-1. `Tab` to default signature dropdown if available
-2. Arrow keys to select your preferred default
-3. You should hear: "Default signature, combo box"
-
-**Step 7: Save the Signature**
+**Step 6: Save the Identity**
 1. `Tab` to the "Save" button
 2. `Enter` to apply changes
 3. You should hear: "Signature saved" or "Mail Preferences Saved"
@@ -214,19 +208,20 @@ SOGo 5 supports full keyboard navigation for managing signatures and identities.
 1. From inbox, press `c` or `Tab` to Compose button, `Enter`
 
 **Step 2: Change From Address**
-1. `Tab` backwards (`Shift+Tab`) from To field to locate the From field
-2. You should hear: "From, combo box, [current address]"
-3. `Enter` or arrow keys to expand dropdown
-4. Arrow keys to select different identity
-5. `Enter` to confirm selection
-6. You should hear: "From, [selected identity]"
+1. `Tab` to the From field
+2. You should hear: "From, [current address]"
+3. `Tab` to the **X** next to your email address and press `Enter`
+4. The list of available identities opens above it
+5. Arrow keys to select a different identity
+6. `Enter` to confirm selection
+7. You should hear: "From, [selected identity]"
 
 **Common Screen Reader Announcements:**
 
 | Announcement | Meaning | Action |
 |-------------------------------|----------------------|-----------------|
-| "Mail Signatures, heading" | Signature settings page loaded | Proceed to add or edit signatures |
-| "Add Signature, button" | Create new signature | Press Enter to start |
+| "IMAP Accounts, heading" | Account/identity settings loaded | Proceed to add or edit identities |
+| "New Identity, button" | Create new identity with its own signature | Press Enter to start |
 | "Signature, edit" | Signature text area focused | Type your signature content |
 | "Placement, combo box" | Signature insertion mode | Arrow keys to choose option |
 | "Save, button" | Changes ready to apply | Press Enter to save |
@@ -234,9 +229,17 @@ SOGo 5 supports full keyboard navigation for managing signatures and identities.
 | "From, combo box" | Sender identity selector | Arrow keys to change identity |
 | "Delete signature, button" | Remove this signature | Press Enter, confirm |
 
+### Visual Content Descriptions
+
+**mail-signatures.png:** This static screenshot shows creating a new email identity (with its signature) in SOGo 5.
+
+
+**Screen Reader Alternative:** If you cannot view this image, please use the **Screen Reader Workflow: Creating an Email Signature** above. It provides the same information in text format suitable for screen readers.
+
+
 ### High Contrast Mode
 
-SOGo 5 currently does not have built-in high contrast mode. Workarounds for low-vision users:
+SOGo 5 supports theme customization (light/dark mode) via user preferences. Workarounds for low-vision users:
 
 **Browser/OS-Level High Contrast:**
 1. **Windows:** `Win+Ctrl+C` toggles high contrast → Settings → Ease of Access → High Contrast

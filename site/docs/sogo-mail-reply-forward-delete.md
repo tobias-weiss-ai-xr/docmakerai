@@ -61,19 +61,7 @@ Click the **Delete** icon (trash can).
 The email is moved to the **Trash** folder.
 
 :::tip
-To permanently delete an email, empty the Trash folder by right-clicking it and selecting "Empty Trash".
-:::
-
-## Keyboard Shortcuts
-
-| Action | Windows/Linux | Mac |
-|--------|--------------|-----|
-| Reply | `Ctrl + R` | `⌘ + R` |
-| Delete | `Delete` | `Delete` |
-| Forward | `Ctrl + F` | `⌘ + F` |
-
-:::warning
-Delete actions move emails to the Trash folder. To recover, select the Trash folder and drag the email back to Inbox.
+To permanently delete an email, empty the Trash folder by clicking the three-dot menu (⋯) next to it and selecting "Empty Trash".
 :::
 
 ## Troubleshooting
