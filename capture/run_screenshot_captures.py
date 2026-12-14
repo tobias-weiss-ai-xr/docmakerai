@@ -17,10 +17,12 @@ import contextlib
 import json
 import os
 import re
+import shlex
 import shutil
 import sys
 import time
 from pathlib import Path
+from urllib.parse import urlparse
 
 from playwright.async_api import BrowserContext, Locator, Page, async_playwright
 
@@ -46,6 +48,18 @@ PASSWORD = os.environ.get("SOGO_PASSWORD", "sogo")
 # /env points at the Docker-internal hostname). Production instances serve a
 # correct same-origin /env — set SOGO_ENV_INTERCEPT=0 to keep it untouched.
 ENV_INTERCEPT = os.environ.get("SOGO_ENV_INTERCEPT", "1") == "1"
+# Some sogo6-ui production builds ship a CSP ("script-src 'self'", no hashes or
+# nonces) that blocks Next.js' own inline bootstrap scripts, so the app never
+# renders — in any browser, not just headless. Playwright's ``bypass_csp`` is
+# the standard way to test such a build; set SOGO_BYPASS_CSP=0 to exercise an
+# instance's real policy.
+BYPASS_CSP = os.environ.get("SOGO_BYPASS_CSP", "1") == "1"
+# Extra Chromium command-line arguments (shlex-split). For stacks whose only
+# coherent origin lives behind a host-based reverse proxy bound to the host's
+# loopback, the browser must resolve that hostname to loopback, e.g. the sogo6
+# test stack: SOGO_URL=https://vhrz2392.hrz.uni-marburg.de:9443 and
+# SOGO_CHROMIUM_ARGS="'--host-resolver-rules=MAP vhrz2392.hrz.uni-marburg.de 127.0.0.1'"
+CHROMIUM_ARGS = shlex.split(os.environ.get("SOGO_CHROMIUM_ARGS", ""))
 
 
 def clean_dirs() -> None:
@@ -980,12 +994,25 @@ async def record_password_change(context: BrowserContext) -> Path | None:
 # ── Parallel Runner ──
 
 
-async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext:
-    global VIDEO_T0
+def chromium_args() -> list[str]:
+    """Chromium launch arguments for the login check and every workflow."""
+    bare = [a for a in CHROMIUM_ARGS if not a.startswith("--")]
+    if bare:
+        raise SystemExit(
+            "SOGO_CHROMIUM_ARGS: every argument must start with '--' (quote rules that "
+            "contain spaces, e.g. \"'--host-resolver-rules=MAP host 127.0.0.1'\"); got "
+            f"{bare}"
+        )
+    return [*CHROMIUM_ARGS, "--disable-dev-shm-usage", "--no-first-run"]
+
+
+def context_options(video_dir=None) -> dict:
+    """Browser-context options shared by the login check and every workflow."""
     kwargs = dict(
         viewport={"width": 1280, "height": 800},
         locale="en-US",
         ignore_https_errors=True,
+        bypass_csp=BYPASS_CSP,
     )
     if video_dir is not None:
         Path(video_dir).mkdir(parents=True, exist_ok=True)
@@ -993,7 +1020,12 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
             record_video_dir=str(video_dir),
             record_video_size={"width": 1280, "height": 800},
         )
-    ctx = await browser.new_context(**kwargs)
+    return kwargs
+
+
+async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext:
+    global VIDEO_T0
+    ctx = await browser.new_context(**context_options(video_dir))
     if ENV_INTERCEPT:
         await ctx.route("**/env", _env_intercept)
     # Inject a visible cursor overlay so headless recordings show the
@@ -1023,18 +1055,30 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
     sogo_auth = await login_page.evaluate('() => sessionStorage.getItem("sogo_auth")')
     # Set up init script to inject auth token into every new page
     if sogo_auth:
-        escaped = json.dumps(sogo_auth)
-        await ctx.add_init_script(f"""
-            try {{
-                // SOGo-only: other origins (portal, RT, OpenCloud) must not
-                // see this key — it breaks their SPA hydration.
-                if (location.hostname.endsWith('.sogo.nu') || location.hostname === 'localhost' || location.hostname === '127.0.0.1') {{
-                    sessionStorage.setItem('sogo_auth', {escaped});
-                }}
-            }} catch(e) {{}}
-        """)
+        await ctx.add_init_script(auth_init_script(sogo_auth))
     await login_page.close()
     return ctx
+
+
+def auth_init_script(sogo_auth: str) -> str:
+    """Init script replaying the login page's sessionStorage token into new pages.
+
+    sogo6 >= bfa000b0a keeps its JWT in ``sessionStorage`` (per tab) instead of
+    a cookie, so a fresh page would boot logged out. Only the host the token
+    was issued for — the hostname of ``SOGO_URL``, plus the historical dev
+    hosts — receives it: other origins visited from the same context must not
+    see the key (it breaks their SPA hydration).
+    """
+    host = urlparse(SOGO_URL).hostname or "localhost"
+    return f"""
+        try {{
+            // SOGo-only: other origins (portal, RT, OpenCloud) must not
+            // see this key — it breaks their SPA hydration.
+            if (location.hostname.endsWith('.sogo.nu') || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || location.hostname === {json.dumps(host)}) {{
+                sessionStorage.setItem('sogo_auth', {json.dumps(sogo_auth)});
+            }}
+        }} catch(e) {{}}
+    """
 
 
 # ── Main ──
@@ -1116,16 +1160,9 @@ async def main():
     selected = [wf for wf in WORKFLOWS if only is None or wf[0] in only]
 
     async with async_playwright() as p:
-        verify_browser = await p.chromium.launch(
-            headless=True,
-            args=["--disable-dev-shm-usage", "--no-first-run"],
-        )
+        verify_browser = await p.chromium.launch(headless=True, args=chromium_args())
         try:
-            verify_ctx = await verify_browser.new_context(
-                viewport={"width": 1280, "height": 800},
-                locale="en-US",
-                ignore_https_errors=True,
-            )
+            verify_ctx = await verify_browser.new_context(**context_options())
             verify_page = await verify_ctx.new_page()
             await login(verify_page, context=verify_ctx)
             await verify_ctx.close()
