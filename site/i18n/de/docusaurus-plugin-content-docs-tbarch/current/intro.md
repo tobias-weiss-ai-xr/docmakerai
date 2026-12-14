@@ -81,3 +81,8 @@ lokaler Server; das age-Verschlüsselungsformat selbst wird upstream unter
 - Screenshots haben beschreibenden Alt-Text; die gezeigten Informationen
   wiederholen sich im umgebenden Text.
 - `Strg+Pos1` springt an den Seitenanfang zurück.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom
+  Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“
+  oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes
+  dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene
+  Bedienung gilt weiterhin.

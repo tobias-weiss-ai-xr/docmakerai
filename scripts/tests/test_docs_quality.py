@@ -13,6 +13,7 @@ Catches, before they ship again:
 """
 
 import json
+import os
 import re
 from pathlib import Path
 
@@ -34,6 +35,15 @@ DOC_DIRS = [
     SITE / "tbarch-docs",
     SITE / "i18n" / "de" / "docusaurus-plugin-content-docs-tbarch" / "current",
 ]
+
+# The unpublished next-version tree (site/docs) is opt-in until its known
+# backlog is cleared and it is wired in unconditionally; automation sets
+# DOCS_QUALITY_CURRENT=1 to run the same rules against it.
+if os.environ.get("DOCS_QUALITY_CURRENT"):
+    DOC_DIRS += [
+        SITE / "docs",
+        SITE / "i18n" / "de" / "docusaurus-plugin-content-docs" / "current",
+    ]
 DE_DIRS = [d for d in DOC_DIRS if "i18n" in str(d)]
 
 # ROADMAP.md is English meta-content about the docs site, not SOGo docs
@@ -1153,6 +1163,81 @@ def test_clip_embeds_match_static_clips():
     orphaned = (disk_mp4 - referenced_mp4) | (disk_png - referenced_png)
     assert not missing, f"pages embed clips that don't exist in static/clips: {sorted(missing)}"
     assert not orphaned, f"static/clips files no page embeds (orphans): {sorted(orphaned)}"
+
+
+# ── Video captions ───────────────────────────────────────────────────────────
+# <VideoFallback> renders a <track kind="captions"> when given captions=<WebVTT
+# URL> (site/src/components/VideoFallback.tsx). Clips without captions are a
+# tracked backlog: this list may only shrink — a clip dropped from it must carry
+# captions, and a NEW clip must ship with captions from day one.
+
+_VIDEOS_WITHOUT_CAPTIONS = {
+    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/ai-chat.md:ai-chat.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/files.md:cloud-create-folder.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/helpdesk-create-ticket.md:rt-create.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/sso-login.md:sso-login.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-calendar-freebusy.md:freebusy.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-calendar-recurring.md:calendar-recurring.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-calendar-views.md:calendar-views.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-global-search.md:global-search.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-logout.md:logout.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-compose.md:mail-compose.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-folders-filters.md:mail-filters.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-read.md:mail-read.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-signatures.md:mail-signatures.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-tasks.md:tasks-add.mp4",
+    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-vacation.md:vacation.mp4",
+    "site/suite-docs/usage/ai-chat.md:ai-chat.mp4",
+    "site/suite-docs/usage/files.md:cloud-create-folder.mp4",
+    "site/suite-docs/usage/helpdesk-create-ticket.md:rt-create.mp4",
+    "site/suite-docs/usage/sso-login.md:sso-login.mp4",
+    "site/versioned_docs/version-6/sogo-calendar-create-event.md:calendar-create-event.mp4",
+    "site/versioned_docs/version-6/sogo-calendar-edit-delete.md:calendar-edit-delete.mp4",
+    "site/versioned_docs/version-6/sogo-calendar-freebusy.md:freebusy.mp4",
+    "site/versioned_docs/version-6/sogo-calendar-recurring.md:calendar-recurring.mp4",
+    "site/versioned_docs/version-6/sogo-calendar-subscribe.md:calendar-subscribe.mp4",
+    "site/versioned_docs/version-6/sogo-calendar-views.md:calendar-views.mp4",
+    "site/versioned_docs/version-6/sogo-contacts-add.md:contacts-add.mp4",
+    "site/versioned_docs/version-6/sogo-contacts-edit-delete.md:contacts-edit-delete.mp4",
+    "site/versioned_docs/version-6/sogo-global-search.md:global-search.mp4",
+    "site/versioned_docs/version-6/sogo-logout.md:logout.mp4",
+    "site/versioned_docs/version-6/sogo-mail-compose.md:mail-compose.mp4",
+    "site/versioned_docs/version-6/sogo-mail-folder-management.md:mail-folder-management.mp4",
+    "site/versioned_docs/version-6/sogo-mail-folders-filters.md:mail-filters.mp4",
+    "site/versioned_docs/version-6/sogo-mail-read.md:mail-read.mp4",
+    "site/versioned_docs/version-6/sogo-mail-signatures.md:mail-signatures.mp4",
+    "site/versioned_docs/version-6/sogo-password-change.md:password-change.mp4",
+    "site/versioned_docs/version-6/sogo-spec-preferences.md:preferences.mp4",
+    "site/versioned_docs/version-6/sogo-tasks.md:tasks-add.mp4",
+    "site/versioned_docs/version-6/sogo-vacation.md:vacation.mp4",
+}
+_VIDEO_TAG = re.compile(r"<VideoFallback\b(.*?)>", re.S)
+_SRCMP4_ATTR = re.compile(r'srcMp4="([^"]+)"')
+_CAPTIONS_ATTR = re.compile(r"\bcaptions\s*=")
+
+
+def test_videos_declare_captions(md_files):
+    """Every embedded clip carries a captions track (ratchet: backlog only shrinks)."""
+    missing = []
+    seen = set()
+    for rel, path in sorted(md_files.items()):
+        for tag in _VIDEO_TAG.finditer(path.read_text(encoding="utf-8")):
+            props = tag.group(1)
+            src = _SRCMP4_ATTR.search(props)
+            key = f"{rel}:{Path(src.group(1)).name if src else '<no-src>'}"
+            seen.add(key)
+            if not _CAPTIONS_ATTR.search(props) and key not in _VIDEOS_WITHOUT_CAPTIONS:
+                missing.append(key)
+    assert not missing, (
+        "Video without captions — add a WebVTT file and pass captions=<url> to "
+        "<VideoFallback> (reference: hessenbox usage/appointment-schedules.md):\n"
+        + "\n".join(missing)
+    )
+    stale = sorted(_VIDEOS_WITHOUT_CAPTIONS - seen)
+    assert not stale, (
+        "Captioned or removed clips must be dropped from _VIDEOS_WITHOUT_CAPTIONS:\n"
+        + "\n".join(stale)
+    )
 
 
 # ── Cross-page consistency (2026-11-19 iteration round) ─────────────────────
