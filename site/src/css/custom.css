@@ -149,7 +149,7 @@ pre code {
   }
 }
 
-/* Root landing page (src/pages/index[.de].tsx). Uses Infima theme vars so
+/* Root landing page (src/pages/index.tsx + de twin, LandingPage.tsx). Uses Infima theme vars so
    light/dark mode, focus states and contrast follow the rest of the site. */
 .landing {
   max-width: 960px;
@@ -188,17 +188,22 @@ pre code {
   color: var(--ifm-color-emphasis-700);
 }
 
+/* Tool cards: one <li><a> per documented tool, all equal — no modifier
+   classes for a "main" tool. External cards (href="http…") get a neutral
+   badge so they read as "leaves this site". */
 .landing-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1.25rem;
-  margin: 2.5rem 0;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
 }
-
 .landing-card {
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
+  height: 100%;
   padding: 1.5rem;
   border-radius: 12px;
   border: 1px solid var(--ifm-color-emphasis-200);
@@ -207,19 +212,16 @@ pre code {
   transition: transform 0.15s ease, box-shadow 0.15s ease,
     border-color 0.15s ease;
 }
-
 .landing-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
   border-color: var(--ifm-color-primary);
   text-decoration: none;
 }
-
 .landing-card:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 2px;
 }
-
 .landing-card__badge {
   align-self: flex-start;
   font-size: 0.7rem;
@@ -228,8 +230,13 @@ pre code {
   letter-spacing: 0.04em;
   padding: 0.25rem 0.7rem;
   border-radius: 999px;
+  background: var(--ifm-color-primary);
+  color: #fff;
 }
-
+.landing-card[href^='http'] .landing-card__badge {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-emphasis-800);
+}
 .landing-card__logo {
   align-self: flex-start;
   width: 56px;
@@ -237,46 +244,82 @@ pre code {
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(87, 30, 250, 0.25);
 }
-
-.landing-card--nucleus .landing-card__badge {
-  background: var(--ifm-color-primary);
-  color: #fff;
-}
-
-.landing-card--suite .landing-card__badge {
-  background: var(--ifm-color-emphasis-200);
-  color: var(--ifm-color-emphasis-800);
-}
-
-.landing-card h2 {
+.landing-card__title {
   margin: 0;
   font-size: 1.25rem;
 }
-
 .landing-card p {
   margin: 0;
   flex-grow: 1;
   color: var(--ifm-color-emphasis-700);
 }
-
 .landing-card__cta {
   font-weight: 600;
   color: var(--ifm-color-primary);
 }
-
+/* Sections below the hero: centred heading + lead, content underneath. */
+.landing-section {
+  margin: 2.75rem 0 0;
+}
+.landing-section > h2 {
+  margin-bottom: 0.75rem;
+  text-align: center;
+  font-size: 1.5rem;
+}
+.landing-section > p {
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+  color: var(--ifm-color-emphasis-700);
+}
+/* Pipeline steps: an ordered list, numbered via CSS counters so screen
+   readers still announce "Step 1 of 4" from the <ol> semantics. */
+.landing-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  counter-reset: landing-step;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+.landing-steps > li {
+  counter-increment: landing-step;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  background: var(--ifm-background-surface-color);
+}
+.landing-steps > li::before {
+  content: counter(landing-step);
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+.landing-steps h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+.landing-steps p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
 .landing-about {
   max-width: 640px;
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
 }
-
-.landing-about h2 {
-  margin-bottom: 0.75rem;
-}
-
 .landing-about p {
   color: var(--ifm-color-emphasis-700);
 }
-
 @media (max-width: 640px) {
   .landing-hero h1 {
     font-size: 1.7rem;
