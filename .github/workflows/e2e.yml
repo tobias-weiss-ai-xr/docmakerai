@@ -106,7 +106,7 @@ jobs:
         run: |
           set -euo pipefail
           repo="$GITHUB_REPOSITORY"
-          for i in $(seq 1 40); do
+          for i in $(seq 1 80); do
             runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&per_page=20" 2>/dev/null || echo '{}')
             state=$(jq -r '[.workflow_runs[]? | select(.path == ".github/workflows/deploy.yml")][0]
                           | if . == null then "none" else "\(.status) \(.conclusion)"' <<<"$runs")
@@ -117,7 +117,7 @@ jobs:
             esac
             sleep 15
           done
-          echo "::error::Pages deploy did not settle within 10 minutes (state: $state)"
+          echo "::error::Pages deploy did not settle within 20 minutes (state: $state)"
           exit 1
 
       - name: Run Playwright tests
