@@ -121,7 +121,6 @@ jobs:
 
       - name: Validate (block on non-fixable issues)
         run: python3 accessibility/validate.py site/
-        continue-on-error: true
 
       - name: Test accessibility validator
         run: python3 -m pytest accessibility/tests/ -q
