@@ -45,3 +45,44 @@ def test_bypass_csp_env_parsing(monkeypatch: pytest.MonkeyPatch, tmp_path) -> No
         assert fresh.BYPASS_CSP is expected, raw
     monkeypatch.delenv("SOGO_BYPASS_CSP")
     importlib.reload(mod)
+
+
+def test_chromium_args_default() -> None:
+    assert mod.chromium_args() == ["--disable-dev-shm-usage", "--no-first-run"]
+
+
+def test_chromium_args_env_is_shlex_split(monkeypatch: pytest.MonkeyPatch, tmp_path) -> None:
+    monkeypatch.setattr(
+        mod,
+        "CHROMIUM_ARGS",
+        mod.shlex.split(
+            "'--host-resolver-rules=MAP vhrz2392.hrz.uni-marburg.de 127.0.0.1' --no-proxy-server"
+        ),
+    )
+    args = mod.chromium_args()
+    assert args[0] == "--host-resolver-rules=MAP vhrz2392.hrz.uni-marburg.de 127.0.0.1"
+    assert args[1] == "--no-proxy-server"
+    assert args[-2:] == ["--disable-dev-shm-usage", "--no-first-run"]
+
+
+def test_chromium_args_env_parsing(monkeypatch: pytest.MonkeyPatch) -> None:
+    import importlib
+
+    monkeypatch.setenv(
+        "SOGO_CHROMIUM_ARGS",
+        "'--host-resolver-rules=MAP vhrz2392.hrz.uni-marburg.de 127.0.0.1' --no-proxy-server",
+    )
+    fresh = importlib.reload(mod)
+    assert fresh.CHROMIUM_ARGS == [
+        "--host-resolver-rules=MAP vhrz2392.hrz.uni-marburg.de 127.0.0.1",
+        "--no-proxy-server",
+    ]
+    monkeypatch.delenv("SOGO_CHROMIUM_ARGS")
+    importlib.reload(mod)
+    assert mod.CHROMIUM_ARGS == []
+
+
+def test_worker_uses_shared_chromium_args() -> None:
+    import capture.run_single_screenshot as worker
+
+    assert worker.chromium_args is mod.chromium_args

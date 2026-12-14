@@ -17,6 +17,7 @@ import contextlib
 import json
 import os
 import re
+import shlex
 import shutil
 import sys
 import time
@@ -52,6 +53,12 @@ ENV_INTERCEPT = os.environ.get("SOGO_ENV_INTERCEPT", "1") == "1"
 # the standard way to test such a build; set SOGO_BYPASS_CSP=0 to exercise an
 # instance's real policy.
 BYPASS_CSP = os.environ.get("SOGO_BYPASS_CSP", "1") == "1"
+# Extra Chromium command-line arguments (shlex-split). For stacks whose only
+# coherent origin lives behind a host-based reverse proxy bound to the host's
+# loopback, the browser must resolve that hostname to loopback, e.g. the sogo6
+# test stack: SOGO_URL=https://vhrz2392.hrz.uni-marburg.de:9443 and
+# SOGO_CHROMIUM_ARGS="'--host-resolver-rules=MAP vhrz2392.hrz.uni-marburg.de 127.0.0.1'"
+CHROMIUM_ARGS = shlex.split(os.environ.get("SOGO_CHROMIUM_ARGS", ""))
 
 
 def clean_dirs() -> None:
@@ -986,6 +993,11 @@ async def record_password_change(context: BrowserContext) -> Path | None:
 # ── Parallel Runner ──
 
 
+def chromium_args() -> list[str]:
+    """Chromium launch arguments for the login check and every workflow."""
+    return [*CHROMIUM_ARGS, "--disable-dev-shm-usage", "--no-first-run"]
+
+
 def context_options(video_dir=None) -> dict:
     """Browser-context options shared by the login check and every workflow."""
     kwargs = dict(
@@ -1128,10 +1140,7 @@ async def main():
     selected = [wf for wf in WORKFLOWS if only is None or wf[0] in only]
 
     async with async_playwright() as p:
-        verify_browser = await p.chromium.launch(
-            headless=True,
-            args=["--disable-dev-shm-usage", "--no-first-run"],
-        )
+        verify_browser = await p.chromium.launch(headless=True, args=chromium_args())
         try:
             verify_ctx = await verify_browser.new_context(**context_options())
             verify_page = await verify_ctx.new_page()

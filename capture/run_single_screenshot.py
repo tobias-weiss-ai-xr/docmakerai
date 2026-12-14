@@ -16,7 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from capture.run_screenshot_captures import SCREENSHOT_DIR
+from capture.run_screenshot_captures import SCREENSHOT_DIR, chromium_args
 
 
 def _escape_ffmpeg_text(text: str) -> str:
@@ -115,13 +115,7 @@ async def run_one(module_path: str, fn_name: str):
     video_dir = SCREENSHOT_DIR / f"{fn_name}_vid" if record else None
 
     p = await async_playwright().start()
-    browser = await p.chromium.launch(
-        headless=True,
-        args=[
-            "--disable-dev-shm-usage",
-            "--no-first-run",
-        ],
-    )
+    browser = await p.chromium.launch(headless=True, args=chromium_args())
     # Use mod's own setup so VIDEO_* markers share one module instance
     # (importing from the package would create a second, marker-less copy).
     ctx = await mod.setup_authenticated_context(browser, video_dir)
