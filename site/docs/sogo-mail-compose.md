@@ -25,7 +25,7 @@ using SOGo 5's webmail interface.
 In the sidebar navigation on the left, click **Mail**
 to open your inbox.
 
-![Mail module in sidebar](./assets/01-mail-inbox.png)
+![Compose window with a new message](./assets/mail-compose.png)
 
 Your inbox shows received messages in the main view, with folders
 (Inbox, Sent, Drafts, Trash) listed in the left panel.
@@ -142,25 +142,25 @@ SOGo 5 supports full keyboard navigation for composing and sending emails.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|----------------------------------|---------------------------|
-| Navigate to Mail | `Alt+M`, `Tab` to sidebar, select Mail |
+| Navigate to Mail | `Tab` to Mail, then `Enter` |
 | New message / Compose | `c` | Opens compose window |
 | Focus To field | `Tab` | First field in compose |
-| Focus Cc field | `Tab` or `Ctrl+Shift+C` | Carbon copy |
-| Focus Bcc field | `Tab` or `Ctrl+Shift+B` | Blind carbon copy |
+| Focus Cc field | `Tab` | Carbon copy |
+| Focus Bcc field | `Tab` | Blind carbon copy |
 | Focus Subject field | `Tab` | After recipient fields |
 | Focus message body | `Tab` | Large text area |
-| Send message | `Ctrl+Enter` or `Tab` to Send button |
-| Save as Draft | `Ctrl+S` | Saves to Drafts folder |
-| Attach file | `Ctrl+Shift+A` | Opens file picker |
-| Bold | `Ctrl+B` | Formatting toolbar |
-| Italic | `Ctrl+I` | Formatting toolbar |
-| Underline | `Ctrl+U` | Formatting toolbar |
+| Send message | `Tab` to Send button, `Enter` |
+| Save as Draft | `Tab` to the draft/save button, `Enter` | Saves to Drafts folder |
+| Attach file | `Tab` to the attach button, `Enter` | Opens file picker |
+| Bold | Formatting toolbar (B) |
+| Italic | Formatting toolbar (I) |
+| Underline | Formatting toolbar (U) |
 | Cancel / Close | `Escape` | Discard message |
 
 ### Screen Reader Workflow
 
 **Step 1: Navigate to Mail Module**
-1. `Alt+M` or `Tab` to sidebar navigation
+1. `Tab` to the sidebar navigation
 2. Arrow keys to "Mail" - `Enter` to activate
 3. You should hear: "Mail module, inbox view"
 
@@ -193,18 +193,18 @@ Form fields in focus order:
 
 **Step 5: Write Message Body**
 1. Type your message in the large text area
-2. For formatting: `Ctrl+B` (bold), `Ctrl+I` (italic), `Ctrl+U` (underline)
+2. For formatting: use the toolbar buttons (B, I, U)
 3. You should hear: "Message body, content editable"
 
 **Step 6: Attach Files (Optional)**
-1. `Ctrl+Shift+A` to open file picker
+1. `Tab` to the attach button, then `Enter`
 2. Navigate to file using standard file dialog
 3. Select file and confirm
 4. You should hear: "Attachment, filename.ext"
 
 **Step 7: Send or Save as Draft**
-- **Send:** `Ctrl+Enter` or `Tab` to Send button, `Enter` to activate
-- **Save as Draft:** `Ctrl+S`
+- **Send:** `Tab` to the Send button, `Enter` to activate
+- **Save as Draft:** `Tab` to the draft/save button, then `Enter`
 - You should hear: "Message sent" or "Message saved to drafts"
 
 **Common Screen Reader Announcements:**
@@ -219,30 +219,21 @@ Form fields in focus order:
 | "Message saved to drafts" | Draft saved | Can continue later from Drafts |
 
 **Keyboard Shortcuts in Compose Window:**
-- `Ctrl+Enter` → Send message
-- `Ctrl+S` → Save as Draft
-- `Ctrl+Shift+A` → Attach file
 - `Escape` → Cancel / discard
 - `Tab` → Next field
 - `Shift+Tab` → Previous field
 
 ### Visual Content Descriptions
 
-**mail-compose.png:** Screenshot of composing and sending an email in SOGo 5.
+**mail-compose.png:** This static screenshot shows composing and sending an email in SOGo 5.
 
-- **Frame 1 (0-1s):** Inbox view with Compose button highlighted in the toolbar
-- **Frame 2 (1-2s):** Compose window opens with cursor in To field, user types recipient email
-- **Frame 3 (2-3s):** Subject line entered, message body being typed
-- **Frame 4 (3-4s):** Send button clicked, message sent confirmation, email appears in Sent folder
 
-**Screen Reader Alternative:** If you cannot view this GIF, please use the **Screen Reader Workflow** section above. It provides the same information in text format suitable for screen readers.
+**Screen Reader Alternative:** If you cannot view this image, please use the **Screen Reader Workflow** section above. It provides the same information in text format suitable for screen readers.
 
-**Duration:** 4 seconds, 4 frames  
-**File size:** 28 KB (approximate)
 
 ### High Contrast Mode
 
-SOGo 5 currently does not have built-in high contrast mode. Workarounds for low-vision users:
+SOGo 5 supports theme customization (light/dark mode) via user preferences. Workarounds for low-vision users:
 
 **Browser/OS-Level High Contrast:**
 1. **Windows:** `Win+Ctrl+C` toggles high contrast → Settings → Ease of Access → High Contrast
