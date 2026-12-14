@@ -46,6 +46,12 @@ PASSWORD = os.environ.get("SOGO_PASSWORD", "sogo")
 # /env points at the Docker-internal hostname). Production instances serve a
 # correct same-origin /env — set SOGO_ENV_INTERCEPT=0 to keep it untouched.
 ENV_INTERCEPT = os.environ.get("SOGO_ENV_INTERCEPT", "1") == "1"
+# Some sogo6-ui production builds ship a CSP ("script-src 'self'", no hashes or
+# nonces) that blocks Next.js' own inline bootstrap scripts, so the app never
+# renders — in any browser, not just headless. Playwright's ``bypass_csp`` is
+# the standard way to test such a build; set SOGO_BYPASS_CSP=0 to exercise an
+# instance's real policy.
+BYPASS_CSP = os.environ.get("SOGO_BYPASS_CSP", "1") == "1"
 
 
 def clean_dirs() -> None:
@@ -980,12 +986,13 @@ async def record_password_change(context: BrowserContext) -> Path | None:
 # ── Parallel Runner ──
 
 
-async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext:
-    global VIDEO_T0
+def context_options(video_dir=None) -> dict:
+    """Browser-context options shared by the login check and every workflow."""
     kwargs = dict(
         viewport={"width": 1280, "height": 800},
         locale="en-US",
         ignore_https_errors=True,
+        bypass_csp=BYPASS_CSP,
     )
     if video_dir is not None:
         Path(video_dir).mkdir(parents=True, exist_ok=True)
@@ -993,7 +1000,12 @@ async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext
             record_video_dir=str(video_dir),
             record_video_size={"width": 1280, "height": 800},
         )
-    ctx = await browser.new_context(**kwargs)
+    return kwargs
+
+
+async def setup_authenticated_context(browser, video_dir=None) -> BrowserContext:
+    global VIDEO_T0
+    ctx = await browser.new_context(**context_options(video_dir))
     if ENV_INTERCEPT:
         await ctx.route("**/env", _env_intercept)
     # Inject a visible cursor overlay so headless recordings show the
@@ -1121,11 +1133,7 @@ async def main():
             args=["--disable-dev-shm-usage", "--no-first-run"],
         )
         try:
-            verify_ctx = await verify_browser.new_context(
-                viewport={"width": 1280, "height": 800},
-                locale="en-US",
-                ignore_https_errors=True,
-            )
+            verify_ctx = await verify_browser.new_context(**context_options())
             verify_page = await verify_ctx.new_page()
             await login(verify_page, context=verify_ctx)
             await verify_ctx.close()
