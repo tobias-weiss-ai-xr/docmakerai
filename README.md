@@ -15,7 +15,7 @@
 [![CI](https://github.com/tobias-weiss-ai-xr/docmakerai/actions/workflows/ci.yml/badge.svg)](https://github.com/tobias-weiss-ai-xr/docmakerai/actions/workflows/ci.yml)
 [![Deploy](https://github.com/tobias-weiss-ai-xr/docmakerai/actions/workflows/deploy.yml/badge.svg)](https://github.com/tobias-weiss-ai-xr/docmakerai/actions/workflows/deploy.yml)
 
-DocMaker AI captures UI workflows as annotated WebP animations and generates multi-version Docusaurus documentation sites. The published site opens at `/` with a landing page that presents the project and the **openEduSuite**, and links the **SOGo 5** user guide as its nucleus. Built for the [SOGo Groupware](https://www.sogo.nu) user guide but works for any web application.
+DocMaker AI captures UI workflows as annotated WebP animations and generates multi-version Docusaurus documentation sites. The published site opens at `/` with a landing page that presents the pipeline and the tools it documents as equals — **SOGo** 5 and 6, **openEduSuite**, **openSME-compose**, **next.hessenbox**, **thunderbird-archive**, and **agentflow** (documented in its repository). Built for the [SOGo Groupware](https://www.sogo.nu) user guide but works for any web application.
 
 ## What DocMaker AI Does
 
