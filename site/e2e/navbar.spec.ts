@@ -113,3 +113,40 @@ for (const v of VERSIONS) {
     });
   });
 }
+
+/**
+ * Outside the SOGo versions the brand is the project's home, not a jump into
+ * SOGo 5: the landing page lists every documented tool as an equal (#35), so
+ * a brand that drops the reader into /sogo5/ would contradict it.
+ */
+const HOME = new URL(
+  process.env.PLAYWRIGHT_BASE_URL ??
+    'https://tobias-weiss-ai-xr.github.io/docmakerai/',
+).pathname;
+
+test.describe('Navbar (site root)', () => {
+  test('brand points at the landing page while on it', async ({ page }) => {
+    await page.goto('.');
+    await expect(page.locator('.landing')).toBeVisible();
+    await expect(page.locator('.navbar__brand')).toHaveAttribute('href', HOME);
+  });
+
+  test("brand returns to the landing page from another tool's docs", async ({
+    page,
+  }) => {
+    await page.goto('suite/');
+    await expect(page.locator('.theme-doc-markdown')).toBeVisible();
+    await expect(page.locator('.navbar__brand')).toHaveAttribute('href', HOME);
+  });
+
+  test('brand keeps the locale on German pages outside the versions', async ({
+    page,
+  }) => {
+    await page.goto('de/');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'de');
+    await expect(page.locator('.navbar__brand')).toHaveAttribute(
+      'href',
+      `${HOME}de/`,
+    );
+  });
+});
