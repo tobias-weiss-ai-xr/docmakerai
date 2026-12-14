@@ -68,3 +68,7 @@ bundle-summary.txt
 
 # Local outreach drafts (not part of the repo)
 outreach/
+
+# Python virtual environments (a bare 3.11 skeleton was committed in f30e8577)
+.venv/
+.venv-*/
