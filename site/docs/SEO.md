@@ -16,7 +16,7 @@ All pages include geographic targeting signals for better local search ranking i
 <meta name="ICBM" content="Berlin, Germany" />
 ```
 
-### Why These Geo Tags?
+### Why These Geo Tags
 
 SOGo is widely used in German-speaking enterprise and educational environments. Berlin serves as a hub for tech and open-source communities in the DACH region. These geo-tagging signals help `/sogo5/de/` and `/sogo6/de/` content rank higher for German-language searches.
 

@@ -24,10 +24,10 @@ in the calendar when you're on vacation or out of office.
 
 ### Step 1: Open Vacation Settings
 
-1. Click the **gear icon** ⚙ (Settings) in the top toolbar
+1. Click the **three-dot menu** (⋯) (Settings) in the top toolbar
 2. Select **Vacation** from the settings menu
 
-![Vacation settings menu](./assets/01-vacation-settings.png)
+![Vacation settings menu](./assets/vacation.png)
 
 ### Step 2: Enable Auto-Reply
 
@@ -156,19 +156,19 @@ SOGo 5 supports full keyboard navigation for vacation settings.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|----------------------------------|---------------------------|
-| Open settings | `Alt+M`, `Tab` to gear icon |
+| Open settings | `Tab` to the three-dot menu (⋯) |
 | Navigate settings | `Arrow keys` in settings menu |
 | Open Vacation settings | `V` or search for "Vacation" |
 | Enable toggle | `Space` to toggle ON/OFF |
 | Navigate form fields | `Tab` between fields |
-| Save settings | `Ctrl+S` or Enter on Save button |
+| Save settings | `Tab` to Save, then `Enter` |
 | Cancel | `Escape` closes dialog |
 
 ### Screen Reader Workflow
 
 **Step 1: Open Settings Menu**
-1. `Alt+M` to focus sidebar
-2. `Tab` to gear icon (settings)
+1. `Tab` to reach the sidebar
+2. `Tab` to three-dot menu (⋯) (settings)
 3. `Enter` to open menu
 4. You should hear: "Settings, popup menu..."
 
@@ -222,9 +222,17 @@ SOGo 5 supports full keyboard navigation for vacation settings.
 | "Save, button" | Ready to save | Press Enter to save |
 | "Settings saved" | Success | Auto-reply now active or updated |
 
+### Visual Content Descriptions
+
+**vacation.png:** This static screenshot shows configuring vacation auto-reply in SOGo 5.
+
+
+**Screen Reader Alternative:** If you cannot view this image, please use the **Screen Reader Workflow** section above.
+
+
 ### High Contrast Mode
 
-SOGo 5 currently does not have built-in high contrast mode. Workarounds for low-vision users:
+SOGo 5 supports theme customization (light/dark mode) via user preferences. Workarounds for low-vision users:
 
 **Browser/OS-Level High Contrast:**
 1. **Windows:** `Win+Ctrl+C` toggles high contrast → Settings → Ease of Access → High Contrast
