@@ -21,14 +21,11 @@ and control what they can see or do.
 
 ## Step-by-Step Instructions
 
-### Step 1: Open Calendar Settings
+### Step 1: Open the Sharing Dialog
 
-1. In the sidebar navigation, click **Calendar**
-2. In the top toolbar, click the **gear icon** ⚙ (Settings)
-3. Select **Calendar** from the settings menu
-
-Alternatively, open the **three-dot menu** (⋯) next to the calendar name
-and select **Properties** or **Sharing**.
+1. Click **Calendar** in the top navigation bar
+2. In the calendar list, click the **three-dot menu** (⋯) next to the calendar you want to share
+3. Select **Sharing…**
 
 ### Step 2: Choose a Calendar to Share
 
@@ -96,12 +93,11 @@ who have been granted access.
 
 ## Remove or Change Sharing
 
-To revoke or change access later:
+Open the **three-dot menu** (⋯) next to the calendar again and select **Sharing…**:
 
-1. Go to **Calendar Settings** → **Permissions**
-2. Find the user in the list
-3. To change: select a different permission level
-4. To remove: click the **X** or **Remove** button next to their name
+- **Change:** adjust the person's permission
+- **Remove:** delete the person's entry from the sharing list
+- Save your change afterwards
 
 ## Conclusion
 
