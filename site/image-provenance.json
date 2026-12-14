@@ -982,6 +982,108 @@
       "origin": "local capture (Thunderbird extension config menu, demo stack)",
       "note": "thunderbird-archive configuration menu (popup): account, folders, filters, post-archive options. Email anonymized to 'weissto@staff... (anonymisiert)'.",
       "captured": "2026-12-09"
+    },
+    "docs/assets/calendar-create-event.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Live capture from demov6.sogo.nu via capture/run_screenshot_captures.py (verified state, element-scoped shot)"
+    },
+    "docs/assets/calendar-edit-delete.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/calendar-ical.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/calendar-recurring.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/calendar-share.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/calendar-subscribe.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/calendar-views.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/contacts-add.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/contacts-edit-delete.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/contacts-import-export.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/freebusy.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Live capture from demov6.sogo.nu via capture/run_screenshot_captures.py (verified state, element-scoped shot)"
+    },
+    "docs/assets/global-search.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/logout.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/mail-compose.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/mail-filters.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/mail-folder-management.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/mail-read.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/mail-reply-forward-delete.png": {
+      "kind": "sogo6-live",
+      "origin": "live-capture",
+      "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
+    },
+    "docs/assets/mail-signatures.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/password-change.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/preferences.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/tasks-add.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
+    },
+    "docs/assets/vacation.png": {
+      "kind": "sogo6-live",
+      "origin": "live-pipeline"
     }
   }
 }
