@@ -109,15 +109,6 @@ Wait management relies on SOGo's mail and alert infrastructure. Ensure your emai
 | **Category** | Filter by list/project |
 | **Completed** | Review finished tasks |
 
-## Keyboard Shortcuts
-
-| Action | Shortcut |
-|--------|----------|
-| New task | `Ctrl + N` / `⌘ + N` |
-| Complete task | Checkmark next to item or `Ctrl + Enter` |
-| Delete task | `Delete` key |
-| Undo complete | `Ctrl + Z` / `⌘ + Z` |
-
 ## Tasks Integration
 
 SOGo Tasks can be linked with:

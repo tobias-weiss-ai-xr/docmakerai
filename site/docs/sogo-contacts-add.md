@@ -25,7 +25,7 @@ and organize them into groups.
 In the sidebar navigation on the left, click **Contacts**
 to open your address book.
 
-![Contacts module in sidebar](./assets/01-contacts-module.png)
+![Adding a new contact](./assets/contacts-add.png)
 
 The contacts view shows your address book with any existing contacts.
 On the left, you'll see your address books and contact groups.
@@ -91,20 +91,20 @@ The contact will now appear in your contact list. You can:
 
 ### Create a Group
 
-1. In the left sidebar, click **+** next to **Contact Groups**
+1. In the top navigation, click **+** next to **Contact Groups**
 2. Enter a name for the group (e.g., "Team", "Clients", "Family")
 3. Click **OK**
 
 ### Add Contacts to a Group
 
 1. Drag a contact from the list onto the group name, or
-2. Right-click the group, select **Add Members**, and choose contacts
+2. Click the three-dot menu (⋯) next to the group, select **Add Members**, and choose contacts
 
 ## Importing Contacts (CSL/vCard)
 
 To import contacts from another service:
 
-1. Click the **gear icon** ⚙ in the contacts toolbar
+1. Click the **three-dot menu** (⋯) in the contacts toolbar
 2. Select **Import**
 3. Choose a file:
    - **vCard (.vcf)** — Standard format, works with most address books
@@ -135,9 +135,9 @@ SOGo 5 supports full keyboard navigation for contacts management.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|----------------------------------|---------------------------|
-| Navigate to Contacts | `Alt+M`, `Tab` to Contacts |
+| Navigate to Contacts | `Tab` to Address Books, then `Enter` |
 | New contact | `+` or `C` | Creates new contact |
-| Navigate contacts | `J` / `K` | Next/previous contact |
+| Navigate contacts | `Tab` through the contact list | Next/previous contact |
 | Search contacts | `/` | Focus search field |
 | Edit contact | `E` | Edit selected contact |
 | Delete contact | `D` | Delete selected contact |
@@ -146,7 +146,7 @@ SOGo 5 supports full keyboard navigation for contacts management.
 ### Screen Reader Workflow
 
 **Step 1: Navigate to Contacts Module**
-1. `Alt+M` or `Tab` to sidebar
+1. `Tab` to the sidebar
 2. Arrow keys to "Contacts"
 3. `Enter` to activate Contacts module
 4. You should hear: "Contacts module, heading, level 2"
@@ -176,8 +176,8 @@ Form fields appear in this order (screen reader focus sequence):
 
 4. **Phone** - main phone number
 5. **Mobile** - mobile phone number
-6. **Company** - organization or company
-7. **Job Title** - position at work
+6. **Organisation** - organization or company
+7. **Role** - function or role at the company
 
 **Additional sections (scroll or `Tab` further):**
 
@@ -209,26 +209,21 @@ Form fields appear in this order (screen reader focus sequence):
 | "Please enter a valid email" | Invalid email format | Fix email address |
 
 **Keyboard Shortcuts in Contact Form:**
-- `Ctrl+S` or `Cmd+S` → Save (alias for Enter on Save button)
 - `Escape` → Cancel/discard
 - `Tab` → Next field
 - `Shift+Tab` → Previous field
 
 ### Visual Content Descriptions
 
-**contacts-add.png:** Screenshot of adding a contact in SOGo 5's address book interface.
+**contacts-add.png:** This static screenshot shows adding a contact in SOGo 5's address book interface.
 
-- **Frame 1 (0-1.7s):** Contacts module view showing existing contacts (address book list on left, contact items in main view)
-- **Frame 2 (1.7-3.5s):** "+" button clicked (highlighted), blank contact form appears with fields for First Name, Last Name, Email, Phone, Company, Job Title
 
-**Screen Reader Alternative:** If you cannot view this GIF, please use the **Screen Reader Workflow** section above.
+**Screen Reader Alternative:** If you cannot view this image, please use the **Screen Reader Workflow** section above.
 
-**Duration:** 3.5 seconds, 2 frames  
-**File size:** 18 KB
 
 ### High Contrast Mode
 
-SOGo 5 currently does not have built-in high contrast mode. Workarounds for low-vision users:
+SOGo 5 supports theme customization (light/dark mode) via user preferences. Workarounds for low-vision users:
 
 **Browser/OS-Level High Contrast:**
 1. **Windows:** `Win+Ctrl+C` toggles high contrast → Settings → Ease of Access → High Contrast

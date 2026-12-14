@@ -4,27 +4,20 @@
 
 SOGo 5 supports full keyboard navigation. No mouse required for completing this task.
 
-| Action | Keyboard Shortcut | Notes |
-|--------|--------------------------------------|------------------------------|
-| Navigate modules | `Tab` / `Shift+Tab` | Cycles through Mail, Calendar, Contacts |
-| Open compose | `c` | Compose new email |
-| New event | `e` | Create calendar event |
-| Refresh | `r` | Refresh inbox |
-| Navigate messages | `j` (next) / `k` (previous) | Gmail-style navigation |
-| Open message | `Enter` | Select and open |
-| Reply | `r` | Reply to current message |
-| Forward | `f` | Forward current message |
-| Delete | `d` | Move to trash |
-| Archive | `a` | Archive message |
-| Mark read/unread | `.` / `,` | Toggle read status |
-| Star | `s` | Mark as important |
-| Escape | Cancel/close dialog | Cancel current action |
+| Action | Keyboard | Notes |
+|--------|----------|-------|
+| Move between controls | `Tab` / `Shift+Tab` | Forward / backward through the page's controls |
+| Activate a control | `Enter` or `Space` | Opens buttons, links and menu items |
+| Close a dialog without saving | `Escape` | Does not erase what you typed |
+| Return to the top of the page | `Ctrl+Home` (German keyboards: `Strg+Pos1`) | Regain your orientation |
+
+SOGo has **no single-key or Ctrl-style application shortcuts** — never document any. Only the keys above and the native arrow-key behaviour of lists, grids and drop-downs exist.
 
 **Screen Reader Navigation Order:**
-1. Sidebar navigation → `Tab` to enter
-2. Module content → `Arrow keys` to navigate
-3. Action buttons → `Space` or `Enter` to activate
-4. Forms → `Tab` between fields, arrows for dropdowns
+1. Top navigation — `Tab` (possibly several times) until you hear the module name
+2. Module content — arrow keys to move, `Enter` to open
+3. Action buttons — `Enter` or `Space` to activate
+4. Forms — `Tab` between fields, arrow keys for drop-downs
 
 ### You should hear: [Topic]
 
@@ -52,4 +45,4 @@ This section describes the workflow for screen reader users (JAWS, NVDA, VoiceOv
 
 ### High Contrast Mode
 
-SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: Settings button (gear icon) → General → Theme → Dark/High Contrast.
+Contrast and dark themes come from the operating system or browser — Windows `Win+Ctrl+C` (German keyboards: `Win+Strg+C`), macOS *Increase contrast*, or a browser extension such as Dark Reader. If the app offers its own dark theme, switch it in its settings; the navigation described above still applies.
