@@ -144,6 +144,19 @@ Binden Sie den Server in Ihrem MCP-Client als **stdio**-MCP-Server ein:
 }
 ```
 
+## Barrierefreiheit
+
+- Alles auf dieser Seite passiert in Thunderbirds eigenen Dialogen und Menüs:
+  `Tab` wechselt zwischen Feldern und Schaltflächen, `Enter` bestätigt,
+  `Escape` bricht ab.
+- Verlieren Sie die Orientierung, drücken Sie `Strg+Pos1`, um zum
+  Seitenanfang zurückzukehren.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom
+  Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“
+  oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes
+  dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene
+  Bedienung gilt weiterhin.
+
 ## Weiterführend
 
 - [Verwendung](./usage.md) — archivieren, suchen, wiederherstellen.
