@@ -30,6 +30,8 @@ Die Verkabelung liegt in `services/tuwunel.yml` der Compose-Kette; der
 Service-Key heißt bewusst weiter `synapse` (Broker und Element erreichen
 `http://synapse:8008`), der Container heißt `opensme-tuwunel`.
 
+### Die Knöpfe
+
 | Variable | Bedeutung |
 |---|---|
 | `MATRIX_DOMAIN` | **der einzige Chat-Host-Knopf**: server_name und Router-Regelleitlinien laufen identisch daraus (Default `matrix.home.<apex>`); Tuwunel friert den Servernamen beim Erststart in die Datenbank ein |
@@ -38,11 +40,15 @@ Service-Key heißt bewusst weiter `synapse` (Broker und Element erreichen
 | `TUWUNEL_RATE_LIMITING__LOGIN__ACCOUNT__*` | Token-Bucket auf **erfolgreiche** Logins; das Overlay hebt ihn an (10 Burst, einer pro ~50 s), sonst hungert sich ein neu startender Bot selbst aus (429) |
 | `TUWUNEL_CONFIG` | Identity-Provider-Schicht (`services/tuwunel.config/oidc.toml`, role-gerendert, 0600, `userid_claims=["email","sub"]`); die Auswahl läuft über die Umgebung, nicht über `-c`, weil sonst der Health-Check des Images die Konfiguration nicht sieht |
 
+### Die Broker-Appservice
+
 Der API-Broker meldet sich als **Application Service** an (`_broker*`-virtuelle
 Nutzer, ohne Passwörter). Das Registrierungsfile setzt `url: null` — ein
 **fehlendes** `url`-Feld bricht den gesamten Appservice-Loader (nur ein
 Log-Log), das erfahren am Cutover-Tag. Als Datei liegt es mit Modus `0600`,
 das Token ist identisch mit `INTERCOM_BROKER_MATRIX_AS_SECRET`.
+
+### Bootstrap (frischer Server)
 
 Bootstrap: `scripts/chat-bootstrap.py` (stdlib-only) registriert den Bot-Nutzer
 und legt `#support` an — idempotent.
@@ -61,3 +67,15 @@ Die Laufzeit-Journey `tests/05-e2e/tuwunel_chat.py` prüft gegen einen live
 Server (Discovery, Token-Ablehnung, Wegwerf-Registrierung, Raum, Nachricht →
 Sync, Appservice-Kapitel); der Layer-0-Vertrag
 `tests/00-static/check_chat_tuwunel.py` bewacht die Umstiegs-Entscheidungen.
+
+## Barrierefreiheit
+
+- Nachrichtenfeld, Raumliste und Senden-Button sind gewöhnliche
+  Bedienelemente: `Tab` erreicht sie, `Enter` sendet.
+- Verlieren Sie die Orientierung, drücken Sie `Strg+Pos1`, um zum
+  Seitenanfang zurückzukehren.
+- **Hochkontrast und Dunkelmodus:** Kontrast und dunkle Themes kommen vom
+  Betriebssystem oder Browser — Windows `Win+Strg+C`, macOS „Kontrast erhöhen“
+  oder eine Browser-Erweiterung wie Dark Reader. Bietet die App ein eigenes
+  dunkles Theme, schalten Sie es in den Einstellungen; die oben beschriebene
+  Bedienung gilt weiterhin.
