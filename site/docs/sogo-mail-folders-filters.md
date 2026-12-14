@@ -33,7 +33,7 @@ Click **Mail** in the sidebar. Your folders are listed on the left:
 
 ### Step 2: Create a New Folder
 
-1. Right-click on any folder (e.g., Inbox)
+1. Click the three-dot menu (⋯) next to any folder (e.g., Inbox)
 2. Select **New Folder** or **Add Folder**
 3. Enter a name (e.g., "Projects", "Clients", "Archive")
 4. Click **OK**
@@ -44,7 +44,7 @@ Alternatively, click the **+** icon next to the folder list header.
 
 To organize further, create subfolders:
 
-1. Right-click on a folder you created
+1. Click the three-dot menu (⋯) next to a folder you created
 2. Select **New Subfolder**
 3. Name it (e.g., "Projects/Active", "Projects/Completed")
 
@@ -61,13 +61,13 @@ To organize further, create subfolders:
 ### Step 4: Move Messages to Folders
 
 **Drag and drop:** Click a message and drag it onto a folder
-**Right-click:** Right-click a message → **Move to folder** → select destination
+**Three-dot menu (⋯):** Click the three-dot menu (⋯) next to a message → **Move to folder** → select destination
 **Keyboard:** Select messages, press `V`, then choose folder
 
 ### Step 5: Rename or Delete a Folder
 
-- **Rename:** Right-click folder → **Rename**
-- **Delete:** Right-click folder → **Delete** (empties folder first)
+- **Rename:** Three-dot menu (⋯) next to folder → **Rename**
+- **Delete:** Three-dot menu (⋯) next to folder → **Delete** (empties folder first)
 
 :::warning
 Deleting a folder also deletes all messages inside it.
@@ -84,7 +84,7 @@ Filters run when email arrives — before you see it in your inbox.
 1. Click the **gear icon** ⚙ (Settings) in the top toolbar
 2. Select **Mail** → **Filters**
 
-![Mail filters settings](./assets/01-mail-filters.png)
+![Mail filters settings](./assets/mail-filters.png)
 
 ### Step 2: Create a New Filter
 
@@ -180,10 +180,10 @@ SOGo 5 supports full keyboard navigation for mail folders and filters.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|--------------------------------------|------------------------------|
-| Navigate to Mail | `Alt+M`, `Tab` to Mail |
-| Open folder management | Right-click folder, gear icon |
-| Create folder | `Ctrl+Shift+N` |
-| Open filters | `F` or gear icon → Filters |
+| Navigate to Mail | `Tab` to Mail, then `Enter` |
+| Open folder management | Three-dot menu (⋯) next to folder |
+| Create folder | `Tab` to the folder menu, `Enter` |
+| Open filters | `F` or three-dot menu (⋯) → Filters |
 | Create new filter | `Ctrl+F` or "+" button |
 | Navigate filter conditions | `Tab` between fields |
 | Add action | `A` to add, `D` to delete action |
@@ -193,18 +193,18 @@ SOGo 5 supports full keyboard navigation for mail folders and filters.
 **Setting Up Mail Folders and Filters**
 
 **Step 1: Navigate to Mail Module**
-1. `Alt+M` to focus sidebar
+1. `Tab` to reach the sidebar
 2. Arrow keys to "Mail"
 3. `Enter` to open mail view
 
 **Step 2: Create Folder**
-1. Right-click on mail account or press gear icon
-2. Navigate to "New Folder" or press `Ctrl+Shift+N`
+1. Click three-dot menu (⋯) next to mail account
+2. `Tab` to the folder menu and open it with `Enter`
 3. Type folder name
 4. Press `Enter` to create
 
 **Step 3: Open Filters**
-1. Gear icon settings
+1. Three-dot menu (⋯) settings
 2. Arrow to "Filters"
 3. Press `Enter`
 
@@ -228,9 +228,14 @@ SOGo 5 supports full keyboard navigation for mail folders and filters.
 | "Action, list grid" | Available filter actions | Arrow to select action |
 | "Filter saved" | Success | Filter now active |
 
+### Visual Content Descriptions
+
+**folders-filters.png:** This static screenshot shows creating mail folders and filters.
+
+
 ### High Contrast Mode
 
-SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: Settings button (gear icon) → General → Theme → Dark/High Contrast.
+SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: three-dot menu (⋯) → General → Theme → Dark/High Contrast.
 
 - **Orientation:** if you lose your place, press `Ctrl+Home` (German keyboards:
   `Strg+Pos1`) to return to the top of the page and navigate from there.

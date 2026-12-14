@@ -35,7 +35,7 @@ The folder list shows your default folders:
 
 ### Step 3: Create a New Folder
 
-1. Right-click in the folder list area
+1. Click the three-dot menu (⋯) in the folder list area
 2. Select **New Folder** from the context menu
 3. Enter a folder name
 4. Click **Create**
@@ -60,9 +60,9 @@ Folder changes are synchronized with the server immediately. Your folder structu
 
 | Action | How To |
 |--------|--------|
-| **Rename** | Right-click folder → Rename |
-| **Delete** | Right-click folder → Delete (cannot delete default folders like Inbox) |
-| **Empty Trash** | Right-click Trash → Empty Trash |
+| **Rename** | Three-dot menu (⋯) next to folder → Rename |
+| **Delete** | Three-dot menu (⋯) next to folder → Delete (cannot delete default folders like Inbox) |
+| **Empty Trash** | Three-dot menu (⋯) next to Trash → Empty Trash |
 
 ## Troubleshooting
 
