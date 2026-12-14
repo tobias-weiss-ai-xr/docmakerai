@@ -42,8 +42,13 @@ test.describe('404 pages (site root)', () => {
   test('404 page has back-to-home link', async ({ page }) => {
     await page.goto('non-existent/');
 
-    // Should have a way to get back — the navbar brand links to the docs home
-    const homeLinks = page.locator('.navbar__brand[href*="/sogo"]');
-    expect(await homeLinks.count()).toBeGreaterThan(0);
+    // Should have a way to get back — the navbar brand links to the site
+    // root. Outside the SOGo versions it no longer jumps into /sogo5/ (#35);
+    // the landing page lists every documented tool.
+    const home = new URL(
+      process.env.PLAYWRIGHT_BASE_URL ??
+        'https://tobias-weiss-ai-xr.github.io/docmakerai/',
+    ).pathname;
+    await expect(page.locator(`.navbar__brand[href="${home}"]`)).toHaveCount(1);
   });
 });
