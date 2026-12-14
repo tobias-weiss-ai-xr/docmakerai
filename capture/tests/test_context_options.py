@@ -86,3 +86,14 @@ def test_worker_uses_shared_chromium_args() -> None:
     import capture.run_single_screenshot as worker
 
     assert worker.chromium_args is mod.chromium_args
+
+
+def test_chromium_args_rejects_bare_tokens(monkeypatch: pytest.MonkeyPatch) -> None:
+    # shlex-splitting an unquoted "--host-resolver-rules=MAP host 127.0.0.1"
+    # yields a bare hostname, which Playwright rejects as "a page to be
+    # opened" — name the mistake instead of letting Chromium fail opaquely.
+    monkeypatch.setattr(
+        mod, "CHROMIUM_ARGS", ["--host-resolver-rules=MAP", "vhrz2392.hrz.uni-marburg.de"]
+    )
+    with pytest.raises(SystemExit, match=r"must start with '--'.*vhrz2392\.hrz\.uni-marburg\.de"):
+        mod.chromium_args()

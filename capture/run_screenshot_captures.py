@@ -995,6 +995,13 @@ async def record_password_change(context: BrowserContext) -> Path | None:
 
 def chromium_args() -> list[str]:
     """Chromium launch arguments for the login check and every workflow."""
+    bare = [a for a in CHROMIUM_ARGS if not a.startswith("--")]
+    if bare:
+        raise SystemExit(
+            "SOGO_CHROMIUM_ARGS: every argument must start with '--' (quote rules that "
+            "contain spaces, e.g. \"'--host-resolver-rules=MAP host 127.0.0.1'\"); got "
+            f"{bare}"
+        )
     return [*CHROMIUM_ARGS, "--disable-dev-shm-usage", "--no-first-run"]
 
 
