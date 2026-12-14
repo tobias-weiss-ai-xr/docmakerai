@@ -26,8 +26,6 @@ meeting — directly from the event creation dialog.
 1. Open the **Calendar** module
 2. Click **+** to create a new event, or click an existing event to edit
 
-![Event dialog with attendee options](./assets/01-event-dialog.png)
-
 ### Step 2: Open Free/Busy View
 
 1. In the event dialog, click the **Attendees** section
@@ -38,7 +36,7 @@ meeting — directly from the event creation dialog.
 
 1. In the free/busy grid, click **Add Person** or **Check Availability**
 
-![Free/busy availability grid](./assets/02-freebusy-grid.png)
+![Free/busy availability grid](./assets/freebusy.png)
 
 2. Start typing a colleague's name
 3. Select them from the auto-complete list
@@ -105,12 +103,13 @@ anyone in your organization who shares calendar availability.
 SOGo 5 supports full keyboard navigation for free/busy lookup features.
 
 | Action | Keyboard Shortcut | Notes |
-|--------|-------------------|-------|
-| Open Calendar module | `Alt+C` | From any module |
-| Create new event | `Ctrl+N` or `Tab` then `Enter` on + button | Opens event creation dialog |
-| Open Attendees section | `Tab` to Attendees field | Section within event dialog |
-| Add a colleague | `Tab` to the attendee field, type the name | Activates autocomplete |
-| Read availability | `Tab` through attendee rows | Availability shows per person |
+|--------|----------------------------------|---------------------------|
+| Open Calendar module | `Tab` to Calendars, then `Enter` | From any module |
+| Create new event | `Tab` to **Create Event**, then `Enter` | Opens event creation dialog |
+| Open Participants section | `Tab` to the Participants field | Section within event dialog |
+| Open availability view | `Tab` to the availability button, then `Enter` | Opens the availability grid |
+| Add Person to grid | `Tab` to Add Person, then `Enter` | Activates autocomplete field |
+| Move through controls | `Tab` / `Shift+Tab` | The time grid itself is not keyboard-focusable |
 | Select available time slot | `Enter` on an available slot | Locks the meeting time |
 | Confirm event | `Tab` to Save, then `Enter` | Creates the event |
 
@@ -119,18 +118,18 @@ SOGo 5 supports full keyboard navigation for free/busy lookup features.
 **Free/Busy Lookup: Checking Colleague Availability for a Meeting**
 
 **Step 1: Open Calendar Module**
-- Press `Alt+C` to navigate to the Calendar module
+- `Tab` to the Calendars module button, then `Enter`
 - You should hear: "Calendar, module heading"
 
 **Step 2: Create a New Event**
-- Press `Ctrl+N` to create a new event, or tab to the + button and press `Enter`
+- `Tab` to the **Create Event** button and press `Enter`
 - You should hear: "New event dialog"
 - The event dialog opens with fields for title, date, time, and attendees
 
-**Step 3: Open Attendees Section**
+**Step 3: Open Participants Section**
 - Press `Tab` repeatedly to navigate through event fields (title, date, time)
-- Stop when you reach the Attendees section
-- You should hear: "Attendees, section"
+- Stop when you reach the Participants section
+- You should hear: "Participants"
 
 **Step 4: Open Free/Busy View**
 - Press `Tab` to reach the Free/Busy or Availability button
@@ -149,7 +148,7 @@ SOGo 5 supports full keyboard navigation for free/busy lookup features.
 - Use `Tab` to move between colleague rows in the grid
 - Use `Left`/`Right` arrow keys to move across time slots
 - You should hear each slot: "10:00 AM, available" or "11:00 AM, busy"
-- Color meanings are conveyed as text: "Available (green)", "Busy (red)", "Tentative (yellow)", "No data (white)"
+- Statuses are announced as text ("Available", "Busy", "Tentative") — you never have to rely on colors
 - Repeat for each colleague added
 
 **Step 7: Select a Common Available Slot**
@@ -174,16 +173,17 @@ SOGo 5 supports full keyboard navigation for free/busy lookup features.
 | "Person added to grid" | Colleague's schedule is loaded | Continue adding more or find a slot |
 | "10:00 AM, available" | Time slot is free | Select this slot for the meeting |
 | "2:00 PM, busy" | Time slot is occupied | Move to a different time slot |
-| "No data, white" | Free/busy not shared | Ask colleague to enable sharing or contact admin |
+| "No data" (row without entries) | Free/busy not shared | Ask colleague to enable sharing or contact admin |
 | "Event saved" | Meeting is created | Event is on your calendar |
 
 ### Visual Content Descriptions
 
-**[freebusy.png]:** Screenshot of checking colleague availability in the event dialog.
+**[freebusy.png]:** Static screenshot of adding an attendee with their availability (busy) status in the SOGo 5 event dialog.
+
 
 ### High Contrast Mode
 
-SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: Settings button (gear icon) → General → Theme → Dark/High Contrast.
+SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: three-dot menu (⋯) → General → Theme → Dark/High Contrast.
 
 - **Orientation:** if you lose your place, press `Ctrl+Home` (German keyboards:
   `Strg+Pos1`) to return to the top of the page and navigate from there.

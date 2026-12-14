@@ -28,7 +28,7 @@ configuring reminders so you never miss them.
 1. Open the **Calendar** module
 2. Click the **+** (plus) button or double-click a time slot
 
-![Calendar week view](./assets/01-calendar-recurring-view.png)
+![Recurring event configuration](./assets/calendar-recurring.png)
 
 3. The new event dialog appears
 
@@ -42,8 +42,6 @@ Fill in:
 ### Step 3: Configure Recurrence
 
 Click the **Repeat** or **Recurrence** section to expand it:
-
-![Recurrence options in event dialog](./assets/02-recurrence-options.png)
 
 | Option | Description | Example Use |
 |:-------|:------------|:-------------|
@@ -73,8 +71,6 @@ repetition:
 
 Click **Save**. The event is created with a recurrence icon 🔄
 indicating it repeats.
-
-![Recurring event saved in calendar](./assets/03-recurring-saved.png)
 
 ## Part 2: Adding Alarms (Reminders)
 
@@ -170,26 +166,26 @@ SOGo 5 supports full keyboard navigation for recurring events.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|--------------------------------------|------------------------------|
-| Navigate to Calendar | `Alt+M`, `Tab` to Calendar |
+| Navigate to Calendar | `Tab` to Calendars, then `Enter` |
 | Create new event | `N` or `+` |
-| Open recurrence settings | `Ctrl+Shift+R` or Tab to recurrence |
+| Open recurrence settings | `Tab` to the recurrence field |
 | Set frequency | Arrow keys (Daily/Weekly/Monthly/Yearly) |
 | Set recurrence end | Tab to end fields |
 | Set interval | Arrow key + Tab |
-| Save recurring event | `Ctrl+S` or `Enter` |
+| Create the recurring event | `Tab` to **Create Event**, then `Enter` |
 
 ### Screen Reader Workflow
 
 **Creating Recurring Event**
 
 **Step 1: Create New Event**
-1. `Alt+M` to focus sidebar
+1. `Tab` to reach the sidebar
 2. Arrow keys to "Calendar"
 3. Press `N` or `+` for new event
 
 **Step 2: Open Recurrence Settings**
 1. Event dialog opens
-2. Tab to "Recurrence" label or press `Ctrl+Shift+R`
+2. Tab to the recurrence field
 3. Press `Space` to expand recurrence section
 
 **Step 3: Set Recurrence Frequency**
@@ -203,8 +199,8 @@ SOGo 5 supports full keyboard navigation for recurring events.
 3. Tab to end date/occurrence count
 4. Specify when recurrence should end
 
-**Step 5: Save Recurring Event**
-1. Tab to "Save" button
+**Step 5: Create Recurring Event**
+1. Tab to the "Create Event" button
 2. Press `Enter`
 3. You should hear a confirmation that the series was created
 
@@ -221,15 +217,12 @@ SOGo 5 supports full keyboard navigation for recurring events.
 
 ### Visual Content Descriptions
 
-**calendar-recurring.png:** Screenshot showing the recurring event configuration dialog.
+**calendar-recurring.png:** Static screenshot of the event dialog with the recurrence frequency dropdown open.
 
-- **Frame 1 (0-0.8s):** Create event dialog open with title, date, time fields filled
-- **Frame 2 (0.8-2.2s):** Recurrence section expanded, frequency dropdown showing "Weekly" selected, interval set to "Every 1 week", specific weekdays checked (Monday, Wednesday, Friday)
-- **Frame 3 (2.2-3.2s):** Event details saved, confirmation showing recurring icon in calendar, series indicator visible
 
 ### High Contrast Mode
 
-SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: Settings button (gear icon) → General → Theme → Dark/High Contrast.
+SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: three-dot menu (⋯) → General → Theme → Dark/High Contrast.
 
 - **Orientation:** if you lose your place, press `Ctrl+Home` (German keyboards:
   `Strg+Pos1`) to return to the top of the page and navigate from there.

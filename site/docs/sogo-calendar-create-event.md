@@ -25,7 +25,7 @@ including setting time, adding attendees, and configuring reminders.
 In the sidebar navigation on the left, click **Calendar**
 to open the calendar view.
 
-![Calendar module in sidebar](./assets/01-calendar-create-view.png)
+![Creating a new calendar event](./assets/calendar-create-event.png)
 
 The calendar opens in **Week view** by default. You can switch between
 Day, Week, Month, and Year views using the buttons in the top toolbar.
@@ -131,22 +131,22 @@ You have successfully created a calendar event. You can now:
 SOGo 5 supports full keyboard navigation for calendar events.
 
 | Action | Keyboard Shortcut | Notes |
-|--------|-------------------|-------|
-| Navigate to Calendar | `Alt+M`, then `Tab` | Jump to the Calendar module |
-| New event | `e` | Opens event dialog |
-| Switch views | `d`, `w`, `m`, `y` | Day, Week, Month, Year |
+|--------|----------------------------------|---------------------------|
+| Navigate to Calendar | `Tab` to Calendars, then `Enter` |
+| New event | `Tab` to **Create Event**, then `Enter` | Opens event dialog |
+| Switch views | `Tab` to the view buttons in the toolbar, then `Enter` | Day, Week, Month, Year |
 | Navigate calendar | `Arrow keys` | Move through days/times |
 | Select time slot | `Enter` | Opens event dialog |
-| Next/prev day | `J` / `K` | Navigate calendar |
+| Next/prev day | `Tab` to the navigation buttons, then `Enter` | Navigate the calendar |
 | Open dialog | `Enter` | Edit event |
-| Save event | `Ctrl+S` or `Enter` | Save and close |
+| Save event | `Tab` to **Save**, then `Enter` | Save and close |
 
 ### Screen Reader Workflow
 
 This section describes creating a calendar event using keyboard and screen reader.
 
 **Step 1: Navigate to Calendar Module**
-1. `Tab` or `Alt+M` to reach sidebar
+1. `Tab` to reach the sidebar
 2. Arrows to "Calendar" - `Enter` to activate
 3. You should hear: "Calendar, week view"
 4. Arrows to navigate to desired day
@@ -154,15 +154,14 @@ This section describes creating a calendar event using keyboard and screen reade
 **Step 2: Create Event (Three Methods)**
 
 **Method 1: Plus button**
-- `e` or `Shift+E` to focus New Event button
+- `Tab` to the **Create Event** button
 - You should hear: "New Event, button"
 - `Enter` to activate - opens event dialog
 
-**Method 2: Double-click time slot**
-- Arrows to navigate calendar grid (navigation described below)
-- Locate desired time slot (e.g., Monday 10:00)
-- Double-click with `Enter` twice quickly OR use `Shift+Enter` then `Enter`
-- You should hear: "Event dialog, Title field, edit"
+**Method 2: Double-click time slot** *(mouse only)*
+- Locate the desired time slot (e.g., Monday 10:00)
+- Double-click it
+- Keyboard users: use the **Create Event** button instead (`Tab`, then `Enter`)
 
 **Method 3: Date picker plus button**
 - `Tab` to mini-calendar on left side
@@ -188,12 +187,12 @@ Form fields appear in this order (screen reader focus sequence):
 
 4. **End time** - same format as start
 
-5. **Calendar dropdown** - select "Personal"
+5. **Calendar dropdown** - select your calendar (its name is your account abbreviation)
 
 6. **Category dropdown** - select color-coded category
 
-7. **Attendees section** - optional
-   - For adding people: `Tab` to Attendees, `Enter` to expand
+7. **Participants section** - optional
+   - For adding people: `Tab` to Participants, `Enter` to expand
    - Type first letters of name, `Arrow` to choose
    - `Enter` to select
 
@@ -223,30 +222,21 @@ Form fields appear in this order (screen reader focus sequence):
 | "Calendar updated" | Existing event modified | Changes saved successfully |
 
 **Keyboard Shortcuts in Event Dialog:**
-- `Ctrl+Enter` or `Cmd+Enter` → Save and close
 - `Escape` → Cancel/discard
 - `Tab` → Next field
 - `Shift+Tab` → Previous field
-- `Ctrl+Shift+S` → Save (alias)
 
 ### Visual Content Descriptions
 
-**calendar-create-event.png:** Screenshot of creating a calendar event in SOGo 5's week view.
+**calendar-create-event.png:** Static screenshot of the filled event dialog (title, time, location) in SOGo 5.
 
-- **Frame 1 (0-1.2s):** Calendar grid in week view with Monday 10:00 highlighted (focus ring)
-- **Frame 2 (1.2-2.4s):** Event dialog opens from double-click, cursor in Title field
-- **Frame 3 (2.4-3.6s):** Title "Team Standup" and location "Conference Room B" entered
-- **Frame 4 (3.6-4.8s):** Alarm/Reminder section expanded, "15 minutes before" selected
-- **Frame 5 (4.8-6.3s):** Save button clicked, event appears on calendar grid labeled "Team Standup" at Monday 10:00
 
-**Screen Reader Alternative:** If you cannot view this GIF, please use the **Screen Reader Workflow** section above. It provides the same information in text format suitable for screen readers.
+**Screen Reader Alternative:** If you cannot view this image, please use the **Screen Reader Workflow** section above. It provides the same information in text format suitable for screen readers.
 
-**Duration:** 6.3 seconds, 5 frames  
-**File size:** 171 KB
 
 ### High Contrast Mode
 
-SOGo 5 currently does not have built-in high contrast mode. Workarounds for low-vision users:
+SOGo 5 supports theme customization (light/dark mode) via user preferences. Workarounds for low-vision users:
 
 **Browser/OS-Level High Contrast:**
 1. **Windows:** `Win+Ctrl+C` toggles high contrast → Settings → Ease of Access → High Contrast
