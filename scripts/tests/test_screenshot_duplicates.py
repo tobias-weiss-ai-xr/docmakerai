@@ -38,25 +38,11 @@ from capture.detect_changes import DEFAULT_THRESHOLD, find_duplicates  # noqa: E
 # Remove a name from this set when its re-capture lands — the gate then
 # covers it again.
 BROKEN_V6_LEGACY = {
-    "calendar-edit-delete.png",
-    "calendar-subscribe.png",
     "calendar-share.png",
-    "calendar-views.png",
     "calendar-ical.png",
-    "contacts-add.png",
-    "contacts-edit-delete.png",
     "contacts-import-export.png",
     "global-search.png",
-    "logout.png",
-    "mail-compose.png",
-    "mail-filters.png",
-    "mail-folder-management.png",
-    "mail-read.png",
     "mail-reply-forward-delete.png",
-    "mail-signatures.png",
-    "password-change.png",
-    "preferences.png",
-    "vacation.png",
 }
 
 ASSET_DIRS = sorted(
