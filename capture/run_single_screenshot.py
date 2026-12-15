@@ -136,7 +136,15 @@ async def run_one(module_path: str, fn_name: str):
     browser = await p.chromium.launch(headless=True, args=chromium_args())
     # Use mod's own setup so VIDEO_* markers share one module instance
     # (importing from the package would create a second, marker-less copy).
-    ctx = await mod.setup_authenticated_context(browser, video_dir)
+    # Login-page workflows need a context WITHOUT a session (matched by stem,
+    # like the clip/PNG file names).
+    stem0 = fn_name[len("record_") :].replace("_", "-")
+    setup = (
+        mod.setup_anonymous_context
+        if stem0 in getattr(mod, "ANON_WORKFLOWS", ())
+        else mod.setup_authenticated_context
+    )
+    ctx = await setup(browser, video_dir)
     try:
         result = await fn(ctx)
         if result:

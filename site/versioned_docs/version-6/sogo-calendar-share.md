@@ -5,6 +5,7 @@ sidebar_label: "Share a Calendar"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Share a Calendar" description="Step-by-step tutorial to share your SOGo 6 calendar with colleagues and set permissions" keywords={["calendar sharing", "permissions", "collaboration", "delegation", "access control"]} />
 
@@ -25,29 +26,42 @@ and control what they can see or do.
 
 1. Click **Calendar** in the top navigation bar
 2. In the calendar list, click the **three-dot menu** (⋯) next to the calendar you want to share
-3. Select **Sharing…**
+3. Select **Sharing Settings** — the calendar's own menu, not the toolbar
 
-![Calendar settings with sharing options](./assets/01-calendar-settings.png)
+![The Calendar Sharing dialog with the permission levels](./assets/calendar-share.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/calendar-share.mp4"
+  poster="/docmakerai/clips/calendar-share.png"
+  captions="/docmakerai/clips/calendar-share.vtt"
+  alt="Short clip: opening the Sharing Settings dialog of a calendar in SOGo 6"
+  width="640"
+  height="400"
+/>
 
 Note: Your default calendar is not named "Personal" — it carries the account abbreviation assigned individually by the university computing center.
 
 ### Step 2: Enter the Person
 
-In the sharing dialog, enter the person who should receive the share directly:
+In the **Calendar Sharing** dialog, enter the person who should receive the share
+in the search field under **Add User**:
 
 1. Start typing the person's name or email address
 2. Select them from the auto-complete list
 
 ### Step 3: Set the Permission
 
-Choose the permission for the person you added — from view-only up to editing.
-For team collaboration, a permission that allows viewing as well as creating and
-editing events is usually sufficient.
+Choose the permission for the person you added from the permission list —
+**No Access**, **View Date/Time**, **View All Details** (default), **Respond**,
+**Modify Own Events** or **Modify All**. For team collaboration, a permission
+that allows viewing as well as creating and editing events (**Modify All**) is
+usually sufficient.
 
 ### Step 4: Confirm the Share
 
-Save the share. The person can now access your calendar according to the
-permission you set.
+Click **Share** to add the person. They appear in the **Shared with** list, and
+can now access your calendar according to the permission you set. Close the
+dialog with **Close**.
 
 ### Step 5: Verify (Optional)
 
@@ -75,7 +89,7 @@ who have been granted access.
 
 ## Remove or Change Sharing
 
-Open the **three-dot menu** (⋯) next to the calendar again and select **Sharing…**:
+Open the **three-dot menu** (⋯) next to the calendar again and select **Sharing Settings**:
 
 - **Change:** adjust the person's permission
 - **Remove:** delete the person's entry from the sharing list
@@ -98,10 +112,10 @@ SOGo 6 supports full keyboard navigation for calendar sharing features.
 | Open Calendar module | `Tab` to Calendars, then `Enter` | From any module |
 | Select a calendar | `Tab` then `Up`/`Down` | In the calendar list |
 | Open the three-dot menu (⋯) | `Tab` then `Enter` | Next to the selected calendar |
-| Choose **Sharing…** | Arrow keys, then `Enter` | Opens the sharing dialog |
+| Choose **Sharing Settings** | Arrow keys, then `Enter` | Opens the sharing dialog |
 | Enter the person | `Tab` to the input field, type | Autocomplete suggests users |
 | Set the permission | `Tab` to the permission control | Choose view-only or editing |
-| Save the share | `Tab` to Save, then `Enter` | Applies the share |
+| Confirm the share | `Tab` to **Share**, then `Enter` | Applies the share |
 | Close the dialog | `Escape` | Returns to calendar view |
 
 ### Screen Reader Workflow
@@ -116,7 +130,7 @@ SOGo 6 supports full keyboard navigation for calendar sharing features.
 - Press `Tab` to navigate the calendar list
 - Use `Up`/`Down` arrow keys to select the desired calendar
 - Press `Tab` to the three-dot menu (⋯) next to it, `Enter` to open
-- Arrow keys to "Sharing…", `Enter`
+- Arrow keys to "Sharing Settings", `Enter`
 
 ![The sharing dialog](./assets/calendar-share.png)
 
@@ -147,7 +161,7 @@ SOGo 6 supports full keyboard navigation for calendar sharing features.
 | Announcement | Meaning | Action |
 |-------------------------------|----------------------|-----------------|
 | "Calendar, module heading" | Calendar list is loaded | Begin navigation to the sharing dialog |
-| "Sharing…, menu item" | Sharing dialog is opening | Proceed to enter the person |
+| "Sharing Settings, menu item" | Sharing dialog is opening | Proceed to enter the person |
 | "Edit, autocomplete, suggestions available" | User search field is active | Type colleague's name and select from list |
 | "Modify, selected" | Permission level is set | Confirm or change the level |
 | "Saved successfully" | Share has been applied | Share is active — inform the user |

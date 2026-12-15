@@ -3,6 +3,7 @@ title: "Kontakte — Import & Export"
 description: "Kontakte mit dem vCard-Format in SOGo 6 übertragen"
 sidebar_label: "Import & Export"
 ---
+import VideoFallback from '@site/src/components/VideoFallback';
 
 # Kontakte — Import & Export
 
@@ -19,26 +20,39 @@ Migrieren Sie Kontakte zwischen Anwendungen mit vCard-Import/Export.
 
 Klicken Sie oben in der Navigationsleiste auf **Kontakte**, um das Adressbuch zu öffnen.
 
-### Schritt 2: Dreipunkt-Menü öffnen
+### Schritt 2: Dreipunkt-Menü des Adressbuchs öffnen
 
-Klicken Sie auf das **Dreipunkt-Menü** (⋯) über der Kontaktliste und wählen Sie die gewünschte Aktion (etwa **Exportieren** oder **Importieren**).
+Klicken Sie in der Seitenleiste auf das **Dreipunkt-Menü** (⋯) eines
+Adressbuchs — Import und Export wirken auf das ausgewählte Buch.
+
+![Das Dreipunkt-Menü eines Adressbuchs mit den Aktionen Import und Export](./assets/contacts-import-export.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/contacts-import-export.mp4"
+  poster="/docmakerai/clips/contacts-import-export.png"
+  captions="/docmakerai/clips/contacts-import-export-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
+  alt="Kurzclip: Dreipunkt-Menü eines Adressbuchs in SOGo 6 öffnen"
+  width="640"
+  height="400"
+/>
 
 ### Schritt 3: Kontakte exportieren
 
-1. Wählen Sie **Export** aus dem Dreipunkt-Menü
-2. Wählen Sie das zu exportierende Adressbuch aus
-3. Die Kontakte werden als `.vcf`-Datei (vCard) heruntergeladen
+1. Wählen Sie **Export** aus dem Dreipunkt-Menü des Adressbuchs
+2. Wählen Sie das Exportformat — **vCard 3.0** (Voreinstellung), **vCard 4.0**, **LDIF** oder **JSON**
+3. Klicken Sie auf **Start export** — die Kontakte werden als Datei heruntergeladen
+
+Der Export umfasst immer das gesamte Adressbuch.
 
 ### Schritt 4: Kontakte importieren
 
-1. Klicken Sie auf **Import** im Dreipunkt-Menü
-2. Wählen Sie die `.vcf`-Datei aus, die Sie importieren möchten
-3. Wählen Sie das Zieladressbuch aus
-4. Wählen Sie, wie mit Duplikaten umgegangen werden soll:
-   - **Überspringen** — Duplikate nicht importieren
-   - **Aktualisieren** — Vorhandene Kontakte mit importierten Daten ersetzen
-   - **Als neu hinzufügen** — Als separaten Kontakt importieren
-5. Klicken Sie auf **Importieren**, um zu beginnen
+1. Wählen Sie **Import** aus dem Dreipunkt-Menü des Zieladressbuchs
+2. Wählen Sie unter **Import target**, wohin die Kontakte importiert werden
+3. Wählen Sie unter **File format** das Format Ihrer Datei — **JSON**, **vCard 3.0**, **vCard 4.0** oder **LDIF**
+4. Wählen Sie die hochzuladende Datei aus
+5. Klicken Sie auf **Start import**
 
 :::info
 vCard (`.vcf`) ist das Standardformat zum Teilen von Kontakten zwischen Anwendungen wie Microsoft Outlook, Apple Kontakte, Gmail und mehr.
@@ -46,19 +60,25 @@ vCard (`.vcf`) ist das Standardformat zum Teilen von Kontakten zwischen Anwendun
 
 ## Importoptionen
 
-| Duplikatbehandlung | Beschreibung |
-|--------------------|-------------|
-| **Duplikate überspringen** | Ignoriert Kontakte mit derselben E-Mail-Adresse |
-| **Vorhandene aktualisieren** | Überschreibt vorhandene Kontaktdaten mit importierten Informationen |
-| **Alle hinzufügen** | Importiert alle Kontakte, erstellt ggf. Duplikate |
+Der Dialog **Import** bietet:
+
+| Option | Auswahl | Voreinstellung |
+|--------|---------|----------------|
+| **Import target** | Die Adressbücher, in die Sie schreiben dürfen | Das ausgewählte Adressbuch |
+| **File format** | JSON, vCard 3.0, vCard 4.0, LDIF | JSON |
+| **File** | Die hochzuladende Datei | — |
+
+Es gibt keine Duplikatbehandlung: Importieren Sie die Datei in ein leeres
+Adressbuch, wenn Sie Duplikate vermeiden möchten.
 
 ## Exportoptionen
 
-| Format | Beschreibung | Typische Größe (100 Kontakte) |
-|--------|-------------|-------------------------------|
-| **vCard 3.0** | Standard-vCard-Format | ~25 KB |
-| **vCard 4.0** | Neueres Format mit erweiterten Feldern | ~30 KB |
-| **CSV** | Kommagetrennte Werte für Tabellenkalkulationen | ~15 KB |
+| Format | Beschreibung |
+|--------|--------------|
+| **vCard 3.0** | Standard-vCard-Format, das fast jede Kontakte-Anwendung versteht (Voreinstellung) |
+| **vCard 4.0** | Neueres vCard-Format mit erweiterten Feldern |
+| **LDIF** | LDAP Data Interchange Format, z. B. für Verzeichnisdienste |
+| **JSON** | Strukturierter Datenaustausch |
 
 :::tip
 Um Ihr gesamtes Adressbuch zu sichern, exportieren Sie regelmäßig alle Kontakte in eine vCard-Datei und speichern Sie diese an einem sicheren Ort.
@@ -69,8 +89,8 @@ Um Ihr gesamtes Adressbuch zu sichern, exportieren Sie regelmäßig alle Kontakt
 | Problem | Mögliche Ursache | Lösung |
 |---------|-----------------|--------|
 | Import/Export-Aktionen nicht sichtbar | Funktion nicht aktiviert | Kontaktieren Sie Ihren Administrator |
-| Import schlägt fehl | Beschädigte vCard-Datei | Öffnen Sie die Datei in einem Texteditor und überprüfen Sie das Format |
-| Kontakte erscheinen doppelt | Duplikatbehandlung nicht ausgewählt | Wählen Sie beim Import „Duplikate überspringen" |
+| Import schlägt fehl | Falsches Dateiformat gewählt | Prüfen Sie unter **File format**, ob das Format zu Ihrer Datei passt (JSON, vCard 3.0, vCard 4.0, LDIF) |
+| Kontakte erscheinen doppelt | Dieselbe Datei mehrfach importiert | Importieren Sie in ein leeres Adressbuch, oder löschen Sie die Duplikate |
 | Bestimmte Felder fehlen | Formatinkompatibilität | Konvertieren Sie die vCard in das vCard 3.0-Format und wiederholen Sie den Vorgang |
 
 ## Fazit

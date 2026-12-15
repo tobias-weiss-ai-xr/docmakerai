@@ -5,6 +5,7 @@ sidebar_label: "Reply, Forward & Delete"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Mail — Reply, Forward & Delete" description="Step-by-step tutorial to manage emails by replying, forwarding, or deleting them in SOGo 6" keywords={["reply", "forward", "delete", "email management", "inbox"]} />
 
@@ -22,15 +23,25 @@ After reading an email, you can reply to it, forward it to others, or delete it.
 
 ### Step 1: Select the Email
 
-![Reply, forward, and delete actions in the toolbar](./assets/mail-reply-forward-delete.png)
+Click on the email you want to reply to — it opens in the reading pane.
 
-Click on the email you want to reply to.
+![The mail toolbar above an open message with the Reply, Forward and Delete actions](./assets/mail-reply-forward-delete.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/mail-reply-forward-delete.mp4"
+  poster="/docmakerai/clips/mail-reply-forward-delete.png"
+  captions="/docmakerai/clips/mail-reply-forward-delete.vtt"
+  alt="Short clip: opening a message in the inbox and the toolbar with the Reply, Forward and Delete actions"
+  width="640"
+  height="400"
+/>
 
 ### Step 2: Click Reply
 
-Click the **Reply** icon in the email viewer toolbar.
+Click the **Reply** icon in the toolbar above the open message.
 
-The reply composer opens with the recipient and subject pre-filled.
+The reply composer opens below the message with the recipient and subject
+prefilled (the subject starts with "RE:") and the original message quoted.
 
 ### Step 3: Write and Send
 
@@ -44,7 +55,10 @@ Click on the email you want to forward.
 
 ### Step 2: Click Forward
 
-Click the **Forward** icon.
+Click the **Forward** icon in the toolbar above the open message.
+
+The forward composer opens below the message with the subject prefilled
+(starting with "FWD:") and the original message attached as a quoted block.
 
 ### Step 3: Add Recipients
 
@@ -63,7 +77,8 @@ Click the **Delete** icon (trash can).
 The email is moved to the **Trash** folder.
 
 :::tip
-To permanently delete an email, empty the Trash folder by clicking the three-dot menu (⋯) next to it and selecting "Empty Trash".
+To permanently delete an email, open the **three-dot menu** (⋯) of the Trash
+folder in the sidebar and select **Empty folder**.
 :::
 
 ## Keyboard Shortcuts
@@ -75,14 +90,16 @@ To permanently delete an email, empty the Trash folder by clicking the three-dot
 | Forward | `Tab` to Forward, then `Enter` |
 
 :::warning
-Delete actions move emails to the Trash folder. To recover, select the Trash folder and drag the email back to Inbox.
+Delete actions move emails to the Trash folder. To recover, open the Trash
+folder, open the message and move it back to the Inbox with the folder menu
+in the toolbar.
 :::
 
 ## Troubleshooting
 
 | Issue | Possible Cause | Solution |
 |-------|---------------|----------|
-| Reply/Forward icon not visible | Email body already open | Close the compose window and try again |
+| Reply/Forward icon not visible | No message is open | Click a message first — the toolbar sits above the open message |
 | Email not in Trash after delete | Trash folder full | Empty the Trash folder first |
 | Reply bounces | Invalid recipient email | Verify the email address is correct |
 ## Accessibility

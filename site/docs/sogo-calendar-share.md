@@ -25,7 +25,7 @@ and control what they can see or do.
 
 1. Click **Calendar** in the top navigation bar
 2. In the calendar list, click the **three-dot menu** (⋯) next to the calendar you want to share
-3. Select **Sharing…**
+3. Select **Sharing Settings**
 
 ### Step 2: Choose a Calendar to Share
 
@@ -93,7 +93,7 @@ who have been granted access.
 
 ## Remove or Change Sharing
 
-Open the **three-dot menu** (⋯) next to the calendar again and select **Sharing…**:
+Open the **three-dot menu** (⋯) next to the calendar again and select **Sharing Settings**:
 
 - **Change:** adjust the person's permission
 - **Remove:** delete the person's entry from the sharing list
@@ -116,10 +116,10 @@ SOGo 5 supports full keyboard navigation for calendar sharing features.
 | Open Calendar module | `Tab` to Calendars, then `Enter` | From any module |
 | Select a calendar | `Tab` then `Up`/`Down` | In the calendar list |
 | Open the three-dot menu (⋯) | `Tab` then `Enter` | Next to the selected calendar |
-| Choose **Sharing…** | Arrow keys, then `Enter` | Opens the sharing dialog |
+| Choose **Sharing Settings** | Arrow keys, then `Enter` | Opens the sharing dialog |
 | Enter the person | `Tab` to the input field, type | Autocomplete suggests users |
 | Set the permission | `Tab` to the permission control | Choose view-only or editing |
-| Save the share | `Tab` to Save, then `Enter` | Applies the share |
+| Confirm the share | `Tab` to **Share**, then `Enter` | Applies the share |
 | Close the dialog | `Escape` | Returns to calendar view |
 
 ### Screen Reader Workflow
@@ -134,7 +134,7 @@ SOGo 5 supports full keyboard navigation for calendar sharing features.
 - Press `Tab` to navigate the calendar list
 - Use `Up`/`Down` arrow keys to select the desired calendar
 - Press `Tab` to the three-dot menu (⋯) next to it, `Enter` to open
-- Arrow keys to "Sharing…", `Enter`
+- Arrow keys to "Sharing Settings", `Enter`
 
 ![The sharing dialog](./assets/calendar-share.png)
 
@@ -165,7 +165,7 @@ SOGo 5 supports full keyboard navigation for calendar sharing features.
 | Announcement | Meaning | Action |
 |-------------------------------|----------------------|-----------------|
 | "Calendar, module heading" | Calendar list is loaded | Begin navigation to the sharing dialog |
-| "Sharing…, menu item" | Sharing dialog is opening | Proceed to enter the person |
+| "Sharing Settings, menu item" | Sharing dialog is opening | Proceed to enter the person |
 | "Edit, autocomplete, suggestions available" | User search field is active | Type colleague's name and select from list |
 | "Modify, selected" | Permission level is set | Confirm or change the level |
 | "Saved successfully" | Share has been applied | Share is active — inform the user |

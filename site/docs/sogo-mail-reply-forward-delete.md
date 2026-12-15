@@ -61,14 +61,15 @@ Click the **Delete** icon (trash can).
 The email is moved to the **Trash** folder.
 
 :::tip
-To permanently delete an email, empty the Trash folder by clicking the three-dot menu (⋯) next to it and selecting "Empty Trash".
+To permanently delete an email, open the **three-dot menu** (⋯) of the Trash
+folder in the sidebar and select **Empty folder**.
 :::
 
 ## Troubleshooting
 
 | Issue | Possible Cause | Solution |
 |-------|---------------|----------|
-| Reply/Forward button not visible | Email body already open | Close the compose window and try again |
+| Reply/Forward button not visible | No message is open | Click a message first — the toolbar sits above the open message |
 | Email not in Trash after delete | Trash folder full | Empty the Trash folder first |
 | Reply bounces | Invalid recipient email | Verify the email address is correct |
 ## Accessibility

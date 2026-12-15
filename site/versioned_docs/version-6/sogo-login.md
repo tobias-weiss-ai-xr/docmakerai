@@ -5,6 +5,7 @@ sidebar_label: "Getting Started"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Getting Started with SOGo 6" description="Get started with SOGo 6 — log in, navigate the interface, find preferences, and use the green Save button" keywords={["getting started", "login", "interface", "preferences", "save button", "SOGo 6"]} />
 
@@ -24,7 +25,16 @@ Once logged in, the SOGo interface is divided into three main areas:
 - **Top toolbar** — Module tabs, the three-dot menu (⋯), and your avatar (top right, for logging out).
 - **Main content area** — Where the active module's content is displayed.
 
-![SOGo 6 login page](./assets/00-login-page.png)
+![The SOGo 6 login page with the email field, language selector and Passkey option](./assets/login-page.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/login-page.mp4"
+  poster="/docmakerai/clips/login-page.png"
+  captions="/docmakerai/clips/login-page.vtt"
+  alt="Short clip: entering the email address on the SOGo 6 login page"
+  width="640"
+  height="400"
+/>
 
 ## Preferences (⋯)
 

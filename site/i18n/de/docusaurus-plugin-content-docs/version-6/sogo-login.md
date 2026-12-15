@@ -3,6 +3,7 @@ title: "Erste Schritte mit SOGo 6"
 description: "Erste Schritte mit SOGo 6 — Anmeldung, Bedienoberfläche, Einstellungen und der grüne Speichern-Button"
 sidebar_label: "Erste Schritte"
 ---
+import VideoFallback from '@site/src/components/VideoFallback';
 
 # Erste Schritte mit SOGo 6
 
@@ -20,7 +21,18 @@ Nach der Anmeldung besteht die SOGo-Oberfläche aus drei Hauptbereichen:
 - **Obere Symbolleiste** — Modul-Tabs, das Dreipunkt-Menü (⋯) und Ihr Avatar (oben rechts, zum Abmelden).
 - **Hauptbereich** — Hier wird der Inhalt des aktiven Moduls angezeigt.
 
-![SOGo 6-Anmeldeseite](./assets/00-login-page.png)
+![Die SOGo 6-Anmeldeseite mit E-Mail-Feld, Sprachauswahl und Passkey-Option](./assets/login-page.png)
+
+<VideoFallback
+  srcMp4="/docmakerai/clips/login-page.mp4"
+  poster="/docmakerai/clips/login-page.png"
+  captions="/docmakerai/clips/login-page-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
+  alt="Kurzclip: Eingabe der E-Mail-Adresse auf der SOGo 6-Anmeldeseite"
+  width="640"
+  height="400"
+/>
 
 ## Einstellungen (Dreipunkt-Menü)
 
