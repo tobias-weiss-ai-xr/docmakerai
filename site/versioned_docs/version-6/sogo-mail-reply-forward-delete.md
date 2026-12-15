@@ -5,6 +5,7 @@ sidebar_label: "Reply, Forward & Delete"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Mail — Reply, Forward & Delete" description="Step-by-step tutorial to manage emails by replying, forwarding, or deleting them in SOGo 6" keywords={["reply", "forward", "delete", "email management", "inbox"]} />
 

@@ -5,6 +5,7 @@ sidebar_label: "Share a Calendar"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Share a Calendar" description="Step-by-step tutorial to share your SOGo 6 calendar with colleagues and set permissions" keywords={["calendar sharing", "permissions", "collaboration", "delegation", "access control"]} />
 

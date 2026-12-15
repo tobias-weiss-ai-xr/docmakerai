@@ -3,6 +3,7 @@ title: "Kalender — Import & Export (iCal)"
 description: "Kalender mit dem iCal-Format (.ics) in SOGo 6 importieren und exportieren"
 sidebar_label: "Import & Export (iCal)"
 ---
+import VideoFallback from '@site/src/components/VideoFallback';
 
 # Kalender — Import & Export (iCal)
 

@@ -3,6 +3,7 @@ title: "Erste Schritte mit SOGo 6"
 description: "Erste Schritte mit SOGo 6 — Anmeldung, Bedienoberfläche, Einstellungen und der grüne Speichern-Button"
 sidebar_label: "Erste Schritte"
 ---
+import VideoFallback from '@site/src/components/VideoFallback';
 
 # Erste Schritte mit SOGo 6
 

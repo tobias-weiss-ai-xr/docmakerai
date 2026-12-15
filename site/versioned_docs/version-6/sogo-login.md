@@ -5,6 +5,7 @@ sidebar_label: "Getting Started"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Getting Started with SOGo 6" description="Get started with SOGo 6 — log in, navigate the interface, find preferences, and use the green Save button" keywords={["getting started", "login", "interface", "preferences", "save button", "SOGo 6"]} />
 

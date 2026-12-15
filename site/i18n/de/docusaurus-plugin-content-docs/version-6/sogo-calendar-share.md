@@ -3,6 +3,7 @@ title: "Kalender freigeben"
 description: "Ihren SOGo 6-Kalender mit Kollegen teilen und Berechtigungen festlegen"
 sidebar_label: "Kalender freigeben"
 ---
+import VideoFallback from '@site/src/components/VideoFallback';
 
 # Kalender freigeben
 

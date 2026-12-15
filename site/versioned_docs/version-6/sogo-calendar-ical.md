@@ -5,6 +5,7 @@ sidebar_label: "Import & Export (iCal)"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Calendar — Import & Export (iCal)" description="Step-by-step tutorial to import and export calendars using iCal (.ics) format in SOGo 6" keywords={["ical", "import", "export", "ics", "calendar sharing"]} />
 

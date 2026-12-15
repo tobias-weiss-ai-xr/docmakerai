@@ -3,6 +3,7 @@ title: "Kontakte — Import & Export"
 description: "Kontakte mit dem vCard-Format in SOGo 6 übertragen"
 sidebar_label: "Import & Export"
 ---
+import VideoFallback from '@site/src/components/VideoFallback';
 
 # Kontakte — Import & Export
 

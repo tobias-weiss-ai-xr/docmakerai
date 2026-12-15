@@ -5,6 +5,7 @@ sidebar_label: "Import & Export"
 ---
 
 import PageSEO from '@site/src/components/PageSEO';
+import VideoFallback from '@site/src/components/VideoFallback';
 
 <PageSEO title="Contacts — Import & Export" description="Step-by-step tutorial to transfer contacts using vCard format in SOGo 6" keywords={["contacts", "import", "export", "vcard", "vcf"]} />
 
