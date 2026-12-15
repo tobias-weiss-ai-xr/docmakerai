@@ -109,7 +109,7 @@ jobs:
           for i in $(seq 1 80); do
             runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&per_page=20" 2>/dev/null || echo '{}')
             state=$(jq -r '[.workflow_runs[]? | select(.path == ".github/workflows/deploy.yml")][0]
-                          | if . == null then "none" else "\(.status) \(.conclusion)"' <<<"$runs")
+                          | if . == null then "none" else "\(.status) \(.conclusion)" end' <<<"$runs")
             echo "deploy state: $state"
             case "$state" in
               "completed success"|"completed skipped"|"none") exit 0 ;;
