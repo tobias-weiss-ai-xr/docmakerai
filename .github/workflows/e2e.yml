@@ -41,7 +41,7 @@ jobs:
         working-directory: site
         run: npx playwright install --with-deps
 
-      # ── Pull requests: test THIS commit's build ───────────────────────────
+      # ── Test THIS commit's build (PRs and pushes to main) ────────────────
       # The CI workflow (ci.yml) builds the full EN+DE site for every PR and
       # uploads it as docusaurus-build-<sha>. Wait for that job (not the whole
       # run: python-tests queues much longer on the shared runner), then serve
@@ -51,15 +51,17 @@ jobs:
       # and only went green after merge (issue #36).
       - name: Wait for the CI build of this commit
         id: ci_build
-        if: github.event_name == 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
-          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          # PRs: the head sha (the merge commit will never match a workflow
+          # run); pushes: the pushed merge commit itself.
+          HEAD_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
         run: |
           set -euo pipefail
+          event="pull_request"; [ "${{ github.event_name }}" = "pull_request" ] || event="push"
           repo="$GITHUB_REPOSITORY"
           for i in $(seq 1 120); do
-            runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&event=pull_request&per_page=20" 2>/dev/null || echo '{}')
+            runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&event=$event&per_page=20" 2>/dev/null || echo '{}')
             run_id=$(jq -r '[.workflow_runs[]? | select(.path == ".github/workflows/ci.yml")]
                             | sort_by(.run_number) | last | .id // empty' <<<"$runs")
             if [ -n "$run_id" ]; then
@@ -85,7 +87,6 @@ jobs:
           exit 1
 
       - name: Download the CI build artifact
-        if: github.event_name == 'pull_request'
         uses: actions/download-artifact@v8
         with:
           name: docusaurus-build-${{ github.sha }}
@@ -93,53 +94,22 @@ jobs:
           run-id: ${{ steps.ci_build.outputs.run_id }}
           github-token: ${{ github.token }}
 
-      # ── Pushes to main: test the LIVE site ────────────────────────────────
-      # The deploy of this commit races this run; a half-updated site failed
-      # the suite twice (navbar links and dropdowns vanished mid-deploy). Wait
-      # for this commit's deploy workflow first (authenticated: the earlier
-      # anonymous poll was rate-limited on PRs and never saw a state).
-      - name: Wait for the Pages deploy of this commit
-        if: github.event_name == 'push'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          HEAD_SHA: ${{ github.sha }}
-        run: |
-          set -euo pipefail
-          repo="$GITHUB_REPOSITORY"
-          for i in $(seq 1 80); do
-            runs=$(gh api "repos/$repo/actions/runs?head_sha=$HEAD_SHA&per_page=20" 2>/dev/null || echo '{}')
-            state=$(jq -r '[.workflow_runs[]? | select(.path == ".github/workflows/deploy.yml")][0]
-                          | if . == null then "none" else "\(.status) \(.conclusion)" end' <<<"$runs")
-            echo "deploy state: $state"
-            case "$state" in
-              "completed success"|"completed skipped"|"none") exit 0 ;;
-              completed*) echo "::error::Pages deploy of $HEAD_SHA ended as '$state'"; exit 1 ;;
-            esac
-            sleep 15
-          done
-          echo "::error::Pages deploy did not settle within 20 minutes (state: $state)"
-          exit 1
-
       - name: Run Playwright tests
         working-directory: site
         env:
-          # PRs: the downloaded build, served below. main / manual: live site.
-          PLAYWRIGHT_BASE_URL: ${{ github.event_name == 'pull_request'
-            && 'http://localhost:4173/docmakerai/'
-            || 'https://tobias-weiss-ai-xr.github.io/docmakerai/' }}
+          # Both events test the downloaded artifact served on :4173.
+          PLAYWRIGHT_BASE_URL: http://localhost:4173/docmakerai/
         run: |
           set -euo pipefail
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            npx docusaurus serve --port 4173 --no-open > /tmp/serve.log 2>&1 &
-            SERVER_PID=$!
-            trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
-            for i in $(seq 1 30); do
-              curl -sf -o /dev/null http://localhost:4173/docmakerai/ && break
-              sleep 1
-            done
-            curl -sf -o /dev/null http://localhost:4173/docmakerai/ || { cat /tmp/serve.log; exit 1; }
-            echo "serving site/build on :4173"
-          fi
+          npx docusaurus serve --port 4173 --no-open > /tmp/serve.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            curl -sf -o /dev/null http://localhost:4173/docmakerai/ && break
+            sleep 1
+          done
+          curl -sf -o /dev/null http://localhost:4173/docmakerai/ || { cat /tmp/serve.log; exit 1; }
+          echo "serving site/build on :4173"
           npx playwright test
 
       - name: Upload test results
