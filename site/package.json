@@ -36,7 +36,7 @@
     "@playwright/test": "^1.65.2",
     "@types/react": "^19.3.4",
     "axe-core": "^4.14.1",
-    "typescript": "~6.0.2"
+    "typescript": "~7.1.2"
   },
   "browserslist": {
     "production": [
