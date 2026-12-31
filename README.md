@@ -100,6 +100,32 @@ python capture/optimize.py
 python capture/optimize.py --dry-run
 ```
 
+## Local development setup
+
+The Python capture pipeline and its tests are declared in `pyproject.toml`
+(`[project.optional-dependencies]`), so a fresh clone needs no out-of-band
+`pip install` — everything `capture/tests`, `accessibility/tests` and
+`scripts/tests` import (Playwright, Pillow, PyYAML, imagehash, pytest,
+pytest-asyncio) comes from the `dev` extra:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e '.[dev]'
+.venv/bin/python -m playwright install chromium   # one-time browser download
+.venv/bin/python -m pytest                        # capture/, accessibility/, scripts/ tests
+```
+
+- One-liner for the same flow:
+  `python3 -m venv .venv && .venv/bin/pip install -e '.[dev]' && .venv/bin/python -m pytest`
+- `dev` = the `test` extra (Playwright, Pillow, PyYAML, imagehash, pytest,
+  pytest-asyncio) plus `pytest-cov`; `test` alone is enough to run the suites.
+- Run one suite with `.venv/bin/python -m pytest capture/tests -q`, or with
+  coverage via `.venv/bin/python -m pytest --cov` (see `[tool.coverage.*]` in
+  `pyproject.toml`).
+- `dependencies` stays empty on purpose: this repo is a set of scripts, not an
+  installed runtime library, so nothing is required at import time beyond the
+  standard library.
+
 ## Pre-push Quality Gate
 
 Before every push, run the unified gate script — it mirrors the CI pipeline

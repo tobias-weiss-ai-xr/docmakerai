@@ -1,3 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docmakerai"
+version = "0.1.0"
+description = "Automated screenshot capture pipeline + Docusaurus documentation site"
+readme = "README.md"
+requires-python = ">=3.11"
+# Zero runtime dependencies: docmakerai is a repo of scripts, not an installed
+# library. Everything the capture pipeline and its tests import is a
+# development/test-time tool, declared in the extras below.
+dependencies = []
+
+[project.optional-dependencies]
+# Minimal set to run the Python test suites:
+#   python3 -m pytest capture/tests accessibility/tests scripts/tests
+test = [
+    "playwright>=1.50.0",   # capture/run_captures.py, run_screenshot_captures.py
+    "Pillow>=10.0.0",       # capture/annotate.py, capture/optimize.py, conftest fixtures
+    "PyYAML>=6.0",          # capture/capture.py workflow definitions
+    "imagehash>=4.3",       # capture/detect_changes.py
+    "pytest>=8.0.0",        # capture/tests, accessibility/tests, scripts/tests
+    "pytest-asyncio>=0.23.0",  # @pytest.mark.asyncio tests in capture/tests
+]
+# Everything a local dev needs, including the coverage plugin used by CI
+# (`python3 -m pytest --cov`, see [tool.coverage.*] below).
+dev = [
+    "docmakerai[test]",
+    "pytest-cov>=5.0.0",
+]
+
+# Flat layout: capture/ and accessibility/ both contain __init__.py, so
+# auto-discovery would abort with "multiple top-level packages discovered".
+[tool.setuptools.packages.find]
+include = ["capture*", "accessibility*"]
+
 [tool.ruff]
 target-version = "py311"
 line-length = 100
