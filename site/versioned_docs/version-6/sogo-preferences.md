@@ -21,35 +21,35 @@ Customize your SOGo 6 experience by adjusting personal preferences such as langu
 
 ### Step 1: Open Preferences
 
-Click the **three-dot menu** (⋯) (Settings) in the top toolbar to open the Preferences page.
+Click your **avatar** in the top-right corner and choose **General** — or **Calendar**, **Address books**, **Email**, **Profile**, **Security** — to open that settings page. Each settings form is confirmed with the green **Save** button.
 
 ### Step 2: General Settings
 
-The **General** tab allows you to configure:
+The **General** settings page allows you to configure:
 
 | Setting | Description | Example |
 |---------|-------------|---------|
 | **Language** | Interface language | Deutsch, English |
 | **Time Zone** | Your local time zone | Europe/Berlin |
-| **Date Format** | How dates are displayed | DD.MM.YYYY |
-| **Time Format** | 12-hour vs 24-hour | 24-hour format |
-| **First Day of Week** | Which day starts the week | Monday |
+| **Short/Long Date Style** | How dates are displayed | 31-Dec-26, Thursday, 31 December 2026 |
+| **Time Style** | 12-hour vs 24-hour | 3:02 PM vs 15:02 |
+| **Default View** | Module shown after login | Mail, Calendar, Contacts |
+| **Enable Notifications** | Notifications for new emails and events | On/Off |
 
 ### Step 3: Notification Preferences
 
-Switch to the **Notifications** tab to configure:
+Notification options live in two places:
 
-- Email notifications for new calendar events
-- Reminder emails before upcoming events
-- Digest frequency (daily, weekly, or per-event)
+- **General** — the **Enable Notifications** switch covers new emails, calendar events, and more
+- **Email** — per-account notification settings in the settings sidebar
 
 ## Configuration Options
 
 ### Interface Settings
 
-- **Theme**: Choose between light and dark themes (if available)
-- **Default Module**: Which module to show on login (Mail, Calendar, or Contacts)
-- **Items per Page**: How many items to show in lists
+- **Theme**: switch between Dark, Light, and Auto in the avatar menu
+- **Default Module**: which module to show on login (**Default View** in General: Mail, Calendar, or Contacts)
+- **Items per Page**: how many items to show in lists
 
 ### Calendar Defaults
 

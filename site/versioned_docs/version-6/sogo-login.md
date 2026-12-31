@@ -15,15 +15,21 @@ Welcome! This page helps you get familiar with the SOGo 6 interface so you can s
 
 ## Logging In
 
-Open your browser, enter your SOGo 6 instance URL (e.g. `https://demov6.sogo.nu/SOGo/`), type your username and password, and click **Login**. After successful authentication you'll see the main dashboard.
+Open your browser and enter your SOGo 6 instance URL (the public demo lives at `https://demov6.sogo.nu/`). The login is a **two-step form**:
+
+1. Enter your **email address**, choose the interface language if needed, and click **Next**
+2. Enter your **password**, optionally toggle **Remember me**, and click **Log in**
+
+After successful authentication you land in your **Mail** inbox. The public demo shows a "Demo Version" banner — click **Got it** to dismiss it.
 
 ## Understanding the Interface
 
-Once logged in, the SOGo interface is divided into three main areas:
+Once logged in, the SOGo interface is divided into four main areas:
 
-- **Top navigation** — Module navigation: click to switch between **Mail**, **Calendar**, **Contacts**, and **Tasks**.
-- **Top toolbar** — Module tabs, the three-dot menu (⋯), and your avatar (top right, for logging out).
-- **Main content area** — Where the active module's content is displayed.
+- **Top bar** — search, advanced search and your **avatar** (top right: theme, profile, settings, logout).
+- **Module bar** — click to switch between **Mail**, **Address Books**, **Calendars**, and **Tasks**.
+- **Create button** — **New message** in Mail, with a **three-dot menu** (⋯) next to it that creates an event, a contact, or a task from any module.
+- **Main content area** — the active module's folder list, list view, and reading pane, plus a right-hand rail with mini widgets (Calendar, Address Book, Tasks, Notes).
 
 ![The SOGo 6 login page with the email field, language selector and Passkey option](./assets/login-page.png)
 
@@ -36,9 +42,11 @@ Once logged in, the SOGo interface is divided into three main areas:
   height="400"
 />
 
-## Preferences (⋯)
+## Preferences (avatar menu)
 
-Click the **three-dot menu** (⋯) in the top toolbar to open your **Preferences**. Here you can configure language, time zone, notifications, default calendar view, email signatures, and more.
+Click your **avatar** in the top-right corner and choose **Profile**, **Security**, **General**, **Calendar**, **Address books**, or **Email** to open that settings area. There you can configure language, time zone, date and time formats, notifications, signatures, and more.
+
+The **three-dot menu** (⋯) next to the create button is not for settings — it creates new items from any module: **Create Event**, **New contact**, **New task**.
 
 :::warning[Use the Green Save Button]
 
@@ -48,7 +56,7 @@ Always click the **green Save** button to confirm your changes. Preferences are 
 
 ## Logging Out
 
-Click your **avatar** in the top-right corner of the toolbar and select **Logout** to end your session. See [Logout](./sogo-logout) for details.
+Click your **avatar** in the top-right corner of the top bar and select **Logout** to end your session. You are returned to the login page, which then shows only the email step. See [Logout](./sogo-logout) for details.
 
 ## Accessibility
 
@@ -58,12 +66,14 @@ SOGo 6 supports full keyboard navigation for login.
 
 | Action | Keyboard Shortcut | Notes |
 |--------|----------------------------------|---------------------------|
-| Navigate to username field | Press `Tab` (repeat as needed) until you hear "Username, edit, blank" — it is usually the first field of the form |
-| Move to password field | `Tab` after the username |
+| Move to the email field | Press `Tab` (repeat as needed) until you hear the email field announced — it is usually the first field of the form |
+| Open the language selector | `Tab` to the language button, `Enter` to open, arrow keys to choose |
+| Continue to the password step | `Tab` to **Next**, then `Enter` |
+| Move to the password field | `Tab` after the email step |
 | Toggle "Remember me" | `Tab` to the checkbox, `Space` to toggle |
-| Submit login form | `Enter` on any field |
+| Submit login form | `Enter` on the password field or on the **Log in** button |
 
-Depending on the instance, the tab order starts with the language selector and the show-password toggle before the username field. `Escape` first reaches the screen reader's focus mode and does not clear the form — your input is kept.
+The form is verified live in two steps: the first screen offers the email field, the language selector, and a **Next** button; the second screen shows the chosen address, the password field with a show-password toggle, the **Remember me** checkbox, and the **Log in** button. `Escape` first reaches the screen reader's focus mode and does not clear the form — your input is kept.
 > **NVDA note:** NVDA starts in *browse mode* (reading mode). Form fields
 > switch it to *focus mode* automatically; `NVDA+Space` toggles manually. To
 > jump between headings, press `h` (browse mode only). All other tips on this
@@ -73,14 +83,14 @@ Depending on the instance, the tab order starts with the language selector and t
 
 
 1. Whether the screen reader reads the page after it loads depends on its settings. A reliable start: press `Ctrl+Home` to jump to the top of the page, then explore it step by step by navigating with `Tab`
-2. `Tab` (repeat as needed) to the username field — "Username, edit, blank"
-3. Enter your username
-4. `Tab` to the password field — "Password, edit, blank"
-5. Enter your password
-6. `Tab` to the "Remember me" checkbox — announced as a checkbox, e.g. "…, checkbox, not checked"; depending on the instance its accessible name may differ from the visible label
-7. `Space` to toggle if desired
-8. `Tab` to the Login button — "Login, button"
-9. `Enter` to submit
+2. `Tab` (repeat as needed) to the email field — announced as an edit field for your email address
+3. Enter your email address
+4. `Tab` to **Next** and press `Enter`
+5. `Tab` to the password field — "Password, edit, blank"
+6. Enter your password
+7. `Tab` to the "Remember me" checkbox — announced as a checkbox, e.g. "…, checkbox, not checked"; depending on the instance its accessible name may differ from the visible label
+8. `Space` to toggle if desired
+9. `Tab` to the **Log in** button and press `Enter`
 
 ### High Contrast Mode
 

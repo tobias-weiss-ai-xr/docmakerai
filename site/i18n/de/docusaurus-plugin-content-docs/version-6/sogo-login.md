@@ -11,15 +11,21 @@ Willkommen! Diese Seite hilft Ihnen, sich mit der SOGo 6-Oberfläche vertraut zu
 
 ## Anmelden
 
-Öffnen Sie Ihren Browser, geben Sie die URL Ihrer SOGo 6-Instanz ein (z. B. `https://demov6.sogo.nu/SOGo/`), tragen Sie Benutzername und Passwort ein und klicken Sie auf **Anmelden**. Nach erfolgreicher Authentifizierung sehen Sie das Haupt-Dashboard.
+Öffnen Sie Ihren Browser und geben Sie die URL Ihrer SOGo 6-Instanz ein (die öffentliche Demo finden Sie unter `https://demov6.sogo.nu/`). Die Anmeldung ist ein **zweistufiges Formular**:
+
+1. Tragen Sie Ihre **E-Mail-Adresse** ein, wählen Sie bei Bedarf die Oberflächensprache und klicken Sie auf **Weiter**
+2. Tragen Sie Ihr **Passwort** ein, setzen Sie optional **Angemeldet bleiben** und klicken Sie auf **Anmelden**
+
+Nach erfolgreicher Anmeldung landen Sie in Ihrem **E-Mail**-Posteingang. Die öffentliche Demo zeigt einen Banner „Demo Version“ — klicken Sie auf **Got it**, um ihn auszublenden.
 
 ## Die Bedienoberfläche
 
-Nach der Anmeldung besteht die SOGo-Oberfläche aus drei Hauptbereichen:
+Nach der Anmeldung besteht die SOGo-Oberfläche aus vier Hauptbereichen:
 
-- **Obere Navigationsleiste** — Modulnavigation: Wechseln Sie zwischen **E-Mail**, **Kalender**, **Kontakte** und **Aufgaben**.
-- **Obere Symbolleiste** — Modul-Tabs, das Dreipunkt-Menü (⋯) und Ihr Avatar (oben rechts, zum Abmelden).
-- **Hauptbereich** — Hier wird der Inhalt des aktiven Moduls angezeigt.
+- **Kopfbereich** — Suche, erweiterte Suche und Ihr **Avatar** (oben rechts: Design, Profil, Einstellungen, Abmelden).
+- **Modulleiste** — Wechseln Sie zwischen **E-Mail**, **Adressbücher**, **Kalender** und **Aufgaben**.
+- **Erstellen-Schaltfläche** — **Neue Nachricht** in E-Mail, daneben ein **Dreipunkt-Menü** (⋯), mit dem Sie aus jedem Modul ein Ereignis, einen Kontakt oder eine Aufgabe erstellen.
+- **Hauptbereich** — Ordnerliste, Listenansicht und Lesebereich des aktiven Moduls, rechts zusätzlich eine Leiste mit Mini-Widgets (Kalender, Adressbuch, Aufgaben, Notizen).
 
 ![Die SOGo 6-Anmeldeseite mit E-Mail-Feld, Sprachauswahl und Passkey-Option](./assets/login-page.png)
 
@@ -34,9 +40,11 @@ Nach der Anmeldung besteht die SOGo-Oberfläche aus drei Hauptbereichen:
   height="400"
 />
 
-## Einstellungen (Dreipunkt-Menü)
+## Einstellungen (Avatar-Menü)
 
-Klicken Sie auf das **Dreipunkt-Menü** (⋯) in der oberen Symbolleiste, um Ihre **Einstellungen** zu öffnen. Hier können Sie Sprache, Zeitzone, Benachrichtigungen, Standard-Kalenderansicht, E-Mail-Signaturen und mehr konfigurieren.
+Klicken Sie auf Ihren **Avatar** in der oberen rechten Ecke und wählen Sie **Profil**, **Sicherheit**, **Allgemein**, **Kalender**, **Adressbücher** oder **E-Mail**, um den jeweiligen Einstellungsbereich zu öffnen. Dort konfigurieren Sie Sprache, Zeitzone, Datums- und Zeitformate, Benachrichtigungen, Signaturen und mehr.
+
+Das **Dreipunkt-Menü** (⋯) neben der Erstellen-Schaltfläche ist nicht für Einstellungen da — es erstellt aus jedem Modul heraus neue Einträge: **Ereignis erstellen**, **Neuer Kontakt**, **Neue Aufgabe**.
 
 :::warning[Grünen Speichern-Button verwenden]
 
@@ -46,7 +54,7 @@ Klicken Sie immer auf den **grünen Speichern-Button**, um Ihre Änderungen zu b
 
 ## Abmelden
 
-Klicken Sie auf Ihren **Avatar** in der oberen rechten Ecke der Symbolleiste und wählen Sie **Abmelden**, um Ihre Sitzung zu beenden. Details finden Sie unter [Abmelden](./sogo-logout).
+Klicken Sie auf Ihren **Avatar** in der oberen rechten Ecke des Kopfbereichs und wählen Sie **Abmelden**, um Ihre Sitzung zu beenden. Sie gelangen zur Anmeldeseite zurück, die danach nur noch den E-Mail-Schritt zeigt. Details finden Sie unter [Abmelden](./sogo-logout).
 
 ## Barrierefreiheit
 
@@ -56,12 +64,14 @@ SOGo 6 unterstützt die vollständige Tastaturnavigation für die Anmeldung.
 
 | Aktion | Tastenkombination | Hinweise |
 |--------|----------------------------------|---------------------------|
-| Zum Benutzernamen-Feld navigieren | `Tab` (ggf. mehrfach) drücken, bis Sie hören: „Benutzername, Bearbeiten, leer“ — es ist in der Regel das erste Feld der Formularfelder |
-| Zum Passwort-Feld wechseln | `Tab` nach dem Benutzernamen |
+| Zum E-Mail-Feld navigieren | `Tab` (ggf. mehrfach) drücken, bis Sie hören: das E-Mail-Feld — es ist in der Regel das erste Feld der Formularfelder |
+| Sprachauswahl öffnen | `Tab` zur Sprach-Schaltfläche, `Eingabetaste` zum Öffnen, Pfeiltasten zum Wählen |
+| Zum Passwort-Schritt wechseln | `Tab` zu **Weiter**, dann `Eingabetaste` |
+| Zum Passwort-Feld wechseln | `Tab` nach dem E-Mail-Schritt |
 | „Angemeldet bleiben“ umschalten | `Tab` zum Kontrollfeld (Checkbox), `Leertaste` zum Umschalten |
-| Anmeldeformular absenden | `Eingabetaste` in einem beliebigen Feld |
+| Anmeldeformular absenden | `Eingabetaste` im Passwort-Feld oder auf der Schaltfläche **Anmelden** |
 
-Je nach Instanz liegen in der Tab-Reihenfolge vor dem Benutzernamen-Feld noch der Sprachumschalter und das Passwort-Auge (Passwort anzeigen). `Escape` erreicht zunächst den Fokusmodus des Screenreaders und leert die Eingaben nicht — das Formular bleibt ausgefüllt.
+Das Formular ist live in zwei Schritten verifiziert: Der erste Bildschirm bietet das E-Mail-Feld, die Sprachauswahl und eine Schaltfläche **Weiter**; der zweite Bildschirm zeigt die gewählte Adresse, das Passwort-Feld mit Passwort-Auge (Passwort anzeigen), das Kontrollfeld „Angemeldet bleiben“ und die Schaltfläche **Anmelden**. `Escape` erreicht zunächst den Fokusmodus des Screenreaders und leert die Eingaben nicht — das Formular bleibt ausgefüllt.
 > **NVDA-Hinweis:** NVDA startet im *Lesemodus*. Formularfelder schalten
 > automatisch in den *Fokusmodus*; mit `NVDA+Leertaste` wechseln Sie manuell.
 > Zwischen Überschriften springen Sie mit `h` (nur im Lesemodus). Alle
@@ -71,14 +81,14 @@ Je nach Instanz liegen in der Tab-Reihenfolge vor dem Benutzernamen-Feld noch de
 
 
 1. Ob der Screenreader die Seite nach dem Laden vorliest, hängt von dessen Einstellungen ab. Verlässlicher Einstieg: mit `Strg+Pos1` an den Seitenanfang springen und die Seite anschließend schrittweise durch Navigieren mit `Tab` erschließen
-2. `Tab` (ggf. mehrfach) zum Benutzernamen-Feld — "Benutzername, Bearbeiten, leer"
-3. Geben Sie Ihren Benutzernamen ein
-4. `Tab` zum Passwort-Feld — "Passwort, Bearbeiten, leer"
-5. Geben Sie Ihr Passwort ein
-6. `Tab` zum Kontrollfeld „Angemeldet bleiben“ — der Screenreader sagt z. B. „Benutzername merken, Kontrollfeld nicht aktiviert“ an (der zugängliche Name weicht vom sichtbaren Label „Angemeldet bleiben“ ab)
-7. `Leertaste` zum Umschalten (falls gewünscht)
-8. `Tab` zur Anmelde-Schaltfläche — "Anmelden, Schaltfläche"
-9. `Eingabetaste` zum Absenden
+2. `Tab` (ggf. mehrfach) zum E-Mail-Feld — angesagt als Bearbeiten-Feld für Ihre E-Mail-Adresse
+3. Geben Sie Ihre E-Mail-Adresse ein
+4. `Tab` zu **Weiter** und drücken Sie `Eingabetaste`
+5. `Tab` zum Passwort-Feld — "Passwort, Bearbeiten, leer"
+6. Geben Sie Ihr Passwort ein
+7. `Tab` zum Kontrollfeld „Angemeldet bleiben“ — der Screenreader sagt z. B. „…, Kontrollfeld nicht aktiviert“ an (der zugängliche Name weicht je nach Instanz vom sichtbaren Label ab)
+8. `Leertaste` zum Umschalten (falls gewünscht)
+9. `Tab` zur Schaltfläche **Anmelden** und drücken Sie `Eingabetaste`
 
 ### Hochkontrastmodus
 

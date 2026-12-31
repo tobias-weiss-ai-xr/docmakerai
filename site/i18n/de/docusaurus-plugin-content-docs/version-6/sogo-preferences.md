@@ -17,34 +17,34 @@ Passen Sie Ihre SOGo 6-Erfahrung an, indem Sie persönliche Einstellungen wie Sp
 
 ### Schritt 1: Einstellungen öffnen
 
-Klicken Sie auf das **Dreipunkt-Menü** (⋯) (Einstellungen) in der oberen Symbolleiste, um die Einstellungsseite zu öffnen.
+Klicken Sie auf Ihren **Avatar** in der oberen rechten Ecke und wählen Sie **Allgemein** — oder **Kalender**, **Adressbücher**, **E-Mail**, **Profil**, **Sicherheit** — um die jeweilige Einstellungsseite zu öffnen. Jedes Einstellungsformular bestätigen Sie mit dem grünen **Speichern**-Button.
 
 ### Schritt 2: Allgemeine Einstellungen
 
-Der Tab **Allgemein** ermöglicht Ihnen die Konfiguration von:
+Die Seite **Allgemein** ermöglicht Ihnen die Konfiguration von:
 
 | Einstellung | Beschreibung | Beispiel |
 |-------------|--------------|----------|
 | **Sprache** | Oberflächensprache | Deutsch, English |
 | **Zeitzone** | Ihre lokale Zeitzone | Europe/Berlin |
-| **Datumsformat** | Wie Daten angezeigt werden | DD.MM.YYYY |
-| **Zeitformat** | 12-Stunden vs. 24-Stunden | 24-Stunden-Format |
-| **Erster Wochentag** | Welcher Tag die Woche beginnt | Montag |
+| **Kurzes/Langes Datumsformat** | Wie Daten angezeigt werden | 31-Dez-26, Donnerstag, 31 Dezember 2026 |
+| **Zeitformat** | 12-Stunden vs. 24-Stunden | 15:02 vs. 3:02 PM |
+| **Standardansicht** | Modul nach der Anmeldung | E-Mail, Kalender, Kontakte |
+| **Benachrichtigungen aktivieren** | Benachrichtigungen zu neuen E-Mails und Ereignissen | Ein/Aus |
 
 ### Schritt 3: Benachrichtigungseinstellungen
 
-Wechseln Sie zum Tab **Benachrichtigungen**, um zu konfigurieren:
+Benachrichtigungsoptionen finden Sie an zwei Stellen:
 
-- E-Mail-Benachrichtigungen für neue Kalenderereignisse
-- Erinnerungs-E-Mails vor anstehenden Ereignissen
-- Zusammenfassungshäufigkeit (täglich, wöchentlich oder pro Ereignis)
+- **Allgemein** — der Schalter **Benachrichtigungen aktivieren** deckt neue E-Mails, Kalenderereignisse und mehr ab
+- **E-Mail** — Benachrichtigungseinstellungen je Konto in der Einstellungs-Seitenleiste
 
 ## Konfigurationsoptionen
 
 ### Oberflächeneinstellungen
 
-- **Design**: Wählen Sie zwischen hellem und dunklem Design (falls verfügbar)
-- **Standardmodul**: Welches Modul bei der Anmeldung angezeigt wird (E-Mail, Kalender oder Kontakte)
+- **Design**: Im Avatar-Menü zwischen Dunkel, Hell und Auto umschalten
+- **Standardmodul**: Welches Modul bei der Anmeldung angezeigt wird (**Standardansicht** unter Allgemein: E-Mail, Kalender oder Kontakte)
 - **Elemente pro Seite**: Wie viele Elemente in Listen angezeigt werden
 
 ### Kalender-Standardwerte
