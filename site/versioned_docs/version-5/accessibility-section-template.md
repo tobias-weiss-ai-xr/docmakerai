@@ -56,4 +56,4 @@ This section describes the workflow for screen reader users (JAWS, NVDA, VoiceOv
 
 ### High Contrast Mode
 
-SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: three-dot menu (⋯) → General → Theme → Dark/High Contrast.
+SOGo 5 currently does not have built-in high contrast mode. Browser/OS-level alternatives:

@@ -160,7 +160,7 @@ This application supports keyboard navigation. No mouse required for completing 
 
 ### High Contrast Mode
 
-SOGo supports high contrast and dark mode. Toggle via user preferences or use browser/OS-level accessibility settings:
+SOGo 5 currently does not have built-in high contrast mode. Browser/OS-level alternatives:
 - **Windows:** `Win+Ctrl+C` toggles high contrast
 - **macOS:** System Preferences → Accessibility → Display → Increase contrast
 - **Browser Extensions:** Dark Reader, High Contrast (Chrome)

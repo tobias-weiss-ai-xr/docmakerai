@@ -209,7 +209,7 @@ Diese Anwendung unterstützt die Tastaturnavigation. Für diese Aufgabe ist kein
 
 ### Hochkontrastmodus
 
-SOGo unterstützt den Hochkontrast- und Dunkelmodus. Umschalten über Benutzereinstellungen oder über die Barrierefreiheitseinstellungen des Browsers/Betriebssystems:
+SOGo 5 verfügt derzeit über keinen integrierten Hochkontrastmodus. Browser-/Betriebssystem-Alternativen:
 - **Windows:** `Win+Strg+C` schaltet den Hochkontrast um
 - **macOS:** Systemeinstellungen → Bedienungshilfen → Anzeige → Kontrast erhöhen
 - **Browser-Erweiterungen:** Dark Reader, High Contrast (Chrome)

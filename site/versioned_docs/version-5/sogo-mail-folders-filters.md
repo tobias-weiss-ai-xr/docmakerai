@@ -233,7 +233,7 @@ SOGo 5 supports full keyboard navigation for mail folders and filters.
 
 ### High Contrast Mode
 
-SOGo 5's dark mode and high contrast mode work with all sections described above. Toggle via: three-dot menu (⋯) → General → Theme → Dark/High Contrast.
+SOGo 5 currently does not have built-in high contrast mode. Browser/OS-level alternatives:
 
 - **Orientation:** if you lose your place, press `Ctrl+Home` (German keyboards:
   `Strg+Pos1`) to return to the top of the page and navigate from there.

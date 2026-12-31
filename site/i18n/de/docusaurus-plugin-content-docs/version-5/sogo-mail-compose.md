@@ -217,7 +217,7 @@ Die Formularfelder in Fokusreihenfolge:
 
 ### Hochkontrastmodus
 
-SOGo unterstützt den Hochkontrast- und Dunkelmodus. Aktivierung über Benutzereinstellungen oder systemweite Barrierefreiheitseinstellungen:
+SOGo 5 verfügt derzeit über keinen integrierten Hochkontrastmodus. Browser-/Betriebssystem-Alternativen:
 - **Windows:** `Win+Strg+C` schaltet den Hochkontrast um
 - **macOS:** Systemeinstellungen → Bedienungshilfen → Anzeige → Kontrast erhöhen
 - **Browser-Erweiterungen:** Dark Reader, High Contrast (Chrome)
