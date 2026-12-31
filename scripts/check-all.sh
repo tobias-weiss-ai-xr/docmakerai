@@ -75,6 +75,7 @@ run_fast() {
     python3 -m py_compile scripts/check_coverage_trend.py \
     scripts/translate_accessibility.py scripts/annotate_screenshots.py \
     scripts/convert_to_mp4.py scripts/fix_table_bugs.py \
+    scripts/check_orphan_assets.py \
     scripts/generate_docs_from_specs.py accessibility/validate.py
 
   if have ruff; then
@@ -174,6 +175,16 @@ run_fast() {
       python3 scripts/check_heading_parity.py site/suite-docs site/i18n/de/docusaurus-plugin-content-docs-suite/current
   else
     echo "!! scripts/check_hessenbox_parity.py not found — skipping (ensure parity checker script exists)"
+  fi
+
+  # Orphaned-asset gate — the current docs tree shipped 41 unreferenced
+  # captures (34 mp4 + 7 png) that inflated every build; fail when a file in a
+  # tree's assets/ dir is referenced by no markdown of that tree or src/.
+  if [ -f scripts/check_orphan_assets.py ]; then
+    run_step "Orphaned asset scan (site/docs, site/versioned_docs, site/static)" \
+      python3 scripts/check_orphan_assets.py site/docs site/versioned_docs site/static
+  else
+    echo "!! scripts/check_orphan_assets.py not found — skipping (ensure script exists)"
   fi
 }
 

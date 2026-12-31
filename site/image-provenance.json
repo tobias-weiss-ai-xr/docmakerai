@@ -1039,11 +1039,6 @@
       "origin": "live-capture",
       "note": "Re-scoped live capture in site/docs/assets (element-scoped crop, differs from the version-6 shot); visual confirmation pending"
     },
-    "docs/assets/logout.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline",
-      "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
     "docs/assets/mail-compose.png": {
       "kind": "sogo6-live",
       "origin": "live-capture",
@@ -1054,39 +1049,15 @@
       "origin": "live-pipeline",
       "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
-    "docs/assets/mail-folder-management.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline",
-      "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
     "docs/assets/mail-read.png": {
       "kind": "sogo6-live",
       "origin": "live-pipeline",
       "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
-    "docs/assets/mail-reply-forward-delete.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline",
-      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
     "docs/assets/mail-signatures.png": {
       "kind": "sogo6-live",
       "origin": "live-pipeline",
       "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
-    "docs/assets/password-change.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline",
-      "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
-    "docs/assets/preferences.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline",
-      "note": "Live re-capture 2026-12-14 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
-    "docs/assets/tasks-add.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline"
     },
     "docs/assets/vacation.png": {
       "kind": "sogo6-live",
@@ -1119,11 +1090,6 @@
       "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
     },
     "i18n/de/docusaurus-plugin-content-docs/version-6/assets/login-page.png": {
-      "kind": "sogo6-live",
-      "origin": "live-pipeline",
-      "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
-    },
-    "docs/assets/login-page.png": {
       "kind": "sogo6-live",
       "origin": "live-pipeline",
       "note": "Live capture 2026-12-15 from the sogo6 test stack on vhrz2392 (sogo6-ui:bfa000b0a-nix) via capture/run_screenshot_captures.py; verified state, element-scoped shot"
