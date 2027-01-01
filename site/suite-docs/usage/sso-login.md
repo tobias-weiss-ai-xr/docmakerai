@@ -36,6 +36,8 @@ recognizes you afterwards.
 <VideoFallback
   srcMp4="/docmakerai/clips/sso-login.mp4"
   poster="/docmakerai/clips/sso-login.png"
+  captions="/docmakerai/clips/sso-login.vtt"
+  captionsLang="en"
   alt="Short clip: the openEduSuite login screen"
   width="640"
   height="400"

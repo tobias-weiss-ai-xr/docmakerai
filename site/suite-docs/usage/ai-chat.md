@@ -28,6 +28,8 @@ openEduSuite account.
 <VideoFallback
   srcMp4="/docmakerai/clips/ai-chat.mp4"
   poster="/docmakerai/clips/ai-chat.png"
+  captions="/docmakerai/clips/ai-chat.vtt"
+  captionsLang="en"
   alt="Short clip: asking the AI chat a question and receiving an answer"
   width="640"
   height="400"

@@ -64,6 +64,8 @@ the helpdesk.
 <VideoFallback
   srcMp4="/docmakerai/clips/rt-create.mp4"
   poster="/docmakerai/clips/rt-create.png"
+  captions="/docmakerai/clips/rt-create.vtt"
+  captionsLang="en"
   alt="Short clip: filling in the Create Ticket form in the helpdesk"
   width="640"
   height="400"

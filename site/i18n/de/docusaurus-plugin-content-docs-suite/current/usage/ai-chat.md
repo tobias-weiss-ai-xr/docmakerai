@@ -28,6 +28,9 @@ Melden Sie sich mit Ihrem openEduSuite-Konto aus dem [Portal](/suite/usage/porta
 <VideoFallback
   srcMp4="/docmakerai/clips/ai-chat.mp4"
   poster="/docmakerai/clips/ai-chat.png"
+  captions="/docmakerai/clips/ai-chat-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: eine Frage an den KI-Chat stellen und eine Antwort erhalten"
   width="640"
   height="400"
