@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.500
+Öffnen Sie das Dreipunkt-Menü oben und wählen Sie E-Mail → Filter.
+
+00:00:02.500 --> 00:00:05.000
+Klicken Sie in den Filtereinstellungen auf Filter erstellen.
+
+00:00:05.000 --> 00:00:07.500
+Legen Sie die Bedingung fest, etwa Von enthält eine Domain.
+
+00:00:07.500 --> 00:00:10.000
+Wählen Sie eine Aktion wie In Ordner verschieben und als letzte Aktion
+Beende die Filterverarbeitung.
+
+00:00:10.000 --> 00:00:12.720
+Klicken Sie auf Speichern, damit das Sieve-Skript aktiv wird.

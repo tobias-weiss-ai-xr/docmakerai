@@ -81,6 +81,9 @@ Filter werden beim Eintreffen von E-Mails ausgeführt — bevor Sie sie in Ihrem
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-filters.mp4"
   poster="/docmakerai/clips/mail-filters.png"
+  captions="/docmakerai/clips/mail-filters-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: E-Mail-Filter mit Bedingung und Aktion in den SOGo-6-Einstellungen anlegen"
   width="640"
   height="400"

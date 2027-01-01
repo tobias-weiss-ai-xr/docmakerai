@@ -27,6 +27,8 @@ View and read emails in your SOGo 6 inbox.
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-read.mp4"
   poster="/docmakerai/clips/mail-read.png"
+  captions="/docmakerai/clips/mail-read.vtt"
+  captionsLang="en"
   alt="Short clip: clicking a message in the inbox and reading it in the reading pane in SOGo 6"
   width="640"
   height="400"

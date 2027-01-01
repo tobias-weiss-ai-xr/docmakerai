@@ -30,6 +30,8 @@ In the sidebar, click **Mail** to open the inbox. The folder list appears on the
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-folder-management.mp4"
   poster="/docmakerai/clips/mail-folder-management.png"
+  captions="/docmakerai/clips/mail-folder-management.vtt"
+  captionsLang="en"
   alt="Short clip: managing mail folders from the folder action menu in SOGo 6"
   width="640"
   height="400"

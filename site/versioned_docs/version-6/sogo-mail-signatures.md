@@ -28,6 +28,8 @@ sender identities (e.g., work vs. personal email).
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-signatures.mp4"
   poster="/docmakerai/clips/mail-signatures.png"
+  captions="/docmakerai/clips/mail-signatures.vtt"
+  captionsLang="en"
   alt="Short clip: writing and saving an email signature in SOGo 6 settings"
   width="640"
   height="400"

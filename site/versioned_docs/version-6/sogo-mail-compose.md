@@ -41,6 +41,8 @@ A new message composition window will open.
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-compose.mp4"
   poster="/docmakerai/clips/mail-compose.png"
+  captions="/docmakerai/clips/mail-compose.vtt"
+  captionsLang="en"
   alt="Short clip: opening the compose panel and filling recipient, subject and body in SOGo 6"
   width="640"
   height="400"

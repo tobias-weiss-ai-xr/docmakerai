@@ -85,6 +85,8 @@ Filters run when email arrives — before you see it in your inbox.
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-filters.mp4"
   poster="/docmakerai/clips/mail-filters.png"
+  captions="/docmakerai/clips/mail-filters.vtt"
+  captionsLang="en"
   alt="Short clip: creating a mail filter with condition and action in SOGo 6 settings"
   width="640"
   height="400"

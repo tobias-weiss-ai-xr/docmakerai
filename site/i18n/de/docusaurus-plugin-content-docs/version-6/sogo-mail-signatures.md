@@ -24,6 +24,9 @@ Absenderidentitäten (z. B. geschäftlich vs. privat).
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-signatures.mp4"
   poster="/docmakerai/clips/mail-signatures.png"
+  captions="/docmakerai/clips/mail-signatures-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: E-Mail-Signatur in den SOGo-6-Einstellungen schreiben und speichern"
   width="640"
   height="400"
