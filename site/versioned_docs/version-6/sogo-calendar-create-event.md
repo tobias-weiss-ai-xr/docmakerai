@@ -53,6 +53,8 @@ Choose whichever method you prefer. A new event dialog will appear.
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-create-event.mp4"
   poster="/docmakerai/clips/calendar-create-event.png"
+  captions="/docmakerai/clips/calendar-create-event.vtt"
+  captionsLang="en"
   alt="Short clip: opening the event dialog and filling in title, date and time in SOGo 6"
   width="640"
   height="400"

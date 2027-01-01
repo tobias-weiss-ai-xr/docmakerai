@@ -69,6 +69,8 @@ availability (busy) status.
 <VideoFallback
   srcMp4="/docmakerai/clips/freebusy.mp4"
   poster="/docmakerai/clips/freebusy.png"
+  captions="/docmakerai/clips/freebusy.vtt"
+  captionsLang="en"
   alt="Short clip: adding an attendee and reading their availability in the SOGo 6 event dialog"
   width="640"
   height="400"
