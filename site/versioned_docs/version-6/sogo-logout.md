@@ -18,6 +18,8 @@ Click your **avatar** in the top-right toolbar and select **Logout** to end your
 <VideoFallback
   srcMp4="/docmakerai/clips/logout.mp4"
   poster="/docmakerai/clips/logout.png"
+  captions="/docmakerai/clips/logout.vtt"
+  captionsLang="en"
   alt="Short clip: opening the avatar menu and logging out of SOGo 6"
   width="640"
   height="400"

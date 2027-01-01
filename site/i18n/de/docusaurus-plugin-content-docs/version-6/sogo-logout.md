@@ -16,6 +16,9 @@ Klicken Sie auf Ihren **Avatar** in der oberen rechten Symbolleiste und wählen 
 <VideoFallback
   srcMp4="/docmakerai/clips/logout.mp4"
   poster="/docmakerai/clips/logout.png"
+  captions="/docmakerai/clips/logout-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Avatarmenü öffnen und sich aus SOGo 6 abmelden"
   width="640"
   height="400"

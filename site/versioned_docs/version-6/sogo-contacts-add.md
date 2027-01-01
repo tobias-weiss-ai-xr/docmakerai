@@ -42,6 +42,8 @@ A blank contact form will appear.
 <VideoFallback
   srcMp4="/docmakerai/clips/contacts-add.mp4"
   poster="/docmakerai/clips/contacts-add.png"
+  captions="/docmakerai/clips/contacts-add.vtt"
+  captionsLang="en"
   alt="Short clip: creating a new contact and filling the identity fields in SOGo 6"
   width="640"
   height="400"

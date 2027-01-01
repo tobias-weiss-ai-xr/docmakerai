@@ -35,6 +35,8 @@ in the calendar when you're on vacation or out of office.
 <VideoFallback
   srcMp4="/docmakerai/clips/vacation.mp4"
   poster="/docmakerai/clips/vacation.png"
+  captions="/docmakerai/clips/vacation.vtt"
+  captionsLang="en"
   alt="Short clip: enabling a vacation auto-reply with message text in SOGo 6"
   width="640"
   height="400"

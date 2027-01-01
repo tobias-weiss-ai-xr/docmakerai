@@ -21,6 +21,8 @@ auto-reply configuration, and global search.
 <VideoFallback
   srcMp4="/docmakerai/clips/preferences.mp4"
   poster="/docmakerai/clips/preferences.png"
+  captions="/docmakerai/clips/preferences.vtt"
+  captionsLang="en"
   alt="Short clip: setting timezone and general preferences in SOGo 6"
   width="640"
   height="400"
