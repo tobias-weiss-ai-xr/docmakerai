@@ -34,9 +34,9 @@ The DE tree ships fewer screenshots by design: its pages embed the shared clips 
 | `VideoFallback` embeds in the two version-6 trees | 40 |
 | Clips (`srcMp4`) and posters (`poster`) referenced by version-6 pages | 24 + 24 — all present in `site/static/clips/` |
 | Broken clip references | 0 |
-| Clips without a captions track | 19 (tracked backlog, see Open Items) |
+| Clips without a captions track | 0 (WebVTT gate: scripts/check_vtt_captions.py) |
 
-The 19 caption-less clips are recorded as a shrinking ratchet in `scripts/tests/test_docs_quality.py` (`_VIDEOS_WITHOUT_CAPTIONS`). `login-page.mp4` already ships with English and German WebVTT captions.
+The captions ratchet in `scripts/tests/test_docs_quality.py` (`_VIDEOS_WITHOUT_CAPTIONS`) is now empty and the gate is strict: every published clip embed must carry a WebVTT track, enforced by `scripts/check_vtt_captions.py`.
 
 ## 3. Live UI Audit (2026-12-31) — findings and fixes
 
@@ -106,11 +106,11 @@ The first audit rounds (2026-06-16) closed 15 known gaps: 14 missing step screen
 
 | Priority | Item | Status |
 |---|---|---|
-| P1 | WebVTT captions for the 19 listed clips | 🟡 Backlog, ratchet-tracked in the docs-quality suite |
+| P1 | WebVTT captions for the 19 listed clips | ✅ Done — every published clip embed carries a WebVTT track, enforced by scripts/check_vtt_captions.py |
 | P3 | Multi-step annotated captures for the calendar-create-event workflow | 🟡 Planned |
 | P3 | Re-run this live audit after the next SOGo 6 UI update | 🟡 Recurring |
 
-**Summary:** The version-6 trees are asset-clean (0 missing, 0 orphaned, 0 broken clip references). The 2026-12-31 live audit against demov6.sogo.nu surfaced six stale UI claims across three docs (plus DE mirrors); all were fixed in this round. Remaining work is the captions backlog and the planned multi-step captures.
+**Summary:** The version-6 trees are asset-clean (0 missing, 0 orphaned, 0 broken clip references). The 2026-12-31 live audit against demov6.sogo.nu surfaced six stale UI claims across three docs (plus DE mirrors); all were fixed in this round. Remaining work is the planned multi-step captures.
 
 ## Accessibility
 

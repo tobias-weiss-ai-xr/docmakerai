@@ -30,9 +30,9 @@ Der DE-Baum enthält bewusst weniger Screenshots: Seine Seiten betten die gemein
 | `VideoFallback`-Einbettungen in den beiden version-6-Bäumen | 40 |
 | Clips (`srcMp4`) und Poster (`poster`) referenziert von version-6-Seiten | 24 + 24 — alle in `site/static/clips/` vorhanden |
 | Kaputte Clip-Referenzen | 0 |
-| Clips ohne Untertitelspur | 19 (erfasster Rückstand, siehe Offene Punkte) |
+| Clips ohne Untertitelspur | 0 (WebVTT-Gate: scripts/check_vtt_captions.py) |
 
-Die 19 Clips ohne Untertitel sind als schrumpfende Liste in `scripts/tests/test_docs_quality.py` (`_VIDEOS_WITHOUT_CAPTIONS`) erfasst. `login-page.mp4` liefert bereits englische und deutsche WebVTT-Untertitel mit.
+Die Liste der Clips ohne Untertitel in `scripts/tests/test_docs_quality.py` (`_VIDEOS_WITHOUT_CAPTIONS`) ist nun leer und das Gate ist strikt: Jede veröffentlichte Clip-Einbettung muss eine WebVTT-Spur tragen, erzwungen durch `scripts/check_vtt_captions.py`.
 
 ## 3. Live-UI-Prüfung (2026-12-31) — Feststellungen und Korrekturen
 
@@ -102,11 +102,11 @@ Die ersten Prüfrunden (2026-06-16) haben 15 bekannte Lücken geschlossen: 14 fe
 
 | Priorität | Punkt | Status |
 |---|---|---|
-| P1 | WebVTT-Untertitel für die 19 gelisteten Clips | 🟡 Rückstand, als schrumpfende Liste in der Docs-Quality-Suite erfasst |
+| P1 | WebVTT-Untertitel für die 19 gelisteten Clips | ✅ Erledigt — jede veröffentlichte Clip-Einbettung trägt eine WebVTT-Spur, erzwungen durch scripts/check_vtt_captions.py |
 | P3 | Mehrstufige kommentierte Aufnahmen für den Ablauf calendar-create-event | 🟡 Geplant |
 | P3 | Diese Live-Prüfung nach dem nächsten SOGo-6-UI-Update wiederholen | 🟡 Wiederkehrend |
 
-**Zusammenfassung:** Die version-6-Bäume sind asset-seitig sauber (0 fehlend, 0 verwaist, 0 kaputte Clip-Referenzen). Die Live-Nachprüfung vom 2026-12-31 gegen demov6.sogo.nu ergab sechs veraltete UI-Aussagen in drei Seiten (plus DE-Spiegel); alle wurden in dieser Runde behoben. Offen sind der Untertitel-Rückstand und die geplanten mehrstufigen Aufnahmen.
+**Zusammenfassung:** Die version-6-Bäume sind asset-seitig sauber (0 fehlend, 0 verwaist, 0 kaputte Clip-Referenzen). Die Live-Nachprüfung vom 2026-12-31 gegen demov6.sogo.nu ergab sechs veraltete UI-Aussagen in drei Seiten (plus DE-Spiegel); alle wurden in dieser Runde behoben. Offen sind nur noch die geplanten mehrstufigen Aufnahmen.
 
 ## Barrierefreiheit
 

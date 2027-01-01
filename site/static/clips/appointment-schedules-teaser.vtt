@@ -4,7 +4,8 @@ WEBVTT
 Appointment schedules create public booking pages from your calendar.
 
 00:00:02.500 --> 00:00:06.500
-In the create dialog you set the appointment name, location, duration, increments, booking calendar and visibility.
+In the create dialog you set the appointment name, location, duration,
+increments, booking calendar and visibility.
 
 00:00:06.500 --> 00:00:10.500
 Copy the public link. Guests choose a date and a free slot without signing in.
@@ -13,4 +14,5 @@ Copy the public link. Guests choose a date and a free slot without signing in.
 Enter your name, email and an optional note, then book the appointment.
 
 00:00:14.500 --> 00:00:20.000
-From the actions menu you can preview, copy the link, duplicate, edit or delete the schedule.
+From the actions menu you can preview, copy the link, duplicate,
+edit or delete the schedule.
