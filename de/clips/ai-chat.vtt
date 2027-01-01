@@ -1,0 +1,50 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+We open the AI chat and sign in with our openEduSuite account.
+
+00:00:04.000 --> 00:00:08.000
+The chat interface shows the message field at the bottom.
+
+00:00:08.000 --> 00:00:12.000
+Suggestion cards can serve as a starting point for a question.
+
+00:00:12.000 --> 00:00:16.000
+We write our question into the message field.
+
+00:00:16.000 --> 00:00:20.000
+Enter sends it — the answer streams in as it is written.
+
+00:00:20.000 --> 00:00:24.000
+Follow-up questions work: the chat keeps the context of the conversation.
+
+00:00:24.000 --> 00:00:28.000
+Above the field we see which model answers, and pick another one if offered.
+
+00:00:28.000 --> 00:00:32.000
+Good prompts give context: what the text is for, for whom, in which language.
+
+00:00:32.000 --> 00:00:36.000
+For long texts we paste them in and say what should happen.
+
+00:00:36.000 --> 00:00:40.000
+Workspace → Knowledge offers knowledge bases the model can search and cite.
+
+00:00:40.000 --> 00:00:44.000
+We create a knowledge base, give it a name and upload documents.
+
+00:00:44.000 --> 00:00:48.000
+Attached to a chat, the model answers with citations from the knowledge base.
+
+00:00:48.000 --> 00:00:52.000
+Focused retrieval (RAG) uses the passages relevant to the question.
+Full text passes the whole document word for word.
+
+00:00:52.000 --> 00:00:56.000
+The protection filter blocks harmful requests and shows a notice instead.
+
+00:00:56.000 --> 00:01:00.000
+Accessibility: Tab moves to the message field, Enter sends the message.
+
+00:01:00.000 --> 00:01:03.920
+Ctrl+Shift+O starts a new chat; we check important statements ourselves.

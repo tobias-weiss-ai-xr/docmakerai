@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.500
+Ein neues Ereignis wird im Kalendermodul begonnen.
+
+00:00:01.500 --> 00:00:03.100
+Der Schalter Repeat wird aktiviert und die Häufigkeitsoptionen öffnen sich.
+
+00:00:03.100 --> 00:00:04.700
+Day(s), Week(s), Month(s) oder Year(s) legen die Wiederholung fest.
+
+00:00:04.700 --> 00:00:06.200
+Das Enddatum begrenzt die Serie und Create Event speichert sie.

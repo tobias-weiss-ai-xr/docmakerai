@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.500
+A new event dialog is opened from the Calendar module.
+
+00:00:01.500 --> 00:00:03.100
+Repeat is switched on and the frequency options open.
+
+00:00:03.100 --> 00:00:04.700
+Day(s), Week(s), Month(s) or Year(s) set the repetition.
+
+00:00:04.700 --> 00:00:06.200
+The end date limits the series and Create Event saves it.
