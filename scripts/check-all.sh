@@ -186,6 +186,11 @@ run_fast() {
   else
     echo "!! scripts/check_orphan_assets.py not found — skipping (ensure script exists)"
   fi
+
+  # WebVTT caption gate — every published <VideoFallback> embed needs a valid caption track.
+  if [ -f scripts/check_vtt_captions.py ]; then
+    run_step "WebVTT caption tracks (published trees)"         python3 scripts/check_vtt_captions.py --all
+  fi
 }
 
 run_full() {

@@ -1163,46 +1163,7 @@ def test_clip_embeds_match_static_clips():
 # tracked backlog: this list may only shrink — a clip dropped from it must carry
 # captions, and a NEW clip must ship with captions from day one.
 
-_VIDEOS_WITHOUT_CAPTIONS = {
-    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/ai-chat.md:ai-chat.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/files.md:cloud-create-folder.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/helpdesk-create-ticket.md:rt-create.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs-suite/current/usage/sso-login.md:sso-login.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-calendar-freebusy.md:freebusy.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-calendar-recurring.md:calendar-recurring.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-calendar-views.md:calendar-views.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-global-search.md:global-search.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-logout.md:logout.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-compose.md:mail-compose.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-folders-filters.md:mail-filters.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-read.md:mail-read.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-mail-signatures.md:mail-signatures.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-tasks.md:tasks-add.mp4",
-    "site/i18n/de/docusaurus-plugin-content-docs/version-6/sogo-vacation.md:vacation.mp4",
-    "site/suite-docs/usage/ai-chat.md:ai-chat.mp4",
-    "site/suite-docs/usage/files.md:cloud-create-folder.mp4",
-    "site/suite-docs/usage/helpdesk-create-ticket.md:rt-create.mp4",
-    "site/suite-docs/usage/sso-login.md:sso-login.mp4",
-    "site/versioned_docs/version-6/sogo-calendar-create-event.md:calendar-create-event.mp4",
-    "site/versioned_docs/version-6/sogo-calendar-edit-delete.md:calendar-edit-delete.mp4",
-    "site/versioned_docs/version-6/sogo-calendar-freebusy.md:freebusy.mp4",
-    "site/versioned_docs/version-6/sogo-calendar-recurring.md:calendar-recurring.mp4",
-    "site/versioned_docs/version-6/sogo-calendar-subscribe.md:calendar-subscribe.mp4",
-    "site/versioned_docs/version-6/sogo-calendar-views.md:calendar-views.mp4",
-    "site/versioned_docs/version-6/sogo-contacts-add.md:contacts-add.mp4",
-    "site/versioned_docs/version-6/sogo-contacts-edit-delete.md:contacts-edit-delete.mp4",
-    "site/versioned_docs/version-6/sogo-global-search.md:global-search.mp4",
-    "site/versioned_docs/version-6/sogo-logout.md:logout.mp4",
-    "site/versioned_docs/version-6/sogo-mail-compose.md:mail-compose.mp4",
-    "site/versioned_docs/version-6/sogo-mail-folder-management.md:mail-folder-management.mp4",
-    "site/versioned_docs/version-6/sogo-mail-folders-filters.md:mail-filters.mp4",
-    "site/versioned_docs/version-6/sogo-mail-read.md:mail-read.mp4",
-    "site/versioned_docs/version-6/sogo-mail-signatures.md:mail-signatures.mp4",
-    "site/versioned_docs/version-6/sogo-password-change.md:password-change.mp4",
-    "site/versioned_docs/version-6/sogo-spec-preferences.md:preferences.mp4",
-    "site/versioned_docs/version-6/sogo-tasks.md:tasks-add.mp4",
-    "site/versioned_docs/version-6/sogo-vacation.md:vacation.mp4",
-}
+_VIDEOS_WITHOUT_CAPTIONS = set()
 _VIDEO_TAG = re.compile(r"<VideoFallback\b(.*?)>", re.S)
 _SRCMP4_ATTR = re.compile(r'srcMp4="([^"]+)"')
 _CAPTIONS_ATTR = re.compile(r"\bcaptions\s*=")
