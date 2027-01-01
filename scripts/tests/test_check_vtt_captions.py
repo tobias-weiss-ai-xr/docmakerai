@@ -63,8 +63,7 @@ def test_rejects_missing_header(tmp_path):
 def test_rejects_overlapping_and_short_tracks(tmp_path):
     overlapping = _write_vtt(
         tmp_path / "x.vtt",
-        "WEBVTT\n\n00:00:00.000 --> 00:00:03.000\nfirst\n\n"
-        "00:00:02.000 --> 00:00:04.000\nsecond\n",
+        "WEBVTT\n\n00:00:00.000 --> 00:00:03.000\nfirst\n\n00:00:02.000 --> 00:00:04.000\nsecond\n",
     )
     problems = vttcheck.validate_vtt(overlapping, None, german=False)
     assert any("overlap" in p for p in problems)
@@ -96,8 +95,7 @@ def test_cue_ending_after_clip_duration_is_rejected(tmp_path, monkeypatch):
     monkeypatch.setattr(vttcheck, "mp4_duration_s", lambda p: 2.0)
     late = _write_vtt(
         tmp_path / "x.vtt",
-        "WEBVTT\n\n00:00:00.000 --> 00:00:02.000\nfirst\n\n"
-        "00:00:02.000 --> 00:00:09.000\nsecond\n",
+        "WEBVTT\n\n00:00:00.000 --> 00:00:02.000\nfirst\n\n00:00:02.000 --> 00:00:09.000\nsecond\n",
     )
     problems = vttcheck.validate_vtt(late, clip, german=False)
     assert any("last cue ends" in p for p in problems)

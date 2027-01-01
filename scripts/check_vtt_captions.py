@@ -50,7 +50,12 @@ PUBLISHED_TREES = [
 ]
 
 _VIDEO_TAG = re.compile(r"<VideoFallback\b(.*?)/>", re.S)
-_ATTR = lambda name: re.compile(r'\b%s\s*=\s*"([^"]*)"' % name)
+
+
+def _attr(name: str) -> re.Pattern[str]:
+    return re.compile(rf'\b{name}\s*=\s*"([^"]*)"')
+
+
 _TS = re.compile(r"^(?:(\d{2,}):)?(\d{2}):(\d{2})\.(\d{3})$")
 _MAX_LINE = 90
 _MAX_LINES = 2
@@ -120,9 +125,7 @@ def validate_vtt(path: Path, clip: Path | None, german: bool) -> list[str]:
             return
         if block_lines[0].strip().startswith(("NOTE", "STYLE", "REGION")):
             return
-        timing_idx = next(
-            (i for i, l in enumerate(block_lines) if "-->" in l), None
-        )
+        timing_idx = next((i for i, ln in enumerate(block_lines) if "-->" in ln), None)
         if timing_idx is None:
             return
         timing = block_lines[timing_idx]
@@ -137,7 +140,7 @@ def validate_vtt(path: Path, clip: Path | None, german: bool) -> list[str]:
         if start is None or end is None:
             problems.append(f"{path.name}: malformed timing line {timing!r}")
             return
-        text = [l for l in block_lines[timing_idx + 1 :] if l.strip()]
+        text = [ln for ln in block_lines[timing_idx + 1 :] if ln.strip()]
         cues.append((start, end, text))
 
     for line in lines[1:]:
@@ -157,18 +160,22 @@ def validate_vtt(path: Path, clip: Path | None, german: bool) -> list[str]:
             problems.append(f"{path.name}: cue ends before it starts ({start:.3f} -> {end:.3f})")
         if start < prev_end:
             problems.append(
-                f"{path.name}: cues overlap or are out of order at {start:.3f}s (previous ended {prev_end:.3f}s)"
+                f"{path.name}: cues overlap or are out of order at "
+                f"{start:.3f}s (previous ended {prev_end:.3f}s)"
             )
         prev_end = max(prev_end, end)
         if not text:
             problems.append(f"{path.name}: cue at {start:.3f}s has no text")
             continue
         if len(text) > _MAX_LINES:
-            problems.append(f"{path.name}: cue at {start:.3f}s has {len(text)} text lines (max {_MAX_LINES})")
+            problems.append(
+                f"{path.name}: cue at {start:.3f}s has {len(text)} text lines (max {_MAX_LINES})"
+            )
         for tline in text:
             if len(tline) > _MAX_LINE:
                 problems.append(
-                    f"{path.name}: cue text line at {start:.3f}s is {len(tline)} chars (max {_MAX_LINE})"
+                    f"{path.name}: cue text line at {start:.3f}s is {len(tline)} chars "
+                    f"(max {_MAX_LINE})"
                 )
 
     if cues and clip is not None:
@@ -179,7 +186,8 @@ def validate_vtt(path: Path, clip: Path | None, german: bool) -> list[str]:
             last_end = max(end for _, end, _ in cues)
             if last_end > duration + 1.0:
                 problems.append(
-                    f"{path.name}: last cue ends at {last_end:.3f}s but {clip.name} is only {duration:.3f}s"
+                    f"{path.name}: last cue ends at {last_end:.3f}s but {clip.name} is "
+                    f"only {duration:.3f}s"
                 )
 
     if german and cues:
@@ -204,7 +212,7 @@ def check_page(page: Path) -> list[str]:
     tags = list(_VIDEO_TAG.finditer(text))
     for tag in tags:
         body = tag.group(1)
-        src = _ATTR("srcMp4").search(body)
+        src = _attr("srcMp4").search(body)
         if not src:
             problems.append(f"{page}: <VideoFallback> without srcMp4")
             continue
@@ -216,7 +224,7 @@ def check_page(page: Path) -> list[str]:
         if base_stem.endswith("-de"):
             base_stem = base_stem[: -len("-de")]
         expected_name = f"{base_stem}{'-de' if locale == 'de' else ''}.vtt"
-        captions = _ATTR("captions").search(body)
+        captions = _attr("captions").search(body)
         if not captions:
             problems.append(
                 f"{page}: {clip_name} has no captions= attribute (expected "
@@ -229,20 +237,22 @@ def check_page(page: Path) -> list[str]:
             problems.append(
                 f"{page}: captions URL {cap_url!r} must be '/docmakerai/clips/{expected_name}'"
             )
-        lang = _ATTR("captionsLang").search(body)
+        lang = _attr("captionsLang").search(body)
         if locale == "de":
             if not lang or lang.group(1) != "de":
                 problems.append(f'{page}: {clip_name} needs captionsLang="de"')
         elif lang and lang.group(1) != "en":
-            problems.append(f'{page}: {clip_name} has captionsLang="{lang.group(1)}" on an English page')
+            problems.append(
+                f'{page}: {clip_name} has captionsLang="{lang.group(1)}" on an English page'
+            )
         if locale == "de":
-            label = _ATTR("captionsLabel").search(body)
+            label = _attr("captionsLabel").search(body)
             if not label or label.group(1) != "Deutsche Untertitel":
-                problems.append(
-                    f'{page}: {clip_name} needs captionsLabel="Deutsche Untertitel"'
-                )
+                problems.append(f'{page}: {clip_name} needs captionsLabel="Deutsche Untertitel"')
         if not cap_path.exists():
-            problems.append(f"{page}: caption file {cap_path.name} is missing in site/static/clips/")
+            problems.append(
+                f"{page}: caption file {cap_path.name} is missing in site/static/clips/"
+            )
             continue
         if not clip.exists():
             problems.append(f"{page}: clip {clip_name} is missing in site/static/clips/")
@@ -251,7 +261,11 @@ def check_page(page: Path) -> list[str]:
         # German caption file must not simply repeat the English one.
         if locale == "de":
             en_path = CLIPS_DIR / f"{base_stem}.vtt"
-            if en_path.exists() and en_path.read_text(encoding="utf-8").strip() == cap_path.read_text(encoding="utf-8").strip():
+            if (
+                en_path.exists()
+                and en_path.read_text(encoding="utf-8").strip()
+                == cap_path.read_text(encoding="utf-8").strip()
+            ):
                 problems.append(f"{cap_path.name}: identical to the English caption file")
     return problems
 
@@ -270,10 +284,14 @@ def published_pages() -> list[Path]:
 
 
 def main(argv: list[str]) -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     parser.add_argument("pages", nargs="*", help="Markdown pages to check")
     parser.add_argument("--all", action="store_true", help="check every published tree")
-    parser.add_argument("--duration", metavar="MP4", help="print the clip duration in seconds and exit")
+    parser.add_argument(
+        "--duration", metavar="MP4", help="print the clip duration in seconds and exit"
+    )
     args = parser.parse_args(argv)
 
     if args.duration:
