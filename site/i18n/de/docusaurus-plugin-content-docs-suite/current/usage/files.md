@@ -61,6 +61,9 @@ eine oder mehrere Dateien, sie landen in **All files**.
 <VideoFallback
   srcMp4="/docmakerai/clips/cloud-create-folder.mp4"
   poster="/docmakerai/clips/cloud-create-folder.png"
+  captions="/docmakerai/clips/cloud-create-folder-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: einen neuen Ordner anlegen — New-Menü, Ordnername, Erstellen"
   width="640"
   height="400"

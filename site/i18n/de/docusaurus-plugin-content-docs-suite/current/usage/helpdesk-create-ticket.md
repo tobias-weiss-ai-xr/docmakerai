@@ -66,6 +66,9 @@ können den Status im Helpdesk verfolgen.
 <VideoFallback
   srcMp4="/docmakerai/clips/rt-create.mp4"
   poster="/docmakerai/clips/rt-create.png"
+  captions="/docmakerai/clips/rt-create-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: das Ausfüllen des Create-Ticket-Formulars im Helpdesk"
   width="640"
   height="400"

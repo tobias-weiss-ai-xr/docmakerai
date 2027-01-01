@@ -1,0 +1,50 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Wir öffnen den KI-Chat und melden uns mit unserem openEduSuite-Konto an.
+
+00:00:04.000 --> 00:00:08.000
+Die Chat-Oberfläche zeigt unten das Eingabefeld.
+
+00:00:08.000 --> 00:00:12.000
+Vorschlagskarten können als Einstieg für eine Frage dienen.
+
+00:00:12.000 --> 00:00:16.000
+Wir schreiben unsere Frage in das Eingabefeld.
+
+00:00:16.000 --> 00:00:20.000
+Enter sendet sie — die Antwort erscheint, während sie geschrieben wird.
+
+00:00:20.000 --> 00:00:24.000
+Rückfragen funktionieren: der Chat behält den Zusammenhang des Gesprächs.
+
+00:00:24.000 --> 00:00:28.000
+Über dem Feld sehen wir, welches Modell antwortet, und wählen ein anderes.
+
+00:00:28.000 --> 00:00:32.000
+Gute Fragen geben Kontext: wofür der Text ist, für wen, in welcher Sprache.
+
+00:00:32.000 --> 00:00:36.000
+Bei langen Texten fügen wir sie ein und sagen, was geschehen soll.
+
+00:00:36.000 --> 00:00:40.000
+Arbeitsbereich → Wissen bietet Wissensbasen, die das Modell durchsuchen kann.
+
+00:00:40.000 --> 00:00:44.000
+Wir legen eine Wissensbasis an, geben ihr einen Namen und laden Dokumente hoch.
+
+00:00:44.000 --> 00:00:48.000
+An den Chat gehängt, antwortet das Modell mit Quellenverweisen daraus.
+
+00:00:48.000 --> 00:00:52.000
+Fokussierte Suche (RAG) nutzt die für die Frage relevanten Passagen.
+Volltext übergibt das ganze Dokument Wort für Wort.
+
+00:00:52.000 --> 00:00:56.000
+Der Schutzfilter blockiert schädliche Anfragen und zeigt einen Hinweis.
+
+00:00:56.000 --> 00:01:00.000
+Barrierefreiheit: Tab bringt uns zum Eingabefeld, Enter sendet die Nachricht.
+
+00:01:00.000 --> 00:01:03.920
+Strg+Umschalt+O startet einen neuen Chat; wichtige Aussagen prüfen wir selbst.

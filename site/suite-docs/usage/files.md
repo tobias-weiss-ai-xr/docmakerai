@@ -58,6 +58,8 @@ files, and they land in **All files**.
 <VideoFallback
   srcMp4="/docmakerai/clips/cloud-create-folder.mp4"
   poster="/docmakerai/clips/cloud-create-folder.png"
+  captions="/docmakerai/clips/cloud-create-folder.vtt"
+  captionsLang="en"
   alt="Short clip: creating a new folder — New menu, folder name, create"
   width="640"
   height="400"

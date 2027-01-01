@@ -37,6 +37,9 @@ Hochschulkonto an, und danach erkennt Sie jede Anwendung.
 <VideoFallback
   srcMp4="/docmakerai/clips/sso-login.mp4"
   poster="/docmakerai/clips/sso-login.png"
+  captions="/docmakerai/clips/sso-login-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: der openEduSuite-Anmeldebildschirm"
   width="640"
   height="400"
