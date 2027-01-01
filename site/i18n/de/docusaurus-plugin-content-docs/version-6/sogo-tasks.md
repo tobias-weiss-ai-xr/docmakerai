@@ -53,6 +53,9 @@ Aufgaben werden in einem Kalender gespeichert — standardmäßig in Ihrem pers�
 <VideoFallback
   srcMp4="/docmakerai/clips/tasks-add.mp4"
   poster="/docmakerai/clips/tasks-add.png"
+  captions="/docmakerai/clips/tasks-add-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: den Dialog „New task“ öffnen und den Titel ausfüllen in SOGo 6"
   width="640"
   height="400"

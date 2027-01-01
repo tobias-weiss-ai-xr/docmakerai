@@ -28,6 +28,9 @@ Geben Sie Ihren Suchbegriff in das Suchfeld des Moduls ein. Ergebnisse erscheine
 <VideoFallback
   srcMp4="/docmakerai/clips/global-search.mp4"
   poster="/docmakerai/clips/global-search.png"
+  captions="/docmakerai/clips/global-search-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Suchbegriff in SOGo 6 eingeben und die Nachrichtenliste auf die Treffer reduzieren"
   width="640"
   height="400"

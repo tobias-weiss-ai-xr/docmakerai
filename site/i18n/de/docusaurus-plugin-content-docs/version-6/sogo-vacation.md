@@ -31,6 +31,9 @@ Kalender als abwesend, wenn Sie im Urlaub oder außer Haus sind.
 <VideoFallback
   srcMp4="/docmakerai/clips/vacation.mp4"
   poster="/docmakerai/clips/vacation.png"
+  captions="/docmakerai/clips/vacation-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Abwesenheitsnotiz mit Nachrichtentext in SOGo 6 aktivieren"
   width="640"
   height="400"

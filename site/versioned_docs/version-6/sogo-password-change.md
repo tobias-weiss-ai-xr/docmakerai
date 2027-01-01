@@ -19,6 +19,8 @@ Update your SOGo 6 account password to keep your account secure.
 <VideoFallback
   srcMp4="/docmakerai/clips/password-change.mp4"
   poster="/docmakerai/clips/password-change.png"
+  captions="/docmakerai/clips/password-change.vtt"
+  captionsLang="en"
   alt="Short clip: changing the account password in SOGo 6 security settings"
   width="640"
   height="400"

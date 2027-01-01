@@ -30,6 +30,8 @@ There is no central search button. Open the module you want to search — **Mail
 <VideoFallback
   srcMp4="/docmakerai/clips/global-search.mp4"
   poster="/docmakerai/clips/global-search.png"
+  captions="/docmakerai/clips/global-search.vtt"
+  captionsLang="en"
   alt="Short clip: typing a search term in SOGo 6 and the message list filtering down to the matches"
   width="640"
   height="400"

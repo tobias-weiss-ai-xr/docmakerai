@@ -56,6 +56,8 @@ Tasks are saved to a calendar — by default your personal calendar.
 <VideoFallback
   srcMp4="/docmakerai/clips/tasks-add.mp4"
   poster="/docmakerai/clips/tasks-add.png"
+  captions="/docmakerai/clips/tasks-add.vtt"
+  captionsLang="en"
   alt="Short clip: opening the New task dialog and filling in the title in SOGo 6"
   width="640"
   height="400"

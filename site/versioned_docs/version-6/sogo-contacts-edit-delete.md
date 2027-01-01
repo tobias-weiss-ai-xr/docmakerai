@@ -33,6 +33,8 @@ Find the contact you want to edit and click on their name or entry.
 <VideoFallback
   srcMp4="/docmakerai/clips/contacts-edit-delete.mp4"
   poster="/docmakerai/clips/contacts-edit-delete.png"
+  captions="/docmakerai/clips/contacts-edit-delete.vtt"
+  captionsLang="en"
   alt="Short clip: opening a contact, editing the phone entry and deleting the contact in SOGo 6"
   width="640"
   height="400"
