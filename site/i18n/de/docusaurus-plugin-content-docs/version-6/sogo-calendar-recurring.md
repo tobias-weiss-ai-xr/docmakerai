@@ -46,6 +46,9 @@ Aktivieren Sie den Schalter **Repeat** (Wiederholen):
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-recurring.mp4"
   poster="/docmakerai/clips/calendar-recurring.png"
+  captions="/docmakerai/clips/calendar-recurring-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Wiederholen aktivieren und die Häufigkeitsoptionen öffnen im SOGo-6-Ereignisdialog"
   width="640"
   height="400"

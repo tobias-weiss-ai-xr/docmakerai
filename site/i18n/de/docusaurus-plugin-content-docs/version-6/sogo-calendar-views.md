@@ -28,6 +28,9 @@ Der Kalender öffnet standardmäßig in der **Wochenansicht**. Verwenden Sie die
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-views.mp4"
   poster="/docmakerai/clips/calendar-views.png"
+  captions="/docmakerai/clips/calendar-views-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Wechsel zwischen Tag-, Wochen- und Monatsansicht im SOGo-6-Kalender"
   width="640"
   height="400"

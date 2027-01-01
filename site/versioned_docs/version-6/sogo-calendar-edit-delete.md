@@ -31,6 +31,8 @@ Click on any event in the calendar to open its details.
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-edit-delete.mp4"
   poster="/docmakerai/clips/calendar-edit-delete.png"
+  captions="/docmakerai/clips/calendar-edit-delete.vtt"
+  captionsLang="en"
   alt="Short clip: opening an event's context menu and deleting it in SOGo 6"
   width="640"
   height="400"

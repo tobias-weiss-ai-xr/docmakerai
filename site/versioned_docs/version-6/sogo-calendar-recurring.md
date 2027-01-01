@@ -58,6 +58,8 @@ Toggle **Repeat** on:
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-recurring.mp4"
   poster="/docmakerai/clips/calendar-recurring.png"
+  captions="/docmakerai/clips/calendar-recurring.vtt"
+  captionsLang="en"
   alt="Short clip: enabling Repeat and opening the frequency options in the SOGo 6 event dialog"
   width="640"
   height="400"

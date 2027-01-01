@@ -33,6 +33,8 @@ The calendar opens in **Week view** by default. Use the view switcher buttons in
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-views.mp4"
   poster="/docmakerai/clips/calendar-views.png"
+  captions="/docmakerai/clips/calendar-views.vtt"
+  captionsLang="en"
   alt="Short clip: switching between Day, Week and Month views in the SOGo 6 calendar"
   width="640"
   height="400"

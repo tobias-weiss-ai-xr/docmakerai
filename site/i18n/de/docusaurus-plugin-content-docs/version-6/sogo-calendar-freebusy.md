@@ -69,6 +69,9 @@ es gibt keine separate Frei/Gebucht-Schaltfläche.
 <VideoFallback
   srcMp4="/docmakerai/clips/freebusy.mp4"
   poster="/docmakerai/clips/freebusy.png"
+  captions="/docmakerai/clips/freebusy-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Teilnehmer hinzufügen und dessen Verfügbarkeit im SOGo-6-Ereignisdialog ablesen"
   width="640"
   height="400"

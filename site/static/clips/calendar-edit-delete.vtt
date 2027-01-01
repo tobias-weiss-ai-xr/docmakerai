@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.600
+A click on an event opens its details in the event editor.
+
+00:00:01.600 --> 00:00:03.400
+Title, location and times are edited in the dialog fields.
+
+00:00:03.400 --> 00:00:05.200
+Save applies the changes to the existing event.
+
+00:00:05.200 --> 00:00:07.720
+Delete removes the event after the confirmation prompt.

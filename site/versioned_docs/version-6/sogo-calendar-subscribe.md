@@ -133,6 +133,8 @@ SOGo 6 supports full keyboard navigation for subscribing to calendars.
 <VideoFallback
   srcMp4="/docmakerai/clips/calendar-subscribe.mp4"
   poster="/docmakerai/clips/calendar-subscribe.png"
+  captions="/docmakerai/clips/calendar-subscribe.vtt"
+  captionsLang="en"
   alt="Short clip: subscribing to a calendar by URL in SOGo 6 settings"
   width="640"
   height="400"
