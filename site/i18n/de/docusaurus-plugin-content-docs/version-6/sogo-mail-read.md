@@ -31,6 +31,9 @@ Der Posteingang zeigt Nachrichten als Liste an. Klicken Sie auf eine beliebige E
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-read.mp4"
   poster="/docmakerai/clips/mail-read.png"
+  captions="/docmakerai/clips/mail-read-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Nachricht im Posteingang anklicken und im Lesebereich lesen in SOGo 6"
   width="640"
   height="400"

@@ -36,6 +36,9 @@ Ein neues Nachrichtenfenster wird geöffnet.
 <VideoFallback
   srcMp4="/docmakerai/clips/mail-compose.mp4"
   poster="/docmakerai/clips/mail-compose.png"
+  captions="/docmakerai/clips/mail-compose-de.vtt"
+  captionsLang="de"
+  captionsLabel="Deutsche Untertitel"
   alt="Kurzclip: Verfassen-Fenster öffnen und Empfänger, Betreff und Text ausfüllen in SOGo 6"
   width="640"
   height="400"
